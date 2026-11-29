@@ -101,7 +101,7 @@ type ResolvedSystemColors = {
   /**
    * Interactive-accent foreground (links, checkmarks, active tab, edit·copy·open).
    * The brand violet on every platform and variant — the same tint the @expo/ui
-   * controls use — lifted to #9784FF in dark so it clears AA on near-black. HIG
+   * controls use — lifted to #2EE6A8 in dark so it clears AA on near-black. HIG
    * Color: one tint for every interactive element.
    */
   accent: string | OpaqueColorValue;

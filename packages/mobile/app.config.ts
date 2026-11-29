@@ -116,7 +116,8 @@ export function resolveWebHeadOrigin(
   return parsedUrl.origin;
 }
 
-const DEFAULT_EAS_PROJECT_ID = '87499648-655e-4fb8-9856-65da37e55fb1';
+// 点岩构建不接 Boardsesh 的 OTA/EAS 更新,避免被上游版本覆盖。
+const DEFAULT_EAS_PROJECT_ID = '';
 const EAS_PROJECT_ID = process.env.EXPO_PUBLIC_EAS_PROJECT_ID ?? DEFAULT_EAS_PROJECT_ID;
 // V3 OTA app id (the `expo-app-id` header the self-hosted server routes on). Inlined
 // here — NOT imported — because Expo's config loader compiles only app.config.ts and
@@ -323,13 +324,13 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
   // the scheme breaks OAuth deep-link redirects; the iOS entitlements are irrelevant
   // to an Android-only build). See docs/operations/android-sideload-build.md.
   const isDevVariant = process.env.BOARDSESH_APP_VARIANT === 'dev';
-  const appName = isDevVariant ? 'Boardsesh Dev' : 'Boardsesh';
-  const androidPackage = isDevVariant ? 'com.boardsesh.app.dev' : 'com.boardsesh.app';
+  const appName = isDevVariant ? '点岩 Dev' : '点岩';
+  const androidPackage = isDevVariant ? 'com.dianyan.app.dev' : 'com.dianyan.app';
   // EAS file environment variable for this Android package's Firebase config.
   const googleServicesFile = process.env.GOOGLE_SERVICES_JSON?.trim();
-  const iconPath = isDevVariant ? './dev-assets/icon.png' : './assets/icon.png';
-  const adaptiveIconPath = isDevVariant ? './dev-assets/adaptive-icon.png' : './assets/adaptive-icon.png';
-  const splashIconPath = isDevVariant ? './dev-assets/splash-icon.png' : './assets/splash-icon.png';
+  const iconPath = isDevVariant ? './dev-assets/icon.png' : './assets/dianyan/icon.png';
+  const adaptiveIconPath = isDevVariant ? './dev-assets/adaptive-icon.png' : './assets/dianyan/adaptive-icon.png';
+  const splashIconPath = isDevVariant ? './dev-assets/splash-icon.png' : './assets/dianyan/splash-icon.png';
 
   // Only register the Google Sign-In config plugin when we can supply a valid
   // iosUrlScheme; without Google credentials the entry is omitted (Apple-only).
@@ -345,17 +346,15 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
   return {
     ...config,
     name: appName,
-    slug: 'boardsesh',
+    slug: 'dianyan',
     owner: 'boardsesh',
-    version: '2.8.0',
-    scheme: 'com.boardsesh.app',
+    version: '0.1.0',
+    scheme: 'com.dianyan.app',
     orientation: 'portrait',
     icon: iconPath,
-    userInterfaceStyle: 'automatic',
-    // Android `colorPrimary` (Expo's default is #023c69). The brand tint,
-    // brandColors.tint in @boardsesh/velvet-tokens; ./plugins/with-brand-accent-color
-    // sets the matching accent on both platforms.
-    primaryColor: '#5B22F2',
+    userInterfaceStyle: 'dark',
+    // 点岩主色(与小程序一致)
+    primaryColor: '#2EE6A8',
     newArchEnabled: true,
     // PILOT (draft — measure before merge): React Compiler auto-memoization.
     // SDK 57's babel-preset-expo enables babel-plugin-react-compiler when Expo
@@ -565,7 +564,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
       // Android 13+ themed icons, supplied by a designer (no AI-generated art).
       adaptiveIcon: {
         foregroundImage: adaptiveIconPath,
-        backgroundColor: '#000000',
+        backgroundColor: '#121216',
       },
       permissions: [
         'BLUETOOTH_SCAN',
@@ -667,8 +666,8 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
           image: splashIconPath,
           imageWidth: 200,
           resizeMode: 'contain',
-          backgroundColor: '#000000',
-          dark: { image: splashIconPath, backgroundColor: '#000000' },
+          backgroundColor: '#121216',
+          dark: { image: splashIconPath, backgroundColor: '#121216' },
         },
       ],
       'expo-updates',

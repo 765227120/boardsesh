@@ -1366,6 +1366,14 @@ export function AuthProvider({ children, onReady }: AuthProviderProps) {
   const inAuthGroup = segments[0] === 'auth';
   const inSessionUnavailableRoute = segments.join('/') === 'auth/session-unavailable';
 
+  // 点岩演示版:不要求登录,直接进入只读浏览。
+  // 登录页/会话异常页统一回到首页;需要账号的操作仍会展示无数据状态。
+  const bypassLogin = process.env.EXPO_PUBLIC_DIANYAN_REQUIRE_LOGIN !== '1';
+  if (bypassLogin) {
+    if (inAuthGroup) return <Redirect href={getAppEntryHref()} />;
+    return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
+  }
+
   if (isSessionUnavailable && !inSessionUnavailableRoute) {
     return <Redirect href="/auth/session-unavailable" />;
   }

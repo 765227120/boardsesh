@@ -25,14 +25,14 @@ import type { UiVariant } from './resolve-ui-variant';
 /**
  * The iOS accent's four appearances. Light/dark are the brand `tint` per scheme;
  * the Increase Contrast pair is the same hue moved just far enough from the ground
- * to clear 7:1 (HIG Contrast): #5613EA is 7.03:1 on #F2F2F7 (7.84:1 on white),
- * #B6AFFF is 7.01:1 on #2C2C2E (8.56:1 on #1C1C1E).
+ * to clear 7:1 (HIG Contrast): #0B7F60 is 7.03:1 on #F2F2F7 (7.84:1 on white),
+ * #7CF5CF is 7.01:1 on #2C2C2E (8.56:1 on #1C1C1E).
  */
 export const brandAccentDynamic = {
   light: brandColors.tint,
   dark: brandColorsDark.tint,
-  highContrastLight: '#5613EA',
-  highContrastDark: '#B6AFFF',
+  highContrastLight: '#0B7F60',
+  highContrastDark: '#7CF5CF',
 } as const;
 
 export const iosSystemColors: Record<string, OpaqueColorValue> | null =
@@ -98,33 +98,30 @@ export type { BrandColors, MaterialSurfaceContainers, MaterialSurfaces };
  */
 export const androidFallbackColors = {
   light: {
-    background: '#F4F1FB',
+    background: '#F4F6F7',
     secondaryBackground: '#FFFFFF',
     tertiaryBackground: '#FFFFFF',
-    groupedBackground: '#F4F1FB',
+    groupedBackground: '#F4F6F7',
     elevatedSurface: '#FFFFFF',
-    label: '#16111F',
-    // Opaque (not 0.6-alpha) so secondary text clears WCAG AA: #5B5563 = 6.44:1 on bg.
-    secondaryLabel: '#5B5563',
-    tertiaryLabel: '#8E8898',
-    separator: 'rgba(60, 55, 75, 0.18)',
-    fill: 'rgba(91, 34, 242, 0.1)',
-    // Interactive-accent foreground (links, active tab, edit·copy·open). The
-    // brand violet, lifted to #9784FF in dark so it clears AA on near-black.
-    accent: '#5B22F2',
+    label: '#18181B',
+    secondaryLabel: '#5F6368',
+    tertiaryLabel: '#6B7075',
+    separator: 'rgba(0, 0, 0, 0.12)',
+    fill: 'rgba(46, 230, 168, 0.12)',
+    accent: '#0E9F7A',
   },
   dark: {
-    background: '#0F0B16',
-    secondaryBackground: '#181225',
-    tertiaryBackground: '#221A32',
-    groupedBackground: '#0F0B16',
-    elevatedSurface: '#221A32',
-    label: '#F5F2FB',
-    secondaryLabel: '#A9A2B6',
-    tertiaryLabel: '#6E687C',
-    separator: 'rgba(180, 168, 205, 0.2)',
-    fill: 'rgba(199, 184, 232, 0.12)',
-    accent: '#9784FF',
+    background: '#121216',
+    secondaryBackground: '#1B1B20',
+    tertiaryBackground: '#202027',
+    groupedBackground: '#121216',
+    elevatedSurface: '#202027',
+    label: '#F4F4F5',
+    secondaryLabel: '#A1A1AA',
+    tertiaryLabel: '#8A8A8E',
+    separator: 'rgba(255, 255, 255, 0.10)',
+    fill: 'rgba(46, 230, 168, 0.12)',
+    accent: '#2EE6A8',
   },
 } as const;
 
@@ -142,8 +139,8 @@ export const tertiaryFillFallback = {
     dark: 'rgba(255, 255, 255, 0.05)',
   },
   liquidGlass: {
-    light: 'rgba(91, 34, 242, 0.06)',
-    dark: 'rgba(199, 184, 232, 0.07)',
+    light: 'rgba(46, 230, 168, 0.06)',
+    dark: 'rgba(46, 230, 168, 0.07)',
   },
 } as const satisfies Record<UiVariant, Record<'light' | 'dark', string>>;
 

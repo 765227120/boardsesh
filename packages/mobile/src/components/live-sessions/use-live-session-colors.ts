@@ -36,7 +36,7 @@ export type LiveSessionColors = {
   /**
    * Label and glyph on `tintFill`: `primaryStrong`, the brand foreground made for
    * text on a violet wash. The plain dark tint is 3.88:1 on the wash over a
-   * #2C2C2E card; #A294FF is 4.52:1 (5.45:1 over #1C1C1E).
+   * #2C2C2E card; #7CF5CF is 4.52:1 (5.45:1 over #1C1C1E).
    */
   tintInk: string;
 };

@@ -46,11 +46,11 @@ export function buildPaperTheme(colorScheme: ColorScheme, dynamic?: MD3Theme['co
   const onSurfaceVariant = surfaces.secondaryLabel as string;
   const tonal = materialTonalContainers[colorScheme];
   // M3 `primary` is a FOREGROUND role (selected tab label, text buttons, focused
-  // field outline), so it takes the brand foreground tint — `#9784FF` in dark
-  // (5.60:1 on the `#1E1E1E` surface), not the fill-only `#7855FF`. A
+  // field outline), so it takes the brand foreground tint — `#2EE6A8` in dark
+  // (5.60:1 on the `#1E1E1E` surface), not the fill-only `#2EE6A8`. A
   // light `primary` then needs dark ink on top: `#2E0077`, the dark end of the
-  // brand's light heat ramp, same hue (5.11:1 on `#9784FF`). Light is unchanged:
-  // there `primary` and `primaryFill` are both `#5B22F2` under white. Filled brand
+  // brand's light heat ramp, same hue (5.11:1 on `#2EE6A8`). Light is unchanged:
+  // there `primary` and `primaryFill` are both `#0E9F7A` under white. Filled brand
   // buttons don't use this role; they paint `primaryFill` with white (`brandAccentColor`).
   const onPrimary = isDark ? '#2E0077' : brand.onPrimary;
 

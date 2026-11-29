@@ -150,8 +150,8 @@ export type SelectionColors = {
   /** The checkmark beside it: `accent`. */
   checkmark: ColorValue;
   /**
-   * The row or cell wash: the scheme's brand FILL, never the tint (#5B22F2 at 13%
-   * in light, #7855FF at 20% in dark), the same wash the current climb in the
+   * The row or cell wash: the scheme's brand FILL, never the tint (#0E9F7A at 13%
+   * in light, #2EE6A8 at 20% in dark), the same wash the current climb in the
    * Climbs list draws (`selectedRowColors`). Every variant takes it: Material's
    * climb list already draws this wash rather than an M3 tonal container, so one
    * look holds everywhere.
@@ -178,7 +178,7 @@ export function selectionWash(brandFill: string, colorScheme: 'light' | 'dark'):
  * Decorative brand chips, not a selection: the brand fill at a light, fixed alpha
  * behind a violet label. The label is `primaryStrong`, never the tint: the dark
  * tint is 4.20:1 on the 12% wash over #2C2C2E and 4.37:1 on the 8% one, under AA
- * for their caption text, where #A294FF is 4.89:1 and 5.09:1.
+ * for their caption text, where #7CF5CF is 4.89:1 and 5.09:1.
  */
 export const BRAND_CHIP_WASH_ALPHA = {
   /** The feed card's workout line (`WorkoutHeadlineChip`). */

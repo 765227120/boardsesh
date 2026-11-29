@@ -70,11 +70,11 @@ const isDev = process.env.NODE_ENV !== 'production';
  * over #F2F2F7 (6.43:1 over white). `onAccent` on the mint `accent` = 5.58:1.
  */
 export const brandColors = {
-  tint: '#5B22F2',
-  primary: '#5B22F2',
-  primaryFill: '#5B22F2',
-  primaryStrong: '#4A16CF',
-  onPrimary: '#FFFFFF',
+  tint: '#0E9F7A',
+  primary: '#0E9F7A',
+  primaryFill: '#2EE6A8',
+  primaryStrong: '#0B7F60',
+  onPrimary: '#04231A',
   accent: '#0F9F86',
   onAccent: '#16111F',
   success: '#047857',
@@ -101,14 +101,14 @@ export const brandColors = {
  * the 20% fill wash over #2C2C2E (4.52:1; 5.45:1 over #1C1C1E).
  */
 export const brandColorsDark = {
-  tint: '#9784FF',
-  primary: '#9784FF',
-  primaryFill: '#7855FF',
-  primaryStrong: '#A294FF',
-  onPrimary: '#FFFFFF',
-  // Lifted for dark grounds: 10.77:1 on #1C1C1E, and `onAccent` on it 11.72:1.
-  accent: '#3EE6C1',
-  onAccent: '#16111F',
+  tint: '#2EE6A8',
+  primary: '#2EE6A8',
+  primaryFill: '#2EE6A8',
+  primaryStrong: '#7CF5CF',
+  onPrimary: '#04231A',
+  // 点岩薄荷绿在深色底上的高亮色
+  accent: '#5EF0C2',
+  onAccent: '#04231A',
   success: '#34D399',
   warning: '#FBBF24',
   error: '#F87171',
@@ -169,39 +169,35 @@ export function currentBrandColor(color: string): string {
 export const materialSurfaces = {
   light: {
     // Page ground: the lowest neutral, so white cards read against it.
-    background: '#F2F2F2',
+    background: '#F4F6F7',
     // Cards and sheets sit a step up from the page.
     secondaryBackground: '#FFFFFF',
     tertiaryBackground: '#FFFFFF',
-    groupedBackground: '#F2F2F2',
+    groupedBackground: '#F4F6F7',
     // Raised tile (selected segmented pill, elevated bar).
     elevatedSurface: '#FFFFFF',
-    label: '#1A1A1A',
-    // #5A5A5A, not #5C5C5C: it keeps 6:1 on the #F2F2F2 page and the iOS #F2F2F7
-    // sheet, the margin the play drawer's status lines are held to.
-    secondaryLabel: '#5A5A5A',
-    // 4.98:1 on the page, 4.63:1 on containers.low. Not on base or above.
-    tertiaryLabel: '#686868',
+    label: '#18181B',
+    secondaryLabel: '#5F6368',
+    tertiaryLabel: '#6B7075',
     // M3 outline-variant.
     separator: 'rgba(0, 0, 0, 0.12)',
     // Neutral track for segmented controls and small fills.
-    fill: 'rgba(0, 0, 0, 0.08)',
-    // Interactive-accent foreground: brand violet, lifted in dark.
-    accent: '#5B22F2',
+    fill: 'rgba(46, 230, 168, 0.12)',
+    // Interactive-accent foreground: 点岩绿
+    accent: '#0E9F7A',
   },
   dark: {
-    background: '#0E0E0E',
-    secondaryBackground: '#1E1E1E',
-    tertiaryBackground: '#262626',
-    groupedBackground: '#0E0E0E',
-    elevatedSurface: '#262626',
-    label: '#EDEDED',
-    secondaryLabel: '#B0B0B0',
-    // 5.15:1 on the card, 4.68:1 on containers.high. Not on level4 or highest.
-    tertiaryLabel: '#8F8F8F',
-    separator: 'rgba(255, 255, 255, 0.12)',
-    fill: 'rgba(255, 255, 255, 0.10)',
-    accent: '#9784FF',
+    background: '#121216',
+    secondaryBackground: '#1B1B20',
+    tertiaryBackground: '#202027',
+    groupedBackground: '#121216',
+    elevatedSurface: '#202027',
+    label: '#F4F4F5',
+    secondaryLabel: '#A1A1AA',
+    tertiaryLabel: '#8A8A8E',
+    separator: 'rgba(255, 255, 255, 0.10)',
+    fill: 'rgba(46, 230, 168, 0.12)',
+    accent: '#2EE6A8',
   },
 } as const;
 
@@ -252,8 +248,8 @@ export const materialSurfaceContainers = {
  * on #483A8E 7.18:1 and on #34276B 9.89:1.
  */
 export const materialTonalContainers = {
-  light: { primaryContainer: '#E1E0FF', secondaryContainer: '#DEDDFC', ink: '#21005D' },
-  dark: { primaryContainer: '#483A8E', secondaryContainer: '#34276B', ink: '#E1E0FF' },
+  light: { primaryContainer: '#C8F7E5', secondaryContainer: '#D9FBEF', ink: '#063D2D' },
+  dark: { primaryContainer: '#145C46', secondaryContainer: '#0E4534', ink: '#C8F7E5' },
 } as const;
 
 /**
