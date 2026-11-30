@@ -348,7 +348,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
     name: appName,
     slug: 'dianyan',
     owner: 'boardsesh',
-    version: '0.1.0',
+    version: '0.1.1',
     scheme: 'com.dianyan.app',
     orientation: 'portrait',
     icon: iconPath,
@@ -503,6 +503,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
     },
     android: {
       package: androidPackage,
+      versionCode: 2,
       ...(googleServicesFile ? { googleServicesFile } : {}),
       playStoreUrl: ANDROID_PLAY_STORE_URL,
       // App Links for board shares, the multiplayer join flow and retired OTA preview links:
