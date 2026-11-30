@@ -95,3 +95,4 @@ jobs:
           name: dianyan-apk
           path: packages/mobile/android/app/build/outputs/apk/release/*.apk
           if-no-files-found: error
+# trigger build 2026-11-30
