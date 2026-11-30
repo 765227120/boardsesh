@@ -119,6 +119,9 @@ export function resolveWebHeadOrigin(
 // 点岩构建不接 Boardsesh 的 OTA/EAS 更新,避免被上游版本覆盖。
 const DEFAULT_EAS_PROJECT_ID = '';
 const EAS_PROJECT_ID = process.env.EXPO_PUBLIC_EAS_PROJECT_ID ?? DEFAULT_EAS_PROJECT_ID;
+// expo-observe 启动时强制要求 `extra.eas.projectId`;这里只给观测 SDK 一个
+// 占位 UUID,不设置 EAS_PROJECT_ID,因此不会启用 expo-updates/OTA。
+const OBSERVE_PROJECT_ID = '11111111-1111-4111-8111-111111111111';
 // V3 OTA app id (the `expo-app-id` header the self-hosted server routes on). Inlined
 // here — NOT imported — because Expo's config loader compiles only app.config.ts and
 // can't resolve a sibling .ts import at config-read time (bundle check fails with
@@ -348,7 +351,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
     name: appName,
     slug: 'dianyan',
     owner: 'boardsesh',
-    version: '0.1.1',
+    version: '0.1.2',
     scheme: 'com.dianyan.app',
     orientation: 'portrait',
     icon: iconPath,
@@ -503,7 +506,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
     },
     android: {
       package: androidPackage,
-      versionCode: 2,
+      versionCode: 3,
       ...(googleServicesFile ? { googleServicesFile } : {}),
       playStoreUrl: ANDROID_PLAY_STORE_URL,
       // App Links for board shares, the multiplayer join flow and retired OTA preview links:
@@ -890,7 +893,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
       ...(EAS_PROJECT_ID || observeEndpointUrl
         ? {
             eas: {
-              ...(EAS_PROJECT_ID ? { projectId: EAS_PROJECT_ID } : {}),
+              projectId: EAS_PROJECT_ID || OBSERVE_PROJECT_ID,
               ...(observeEndpointUrl ? { observe: { endpointUrl: observeEndpointUrl } } : {}),
             },
           }
