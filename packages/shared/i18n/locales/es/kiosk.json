@@ -13,7 +13,7 @@
     "body": "Añade un plafón a este kiosco desde la página de gestión de tu rocódromo y el muro aparecerá aquí."
   },
   "retry": {
-    "title": "Ahora mismo no podemos conectar con Boardsesh",
+    "title": "Ahora mismo no podemos conectar con 点岩",
     "body": "Tranquilo: esta pantalla se reconecta sola. El muro vuelve en cuanto lo hagamos."
   },
   "board": {
@@ -47,13 +47,13 @@
   "embed": {
     "metadata": {
       "boardTitle": "{{boardName}} — vista del plafón en directo",
-      "boardDescription": "Mira qué está encendido en {{boardName}} ahora mismo. Con la tecnología de Boardsesh.",
+      "boardDescription": "Mira qué está encendido en {{boardName}} ahora mismo. Con la tecnología de 点岩.",
       "boardFallbackTitle": "Vista del plafón en directo",
-      "boardFallbackDescription": "Widget del plafón en directo. Con la tecnología de Boardsesh.",
+      "boardFallbackDescription": "Widget del plafón en directo. Con la tecnología de 点岩.",
       "leaderboardTitle": "{{gymName}} — clasificación",
-      "leaderboardDescription": "Quién está encadenando en {{gymName}}. Con la tecnología de Boardsesh.",
+      "leaderboardDescription": "Quién está encadenando en {{gymName}}. Con la tecnología de 点岩.",
       "leaderboardFallbackTitle": "Clasificación del rocódromo",
-      "leaderboardFallbackDescription": "Widget de clasificación del rocódromo. Con la tecnología de Boardsesh."
+      "leaderboardFallbackDescription": "Widget de clasificación del rocódromo. Con la tecnología de 点岩."
     },
     "leaderboard": {
       "errorTitle": "Clasificación no disponible",
@@ -74,14 +74,14 @@
   },
   "gymPage": {
     "metaTitle": "Rocódromo {{gymName}}",
-    "metaDescription": "Mira los plafones y el muro en directo de {{gymName}} en Boardsesh.",
+    "metaDescription": "Mira los plafones y el muro en directo de {{gymName}} en 点岩.",
     "metaTitleName": "{{gymName}}",
     "metaTitleLocation": "{{gymName}}, {{location}}",
     "metaTitleBoards": "{{venue}}: {{boards}}",
     "metaBoardAngle": "{{board}} a {{angle}}°",
-    "metaDescriptionBoards": "{{venue}} tiene {{boards}}. Mira qué está iluminado en el muro y abre los bloques en Boardsesh.",
-    "metaDescriptionLocation": "{{gymName}} ({{location}}). Mira los plafones y el muro en directo en Boardsesh.",
-    "breadcrumbHome": "Boardsesh",
+    "metaDescriptionBoards": "{{venue}} tiene {{boards}}. Mira qué está iluminado en el muro y abre los bloques en 点岩.",
+    "metaDescriptionLocation": "{{gymName}} ({{location}}). Mira los plafones y el muro en directo en 点岩.",
+    "breadcrumbHome": "点岩",
     "breadcrumbGyms": "Rocódromos",
     "manageGym": "Gestionar rocódromo",
     "seeOnTheWall": "Mira qué hay en el muro",
@@ -135,10 +135,10 @@
       "metaTitle": "Póster QR de {{gymName}}",
       "metaDescription": "Un código listo para imprimir que los escaladores escanean en el muro.",
       "heading": "Escanea el código y enciende el muro",
-      "pitch": "Consigue Boardsesh, elige un bloque y las presas se encienden en el plafón que tienes delante. Y de paso registra cada encadene.",
+      "pitch": "Consigue 点岩, elige un bloque y las presas se encienden en el plafón que tienes delante. Y de paso registra cada encadene.",
       "typedUrlLabel": "¿Sin cámara? Escribe esto:",
       "compatibility": "Compatible con Kilter, Tension y MoonBoard.",
-      "independence": "Boardsesh es una app independiente. No está afiliada ni respaldada por Aurora Climbing, Moon Climbing ni ningún fabricante de plafones.",
+      "independence": "点岩 es una app independiente. No está afiliada ni respaldada por Aurora Climbing, Moon Climbing ni ningún fabricante de plafones.",
       "printAction": "Imprimir este póster",
       "backToGym": "Volver al rocódromo"
     },
@@ -164,7 +164,7 @@
     "fallbackTitle": "Póster QR",
     "metaDescription": "Un código QR listo para imprimir. Los escaladores lo escanean para ver los bloques de aquí y registrar sus encadenes.",
     "scanStep": "Escanea el código con la cámara",
-    "openSource": "Boardsesh es gratis y de código abierto.",
+    "openSource": "点岩 es gratis y de código abierto.",
     "printedOn": "Impreso en {{monthYear}}",
     "layoutLabel": "Diseño del póster",
     "layouts": {
@@ -174,14 +174,14 @@
     },
     "unlistedNotice": "Cualquiera que escanee esto puede abrir el Spraywall.",
     "spray": {
-      "headline": "Este Spraywall está en Boardsesh",
+      "headline": "Este Spraywall está en 点岩",
       "pickStep": "Elige un bloque en la foto",
       "logStep": "Registra tu encadene o equipa el tuyo",
       "justInstalled": "¿Acabas de instalar la app? Escanea otra vez para abrir este Spraywall.",
       "backAction": "Volver al Spraywall"
     },
     "led": {
-      "headline": "Este plafón está en Boardsesh",
+      "headline": "Este plafón está en 点岩",
       "pickStep": "Elige un bloque y enciéndelo en el plafón",
       "logStep": "¿Encadenado? Registra tu encadene",
       "justInstalled": "¿Acabas de instalar la app? Escanea otra vez para abrir este plafón.",
@@ -401,7 +401,7 @@
       "scopeInvalidError": "Elige uno de los plafones del kiosco.",
       "installQrHeading": "QR de instalación",
       "installQrSwitch": "Mostrar el QR de instalación en cada plafón",
-      "installQrHelper": "Cada plafón muestra un código que los escaladores escanean para conseguir Boardsesh y registrar sus encadenes en ese muro.",
+      "installQrHelper": "Cada plafón muestra un código que los escaladores escanean para conseguir 点岩 y registrar sus encadenes en ese muro.",
       "discardTitle": "¿Descartar los cambios?",
       "discardBody": "Tus cambios de diseño aún no están guardados.",
       "keepEditing": "Seguir editando",
@@ -470,7 +470,7 @@
     },
     "aiAssistants": {
       "title": "Asistentes de IA",
-      "body": "Gestiona tus rocódromos con ChatGPT o Claude. Conecta tu cuenta de Boardsesh una sola vez.",
+      "body": "Gestiona tus rocódromos con ChatGPT o Claude. Conecta tu cuenta de 点岩 una sola vez.",
       "connect": "Conecta un asistente",
       "connections": "Gestiona las conexiones",
       "checking": "Comprobando las conexiones…",
@@ -478,7 +478,7 @@
       "paused": "El acceso del asistente está en pausa",
       "notConnected": "Aún no hay ningún asistente conectado",
       "statusUnavailable": "Comprueba tus conexiones en Ajustes",
-      "pilotBody": "Las conexiones con asistentes están en una prueba piloto solo por invitación. Espera una invitación de Boardsesh antes de iniciar sesión para conectar.",
+      "pilotBody": "Las conexiones con asistentes están en una prueba piloto solo por invitación. Espera una invitación de 点岩 antes de iniciar sesión para conectar.",
       "pilotDetails": "Lee cómo acceder a la prueba"
     }
   },
@@ -515,12 +515,12 @@
     "preview": {
       "heading": "Vista previa del kiosco",
       "sampleChip": "Muestra del acento",
-      "poweredByNote": "La insignia «Con la tecnología de Boardsesh» aparece en todos los kioscos e inserciones y no se puede quitar."
+      "poweredByNote": "La insignia «Con la tecnología de 点岩» aparece en todos los kioscos e inserciones y no se puede quitar."
     },
     "reset": {
       "button": "Restablecer la marca por defecto",
       "title": "¿Restablecer la marca?",
-      "body": "Borra tu logo y los tres colores. Los kioscos y las inserciones vuelven al aspecto de Boardsesh.",
+      "body": "Borra tu logo y los tres colores. Los kioscos y las inserciones vuelven al aspecto de 点岩.",
       "confirm": "Restablecer",
       "cancel": "Cancelar",
       "done": "Marca restablecida."

@@ -2,7 +2,7 @@
   "create": {
     "action": "Crear rocódromo",
     "title": "Añade tu rocódromo",
-    "description": "Pon tu rocódromo en el mapa y vincula los plafones que ya aparecen en Boardsesh.",
+    "description": "Pon tu rocódromo en el mapa y vincula los plafones que ya aparecen en 点岩.",
     "details": "Datos del rocódromo",
     "boards": "Plafones existentes",
     "continue": "Guardar y elegir plafones",
@@ -41,7 +41,7 @@
     }
   },
   "breadcrumb": {
-    "home": "Boardsesh",
+    "home": "点岩",
     "gyms": "Rocódromos"
   },
   "directory": {
@@ -53,21 +53,21 @@
     },
     "kilter": {
       "h1": "Rocódromos con un plafón Kilter",
-      "lead_one": "{{formattedCount}} rocódromo de Boardsesh tiene un plafón Kilter en la pared. La ficha muestra el ángulo al que está montado, así ves si encaja con tu proyecto.",
-      "lead_other": "{{formattedCount}} rocódromos de Boardsesh tienen un plafón Kilter en la pared. Cada ficha muestra el ángulo al que está montado, así ves cuál encaja con tu proyecto.",
-      "detail": "Son los propios escaladores quienes listan estos rocódromos, y Boardsesh no tiene relación con quienes fabrican los plafones. ¿Llevas uno de estos muros? Reclama la ficha y mantén los datos al día."
+      "lead_one": "{{formattedCount}} rocódromo de 点岩 tiene un plafón Kilter en la pared. La ficha muestra el ángulo al que está montado, así ves si encaja con tu proyecto.",
+      "lead_other": "{{formattedCount}} rocódromos de 点岩 tienen un plafón Kilter en la pared. Cada ficha muestra el ángulo al que está montado, así ves cuál encaja con tu proyecto.",
+      "detail": "Son los propios escaladores quienes listan estos rocódromos, y 点岩 no tiene relación con quienes fabrican los plafones. ¿Llevas uno de estos muros? Reclama la ficha y mantén los datos al día."
     },
     "moonboard": {
       "h1": "Rocódromos con un MoonBoard",
-      "lead_one": "{{formattedCount}} rocódromo de Boardsesh tiene un MoonBoard en la pared. La ficha muestra el ángulo al que está montado, así ves si encaja con tu proyecto.",
-      "lead_other": "{{formattedCount}} rocódromos de Boardsesh tienen un MoonBoard en la pared. Cada ficha muestra el ángulo al que está montado, así ves cuál encaja con tu proyecto.",
-      "detail": "Son los propios escaladores quienes listan estos rocódromos, y Boardsesh no tiene relación con quienes fabrican los plafones. ¿Llevas uno de estos muros? Reclama la ficha y mantén los datos al día."
+      "lead_one": "{{formattedCount}} rocódromo de 点岩 tiene un MoonBoard en la pared. La ficha muestra el ángulo al que está montado, así ves si encaja con tu proyecto.",
+      "lead_other": "{{formattedCount}} rocódromos de 点岩 tienen un MoonBoard en la pared. Cada ficha muestra el ángulo al que está montado, así ves cuál encaja con tu proyecto.",
+      "detail": "Son los propios escaladores quienes listan estos rocódromos, y 点岩 no tiene relación con quienes fabrican los plafones. ¿Llevas uno de estos muros? Reclama la ficha y mantén los datos al día."
     },
     "tension": {
       "h1": "Rocódromos con un plafón Tension",
-      "lead_one": "{{formattedCount}} rocódromo de Boardsesh tiene un plafón Tension en la pared. La ficha muestra el ángulo al que está montado, así ves si encaja con tu proyecto.",
-      "lead_other": "{{formattedCount}} rocódromos de Boardsesh tienen un plafón Tension en la pared. Cada ficha muestra el ángulo al que está montado, así ves cuál encaja con tu proyecto.",
-      "detail": "Son los propios escaladores quienes listan estos rocódromos, y Boardsesh no tiene relación con quienes fabrican los plafones. ¿Llevas uno de estos muros? Reclama la ficha y mantén los datos al día."
+      "lead_one": "{{formattedCount}} rocódromo de 点岩 tiene un plafón Tension en la pared. La ficha muestra el ángulo al que está montado, así ves si encaja con tu proyecto.",
+      "lead_other": "{{formattedCount}} rocódromos de 点岩 tienen un plafón Tension en la pared. Cada ficha muestra el ángulo al que está montado, así ves cuál encaja con tu proyecto.",
+      "detail": "Son los propios escaladores quienes listan estos rocódromos, y 点岩 no tiene relación con quienes fabrican los plafones. ¿Llevas uno de estos muros? Reclama la ficha y mantén los datos al día."
     },
     "source": "Las fichas proceden de datos públicos de ubicaciones de plafones y de escaladores."
   },
@@ -110,7 +110,7 @@
     "title": "Ahora mismo no podemos cargar la lista de rocódromos",
     "body": "Algo falla por nuestra parte. Espera un momento y recarga, o ve a la ficha de un rocódromo que ya conozcas.",
     "retry": "Recarga la lista",
-    "home": "Vuelve a Boardsesh"
+    "home": "Vuelve a 点岩"
   },
   "card": {
     "claimed": "Lo gestiona el rocódromo",
@@ -168,7 +168,7 @@
   },
   "links": {
     "heading": "Más formas de explorar",
-    "all": "Todos los rocódromos en Boardsesh",
+    "all": "Todos los rocódromos en 点岩",
     "kilter": "Rocódromos con un plafón Kilter",
     "moonboard": "Rocódromos con un MoonBoard",
     "tension": "Rocódromos con un plafón Tension"

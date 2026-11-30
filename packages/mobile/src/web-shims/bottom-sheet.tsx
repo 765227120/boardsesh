@@ -394,7 +394,7 @@ const AdaptiveBottomSheet = forwardRef<BottomSheetMethods, WebBottomSheetProps &
   function AdaptiveBottomSheet({ modal, surfaceSize = 'form', accessibilityLabel, onRequestClose, ...props }, ref) {
     const presentation = useWebSheetPresentation(surfaceSize);
     const [accessibleTitle, setAccessibleTitle] = useState<string>();
-    const label = accessibilityLabel ?? accessibleTitle ?? 'Boardsesh';
+    const label = accessibilityLabel ?? accessibleTitle ?? '点岩';
     const initialDialogOpen = !modal && props.index !== -1 && presentation.mode === 'dialog';
     const [dialogVisible, setDialogVisible] = useState(initialDialogOpen);
     const [touchVisible, setTouchVisible] = useState(!modal && props.index !== -1);

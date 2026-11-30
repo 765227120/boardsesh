@@ -18,7 +18,7 @@
     }
   },
   "breadcrumb": {
-    "home": "Boardsesh",
+    "home": "点岩",
     "gyms": "Palestre"
   },
   "directory": {
@@ -30,21 +30,21 @@
     },
     "kilter": {
       "h1": "Palestre con un Kilter Board",
-      "lead_one": "{{formattedCount}} palestra su Boardsesh ha un Kilter Board in parete. La scheda mostra l'inclinazione a cui è impostato, così capisci se va bene per il progetto a cui stai lavorando.",
-      "lead_other": "{{formattedCount}} palestre su Boardsesh hanno un Kilter Board in parete. Ogni scheda mostra l'inclinazione a cui è impostato, così capisci quale va bene per il progetto a cui stai lavorando.",
-      "detail": "Sono i climber stessi a elencare queste palestre, e Boardsesh non è affiliato a chi produce i pannelli. Gestisci una di queste palestre? Rivendica la scheda e tieni i dettagli in ordine."
+      "lead_one": "{{formattedCount}} palestra su 点岩 ha un Kilter Board in parete. La scheda mostra l'inclinazione a cui è impostato, così capisci se va bene per il progetto a cui stai lavorando.",
+      "lead_other": "{{formattedCount}} palestre su 点岩 hanno un Kilter Board in parete. Ogni scheda mostra l'inclinazione a cui è impostato, così capisci quale va bene per il progetto a cui stai lavorando.",
+      "detail": "Sono i climber stessi a elencare queste palestre, e 点岩 non è affiliato a chi produce i pannelli. Gestisci una di queste palestre? Rivendica la scheda e tieni i dettagli in ordine."
     },
     "moonboard": {
       "h1": "Palestre con una MoonBoard",
-      "lead_one": "{{formattedCount}} palestra su Boardsesh ha una MoonBoard in parete. La scheda mostra l'inclinazione a cui è impostata, così capisci se va bene per il progetto a cui stai lavorando.",
-      "lead_other": "{{formattedCount}} palestre su Boardsesh hanno una MoonBoard in parete. Ogni scheda mostra l'inclinazione a cui è impostata, così capisci quale va bene per il progetto a cui stai lavorando.",
-      "detail": "Sono i climber stessi a elencare queste palestre, e Boardsesh non è affiliato a chi produce i pannelli. Gestisci una di queste palestre? Rivendica la scheda e tieni i dettagli in ordine."
+      "lead_one": "{{formattedCount}} palestra su 点岩 ha una MoonBoard in parete. La scheda mostra l'inclinazione a cui è impostata, così capisci se va bene per il progetto a cui stai lavorando.",
+      "lead_other": "{{formattedCount}} palestre su 点岩 hanno una MoonBoard in parete. Ogni scheda mostra l'inclinazione a cui è impostata, così capisci quale va bene per il progetto a cui stai lavorando.",
+      "detail": "Sono i climber stessi a elencare queste palestre, e 点岩 non è affiliato a chi produce i pannelli. Gestisci una di queste palestre? Rivendica la scheda e tieni i dettagli in ordine."
     },
     "tension": {
       "h1": "Palestre con un Tension Board",
-      "lead_one": "{{formattedCount}} palestra su Boardsesh ha un Tension Board in parete. La scheda mostra l'inclinazione a cui è impostato, così capisci se va bene per il progetto a cui stai lavorando.",
-      "lead_other": "{{formattedCount}} palestre su Boardsesh hanno un Tension Board in parete. Ogni scheda mostra l'inclinazione a cui è impostato, così capisci quale va bene per il progetto a cui stai lavorando.",
-      "detail": "Sono i climber stessi a elencare queste palestre, e Boardsesh non è affiliato a chi produce i pannelli. Gestisci una di queste palestre? Rivendica la scheda e tieni i dettagli in ordine."
+      "lead_one": "{{formattedCount}} palestra su 点岩 ha un Tension Board in parete. La scheda mostra l'inclinazione a cui è impostato, così capisci se va bene per il progetto a cui stai lavorando.",
+      "lead_other": "{{formattedCount}} palestre su 点岩 hanno un Tension Board in parete. Ogni scheda mostra l'inclinazione a cui è impostato, così capisci quale va bene per il progetto a cui stai lavorando.",
+      "detail": "Sono i climber stessi a elencare queste palestre, e 点岩 non è affiliato a chi produce i pannelli. Gestisci una di queste palestre? Rivendica la scheda e tieni i dettagli in ordine."
     },
     "source": "Le schede provengono da dati pubblici sulle posizioni dei pannelli e dagli scalatori."
   },
@@ -87,7 +87,7 @@
     "title": "Al momento l'elenco delle palestre non è raggiungibile",
     "body": "Qualcosa non va da parte nostra. Aspetta un minuto e ricarica, oppure vai alla pagina di una palestra che già conosci.",
     "retry": "Ricarica l'elenco",
-    "home": "Torna a Boardsesh"
+    "home": "Torna a 点岩"
   },
   "card": {
     "claimed": "Gestita dalla palestra",
@@ -145,7 +145,7 @@
   },
   "links": {
     "heading": "Altri modi per sfogliare",
-    "all": "Tutte le palestre su Boardsesh",
+    "all": "Tutte le palestre su 点岩",
     "kilter": "Palestre con un Kilter Board",
     "moonboard": "Palestre con una MoonBoard",
     "tension": "Palestre con un Tension Board"
@@ -170,7 +170,7 @@
   "create": {
     "action": "Crea palestra",
     "title": "Aggiungi la tua palestra",
-    "description": "Metti la tua palestra sulla mappa, poi collega i pannelli già presenti su Boardsesh.",
+    "description": "Metti la tua palestra sulla mappa, poi collega i pannelli già presenti su 点岩.",
     "details": "Dettagli della palestra",
     "boards": "Pannelli esistenti",
     "continue": "Salva e scegli i pannelli",

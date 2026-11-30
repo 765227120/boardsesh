@@ -2,7 +2,7 @@
   "metadata": {
     "admin": {
       "title": "Admin Panel",
-      "description": "Boardsesh admin panel"
+      "description": "点岩 admin panel"
     },
     "retention": {
       "title": "Retention",
@@ -157,14 +157,14 @@
       "loadError": "Couldn’t load this conversation.",
       "loadOlder": "Load earlier messages",
       "empty": "Replies to this report will appear here.",
-      "staff": "Boardsesh",
+      "staff": "点岩",
       "reporter": "Reporter",
       "close": "Close",
       "retry": "Try again",
       "latestReply": "Latest reply",
       "publicNotice": "Replies are shared on the linked public GitHub issue.",
       "openGithub": "Reply on GitHub",
-      "githubHint": "To message the reporter, put /reply alone on the first line of a GitHub comment. Only authorized Boardsesh contributors can send these messages."
+      "githubHint": "To message the reporter, put /reply alone on the first line of a GitHub comment. Only authorized 点岩 contributors can send these messages."
     },
     "filters": {
       "reporter": "Reporter account ID",
@@ -175,7 +175,7 @@
   "retention": {
     "heading": "User retention",
     "subheading": "Of users who signed up in week W, what share were active on day N — classic Dn retention. Computed for both ticks (climbs logged) and any in-app activity.",
-    "definitions": "Cohort = signup week (UTC). Dn counts a user if they had activity in the 24-hour window starting N days after signup (so D7 = active exactly on day 7, not anytime in the first 7 days). Ticks = at least one climb logged in Boardsesh (Aurora-imported ticks excluded). Any activity = a tick, party-session host or join, favorite, playlist (created or pinned), follow (user, setter, or playlist), new-climb subscription, comment, vote, proposal vote, or feedback submission. Cohorts younger than the window show —.",
+    "definitions": "Cohort = signup week (UTC). Dn counts a user if they had activity in the 24-hour window starting N days after signup (so D7 = active exactly on day 7, not anytime in the first 7 days). Ticks = at least one climb logged in 点岩 (Aurora-imported ticks excluded). Any activity = a tick, party-session host or join, favorite, playlist (created or pinned), follow (user, setter, or playlist), new-climb subscription, comment, vote, proposal vote, or feedback submission. Cohorts younger than the window show —.",
     "back": "Back to admin",
     "table": {
       "cohortWeek": "Cohort week",
@@ -628,7 +628,7 @@
     "loadError": "Couldn't load registered boards.",
     "empty": "No boards match this search.",
     "owner": "Owner: {{name}}",
-    "systemOwner": "Boardsesh",
+    "systemOwner": "点岩",
     "noGym": "No gym linked",
     "editNamed": "Edit {{name}}",
     "results_one": "{{count}} board",

@@ -26,7 +26,7 @@
   "metadata": {
     "list": {
       "title": "Blocchi su {{boardName}} a {{angle}}°",
-      "description": "I blocchi più ripetuti su {{boardName}} a {{angle}}°. Scegline uno e illuminalo in parete con Boardsesh.",
+      "description": "I blocchi più ripetuti su {{boardName}} a {{angle}}°. Scegline uno e illuminalo in parete con 点岩.",
       "fallbackTitle": "Blocchi",
       "fallbackDescription": "Sfoglia i blocchi",
       "paginatedTitle": "Blocchi su {{boardName}} a {{angle}}° — Pagina {{page}}",
@@ -45,7 +45,7 @@
       "descriptionSends_one": "{{ascents}} ripetizione.",
       "descriptionSends_other": "{{ascents}} ripetizioni.",
       "descriptionRated": "Valutazione {{quality}} su 5.",
-      "descriptionCta": "Illuminalo in parete con Boardsesh.",
+      "descriptionCta": "Illuminalo in parete con 点岩.",
       "imageAlt": "{{climbName}} - {{grade}} sul pannello {{boardName}}",
       "imageAltUngraded": "{{climbName}} sul pannello {{boardName}}",
       "fallbackTitle": "Blocco",
@@ -145,9 +145,9 @@
     "anyFeet": "Piedi liberi"
   },
   "boardseshGrade": {
-    "title": "Grado Boardsesh",
-    "moonboardBody": "Per ora non abbiamo dati sui gradi della community per la MoonBoard. Registra su Boardsesh le tue ripetizioni sulla MoonBoard per aiutarci a sbloccarli.",
-    "woodsBody": "Per ora non abbiamo dati sui gradi della community per il Woods Board. Registra su Boardsesh le tue ripetizioni sul Woods Board per aiutarci a sbloccarli.",
+    "title": "Grado 点岩",
+    "moonboardBody": "Per ora non abbiamo dati sui gradi della community per la MoonBoard. Registra su 点岩 le tue ripetizioni sulla MoonBoard per aiutarci a sbloccarli.",
+    "woodsBody": "Per ora non abbiamo dati sui gradi della community per il Woods Board. Registra su 点岩 le tue ripetizioni sul Woods Board per aiutarci a sbloccarli.",
     "sprayBody": "Su una Spraywall è la crew a dare il grado a ogni blocco. La prima salita fissa il grado, poi ogni grado dato dai climber lo sposta.",
     "loadError": "Impossibile caricare il grado in questo momento.",
     "byAngle": "Com'è a ogni inclinazione",
@@ -157,8 +157,8 @@
     "setterCall": "Il grado del tracciatore",
     "hero": {
       "thisBoard": "Vecchio grado",
-      "everywhere": "Grado Boardsesh",
-      "thisBoardOnly": "Grado Boardsesh",
+      "everywhere": "Grado 点岩",
+      "thisBoardOnly": "Grado 点岩",
       "approx": "Circa {{amount}}"
     },
     "payoff": {
@@ -192,16 +192,16 @@
       "bodyRange": "Nessuno ha ancora salito questa inclinazione: probabile {{low}}–{{high}}, una stima approssimativa basata su come cambiano di solito gli altri pannelli con inclinazioni più o meno ripide."
     },
     "dumbbell": {
-      "legendBoardsesh": "Grado Boardsesh",
+      "legendBoardsesh": "Grado 点岩",
       "legendCrowd": "Vecchio grado",
       "legendSize": "Punto più grande = più ripetizioni",
-      "tapCaption_one": "{{angle}}° · vecchio grado {{crowd}} · grado Boardsesh {{boardsesh}} · {{count}} ripetizione",
-      "tapCaption_other": "{{angle}}° · vecchio grado {{crowd}} · grado Boardsesh {{boardsesh}} · {{count}} ripetizioni",
+      "tapCaption_one": "{{angle}}° · vecchio grado {{crowd}} · grado 点岩 {{boardsesh}} · {{count}} ripetizione",
+      "tapCaption_other": "{{angle}}° · vecchio grado {{crowd}} · grado 点岩 {{boardsesh}} · {{count}} ripetizioni",
       "tapCaptionAgree_one": "{{angle}}° · i due gradi coincidono · {{grade}} · {{count}} ripetizione",
       "tapCaptionAgree_other": "{{angle}}° · i due gradi coincidono · {{grade}} · {{count}} ripetizioni",
-      "tapCaptionEstimated": "{{angle}}° · grado Boardsesh {{boardsesh}} · stimato, non ancora salito",
-      "singleAngle_one": "A {{angle}}° · vecchio grado {{crowd}} · grado Boardsesh {{boardsesh}} · {{count}} ripetizione",
-      "singleAngle_other": "A {{angle}}° · vecchio grado {{crowd}} · grado Boardsesh {{boardsesh}} · {{count}} ripetizioni",
+      "tapCaptionEstimated": "{{angle}}° · grado 点岩 {{boardsesh}} · stimato, non ancora salito",
+      "singleAngle_one": "A {{angle}}° · vecchio grado {{crowd}} · grado 点岩 {{boardsesh}} · {{count}} ripetizione",
+      "singleAngle_other": "A {{angle}}° · vecchio grado {{crowd}} · grado 点岩 {{boardsesh}} · {{count}} ripetizioni",
       "crowdOnlyNote": "Non ci sono ancora abbastanza ripetizioni su più pannelli per confrontare per inclinazione."
     },
     "yours": {
@@ -969,7 +969,7 @@
   "frontDoor": {
     "breadcrumb": {
       "aria": "Breadcrumb",
-      "home": "Boardsesh",
+      "home": "点岩",
       "board": "{{boardName}}",
       "list": "Blocchi a {{angle}}°"
     },
@@ -1046,23 +1046,23 @@
       "wall": {
         "title": "Guarda cosa c’è sul pannello",
         "body": "Chi è al pannello vede in diretta quale blocco è illuminato in parete ora e quali lo erano prima.",
-        "alt": "Boardsesh che mostra il blocco illuminato in parete sopra l’elenco dei blocchi"
+        "alt": "点岩 che mostra il blocco illuminato in parete sopra l’elenco dei blocchi"
       },
       "boards": {
         "title": "Ogni pannello, una sola app",
         "body": "Un’app per tutti i tuoi pannelli. Funziona con Kilter, Tension, MoonBoard e altri.",
-        "alt": "Boardsesh su un Kilter Board, una Spraywall e un Tension Board"
+        "alt": "点岩 su un Kilter Board, una Spraywall e un Tension Board"
       },
       "logbook": {
         "title": "Un solo diario",
         "body": "Ogni ripetizione di ogni pannello in un unico posto.",
         "link": "Porta il tuo diario",
-        "alt": "Ripetizioni e progressi su tutti i pannelli nel profilo Boardsesh"
+        "alt": "Ripetizioni e progressi su tutti i pannelli nel profilo 点岩"
       },
       "workouts": {
         "title": "Allenamenti",
         "body": "4×4 e sessioni di volume al tuo grado, con timer integrato.",
-        "alt": "Impostazione di un allenamento di volume a V2 in Boardsesh"
+        "alt": "Impostazione di un allenamento di volume a V2 in 点岩"
       }
     },
     "community": {
@@ -1108,7 +1108,7 @@
     "keepLookingHeading": "Continua a cercare",
     "setterLink": "Altri blocchi di {{setter}}",
     "gymsLink": "Trova una palestra con dei pannelli",
-    "homeLink": "Home di Boardsesh",
+    "homeLink": "Home di 点岩",
     "photoAlt": "{{climbName}}, {{grade}}, illuminato sulla Spraywall {{wallName}}",
     "noPhoto": "Questa Spraywall non ha ancora una foto da mostrare.",
     "metadata": {
@@ -1118,16 +1118,16 @@
     "wall": {
       "summary": "Una Spraywall a {{angle}}° con {{holdCount}} prese.",
       "photoAlt": "La Spraywall {{wallName}}",
-      "openInApp": "Apri questa Spraywall nell'app Boardsesh per sfogliare i suoi blocchi, tracciare i tuoi e registrare le tue ripetizioni.",
+      "openInApp": "Apri questa Spraywall nell'app 点岩 per sfogliare i suoi blocchi, tracciare i tuoi e registrare le tue ripetizioni.",
       "openButton": "Apri nell'app",
-      "haveApp": "Hai già Boardsesh?",
+      "haveApp": "Hai già 点岩?",
       "install": {
         "helper": "Non hai ancora l'app? Scaricala e arrampica su questa Spraywall.",
         "scanAgain": "Hai appena installato? Scansiona di nuovo per aprire questa Spraywall."
       },
       "metadata": {
         "title": "{{wallName}} | Spraywall",
-        "description": "{{wallName}}, una Spraywall a {{angle}}°. Guarda la Spraywall e aprila nell'app Boardsesh.",
+        "description": "{{wallName}}, una Spraywall a {{angle}}°. Guarda la Spraywall e aprila nell'app 点岩.",
         "ogTitle": "{{wallName}} · Spraywall",
         "ogDescription_one": "Una Spraywall a {{angle}}° con {{count}} presa. Guarda la Spraywall e prova cosa c'è tracciato.",
         "ogDescription_other": "Una Spraywall a {{angle}}° con {{count}} prese. Guarda la Spraywall e prova cosa c'è tracciato."

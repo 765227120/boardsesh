@@ -10,7 +10,7 @@
     },
     "order": {
       "title": "建造图纸 {{licenceId}}",
-      "description": "一份 Boardsesh 建造图纸包的状态与下载。"
+      "description": "一份 点岩 建造图纸包的状态与下载。"
     }
   },
   "hero": {
@@ -28,7 +28,7 @@
       "bomLabel": "切割清单",
       "licenceLabel": "你的许可"
     },
-    "trademarkNote": "Boardsesh 与 Aurora Climbing、Kilter 或任何训练板制造商没有关联。这些图纸用于建造可安装你自行购买的岩点和 LED 的岩墙。",
+    "trademarkNote": "点岩 与 Aurora Climbing、Kilter 或任何训练板制造商没有关联。这些图纸用于建造可安装你自行购买的岩点和 LED 的岩墙。",
     "cta": "配置你的岩墙"
   },
   "tiers": {

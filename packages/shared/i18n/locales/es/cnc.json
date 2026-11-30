@@ -10,7 +10,7 @@
     },
     "order": {
       "title": "Plano de construcción {{licenceId}}",
-      "description": "Estado y descarga de un pack de construcción de Boardsesh."
+      "description": "Estado y descarga de un pack de construcción de 点岩."
     }
   },
   "hero": {
@@ -28,7 +28,7 @@
       "bomLabel": "Una lista de corte",
       "licenceLabel": "Tu licencia"
     },
-    "trademarkNote": "Boardsesh no está afiliado a Aurora Climbing, a Kilter ni a ningún fabricante de plafones. Estos son planos para construir un muro que funciona con presas y LEDs que compras por tu cuenta.",
+    "trademarkNote": "点岩 no está afiliado a Aurora Climbing, a Kilter ni a ningún fabricante de plafones. Estos son planos para construir un muro que funciona con presas y LEDs que compras por tu cuenta.",
     "cta": "Configura tu muro"
   },
   "tiers": {

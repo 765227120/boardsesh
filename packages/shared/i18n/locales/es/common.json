@@ -26,7 +26,7 @@
     "notifications": "Notificaciones",
     "userMenu": "Menú de usuario",
     "startClimbing": "Empieza a escalar en la app",
-    "home": "Inicio de Boardsesh",
+    "home": "Inicio de 点岩",
     "yourProfile": "Tu perfil",
     "openMenu": "Abrir menú"
   },
@@ -50,7 +50,7 @@
   },
   "share": {
     "profileTitle": "Perfil de escalada de {{name}}",
-    "profileText": "Mira el perfil de escalada de {{name}} en Boardsesh",
+    "profileText": "Mira el perfil de escalada de {{name}} en 点岩",
     "viewedFallbackName": "Escalador",
     "linkCopied": "¡Enlace copiado!",
     "shareFailed": "No se pudo compartir"
@@ -71,7 +71,7 @@
     "about": "Sobre",
     "whatsNew": "Novedades",
     "newBadge": "Nuevo",
-    "rateBoardsesh": "Valorar Boardsesh",
+    "rateBoardsesh": "Valorar 点岩",
     "reportBug": "Reportar un bug",
     "joinDiscord": "Únete a Discord",
     "logout": "Cerrar sesión",
@@ -288,7 +288,7 @@
     },
     "a11y": {
       "clearSearch": "Borrar la búsqueda",
-      "opensOutsideApp": "Se abre fuera de Boardsesh"
+      "opensOutsideApp": "Se abre fuera de 点岩"
     },
     "settings": {
       "title": "Ajustes",
@@ -326,7 +326,7 @@
         "title": "Aspecto del plafón",
         "rendererUnavailable": {
           "title": "Actualiza la app",
-          "body": "Esta versión todavía no puede dibujar el aspecto Aura. Actualiza Boardsesh para desbloquearlo — por ahora tu plafón se ve en modo Clásico."
+          "body": "Esta versión todavía no puede dibujar el aspecto Aura. Actualiza 点岩 para desbloquearlo — por ahora tu plafón se ve en modo Clásico."
         },
         "mode": {
           "title": "Renderizado",
@@ -440,7 +440,7 @@
         "accessibility": {
           "title": "Accesibilidad",
           "pageTitle": "Colores y formas de las presas",
-          "classicOnlyNote": "La forma, el grosor y el tamaño del marcador solo se aplican al renderizado Clásico. En Boardsesh, la silueta de la propia presa encendida es la forma — activa los glifos de rol de abajo para tener una pista basada en formas.",
+          "classicOnlyNote": "La forma, el grosor y el tamaño del marcador solo se aplican al renderizado Clásico. En 点岩, la silueta de la propia presa encendida es la forma — activa los glifos de rol de abajo para tener una pista basada en formas.",
           "roleGlyphs": {
             "label": "Glifos de rol",
             "note": "Añade una forma a cada presa encendida — un anillo, una barra o una X — para que los roles se sigan distinguiendo sin depender del color."
@@ -516,7 +516,7 @@
         "pickerSubtitle": "Ajusta primero la luminosidad, luego la saturación y el tono.",
         "shapeLabel": "Forma",
         "modeLabel": "Modo de color de presa",
-        "defaultCopy": "Boardsesh usará el color predeterminado de este tipo de presa y lo omitirá en los cambios de Bluetooth.",
+        "defaultCopy": "点岩 usará el color predeterminado de este tipo de presa y lo omitirá en los cambios de Bluetooth.",
         "hexLabel": "Hex",
         "invalidHex": "Usa un color hex como #33ccff.",
         "mode": {
@@ -571,7 +571,7 @@
           "cards": {
             "default": {
               "title": "Por defecto",
-              "subtitle": "Los colores con los que viene Boardsesh."
+              "subtitle": "Los colores con los que viene 点岩."
             },
             "protanopia": {
               "subtitle": "Se distinguen aunque los rojos se vean oscuros."
@@ -651,7 +651,7 @@
         "both": "Ambos"
       },
       "displayOptions": {
-        "boardseshGrades": "Mostrar grados Boardsesh",
+        "boardseshGrades": "Mostrar grados 点岩",
         "boardseshGradesDescription": "Grados calculados a partir de encadenes reales en varios plafones. El grado del setter se mantiene hasta que haya suficientes encadenes.",
         "personalGrades": "Usar mis grados",
         "personalGradesDescription": "Muestra el grado que le pusiste a un bloque en vez del de la comunidad, y ordena y filtra por él."
@@ -659,7 +659,7 @@
       "offline": {
         "title": "Sin conexión",
         "offlineMode": "Modo sin conexión",
-        "offlineModeDescription": "Deja de hablar con el servidor de Boardsesh hasta que lo desactives. Los plafones descargados siguen funcionando y tus encadenes quedan en cola en el móvil.",
+        "offlineModeDescription": "Deja de hablar con el servidor de 点岩 hasta que lo desactives. Los plafones descargados siguen funcionando y tus encadenes quedan en cola en el móvil.",
         "autoDownload": "Mantener los plafones sin conexión",
         "autoDownloadDescription": "Descarga todos los plafones que usas para explorarlos y registrar tus ascensos sin conexión. Los plafones nuevos se descargan automáticamente.",
         "downloadingAll_one": "Descargando 1 plafón para usarlo sin conexión",
@@ -673,7 +673,7 @@
         "title": "Idioma",
         "system": "Sistema",
         "description": "Sistema usa el idioma de tu dispositivo.",
-        "contributeTitle": "Ayuda a traducir Boardsesh",
+        "contributeTitle": "Ayuda a traducir 点岩",
         "contributeSubtitle": "Las traducciones las mantiene la comunidad. Abre los archivos de {{language}} en GitHub para corregir o añadir una frase."
       },
       "startup": {
@@ -704,12 +704,12 @@
         "downgradeConfirm": "Cerrar sesión igualmente",
         "downgradeCancel": "Seguir con la sesión",
         "failureTitle": "No se confirmó el cierre de sesión",
-        "failure": "Boardsesh no pudo confirmar el cierre de sesión. Vuelve a conectarte y cierra sesión de nuevo antes de dejar este dispositivo."
+        "failure": "点岩 no pudo confirmar el cierre de sesión. Vuelve a conectarte y cierra sesión de nuevo antes de dejar este dispositivo."
       },
       "previews": {
         "title": "Vistas previas",
         "promptOnLaunchTitle": "Mostrar vistas previas al iniciar",
-        "promptOnLaunchSubtitle": "Se aplica la próxima vez que inicies Boardsesh",
+        "promptOnLaunchSubtitle": "Se aplica la próxima vez que inicies 点岩",
         "pickTitle": "Prueba una vista previa de PR",
         "pickSubtitle": "Prueba un cambio antes de que salga y cuéntanos qué tal",
         "testPlanTitle": "Plan de pruebas #{{prNumber}}",
@@ -740,7 +740,7 @@
           "climberLogs": "Registros de escaladores",
           "setterNotes": "Notas del setter",
           "betaVideos": "Vídeos de beta",
-          "boardseshGrade": "Grado Boardsesh",
+          "boardseshGrade": "Grado 点岩",
           "community": "Comunidad",
           "similarClimbs": "Bloques similares"
         },
@@ -898,7 +898,7 @@
         "modeAfterTickHint": "Tu descanso vuelve a empezar cada vez que registras un intento o un encadene.",
         "modeOnTheMinuteHint": "Ventanas fijas desde que lo activas. Registrar intentos o encadenes nunca reinicia el reloj.",
         "autoAdvance": "Pasar al siguiente bloque",
-        "autoAdvanceHint": "Lo enciende en el plafón por ti, solo con Boardsesh abierto.",
+        "autoAdvanceHint": "Lo enciende en el plafón por ti, solo con 点岩 abierto.",
         "autoAdvanceBlocked": "Solo quien tiene el plafón puede mover la cola.",
         "autoAdvanceNeedsLength": "Elige una duración de descanso para mover la cola automáticamente.",
         "cuesTitle": "Avisos",
@@ -949,71 +949,71 @@
       "dismiss": "Entendido"
     },
     "about": {
-      "title": "Sobre Boardsesh",
-      "heroTitle": "Boardsesh",
+      "title": "Sobre 点岩",
+      "heroTitle": "点岩",
       "heroBody": "Controla tu plafón desde el móvil: encuentra bloques, prepara encadenes, ilumina el muro y mantén la sesión en marcha.",
-      "sectionTitle": "Para qué sirve Boardsesh",
+      "sectionTitle": "Para qué sirve 点岩",
       "whatItDoesTitle": "Escala sin saltar entre apps",
       "whatItDoesBody": "Busca, encola, ilumina, registra y comparte bloques desde un solo sitio mientras te concentras en el muro.",
       "boardsTitle": "Para tus plafones",
-      "boardsBody": "Boardsesh soporta sesiones en tus plafones Kilter, Tension y MoonBoard sin presentarse como app oficial.",
+      "boardsBody": "点岩 soporta sesiones en tus plafones Kilter, Tension y MoonBoard sin presentarse como app oficial.",
       "openTitle": "Construido en abierto",
       "openBody": "El proyecto es open source para que los escaladores puedan reportar fallos, pedir funciones y ayudar a decidir lo siguiente.",
-      "independentBody": "Boardsesh no está afiliado ni respaldado por Aurora Climbing, Kilter, Tension, Moon Climbing ni ningún fabricante de plafones.",
+      "independentBody": "点岩 no está afiliado ni respaldado por Aurora Climbing, Kilter, Tension, Moon Climbing ni ningún fabricante de plafones.",
       "viewOnGithub": "Ver en GitHub",
       "emailPartners": "Escríbenos",
       "joinDiscord": "Únete a Discord",
       "partnerTitle": "Colabora oficialmente con nosotros",
-      "partnerBody": "Boardsesh funciona con Kilter, Tension y MoonBoard desde fuera. Si fabricas plafones y quieres crear algo oficial juntos, nos encantaría hablar.",
+      "partnerBody": "点岩 funciona con Kilter, Tension y MoonBoard desde fuera. Si fabricas plafones y quieres crear algo oficial juntos, nos encantaría hablar.",
       "acknowledgementsLink": "Agradecimientos",
-      "acknowledgementsLinkBody": "Las personas detrás de Boardsesh",
+      "acknowledgementsLinkBody": "Las personas detrás de 点岩",
       "shareApp": {
-        "link": "Comparte Boardsesh",
+        "link": "Comparte 点岩",
         "linkBody": "Código QR para los móviles de tu grupo",
-        "title": "Comparte Boardsesh",
+        "title": "Comparte 点岩",
         "body": "Que tu grupo escanee esto con la cámara del móvil para bajarse la app.",
         "appStore": "App Store",
         "googlePlay": "Google Play",
         "storeToggleLabel": "Tienda",
-        "qrLabelIos": "Código QR de Boardsesh en la App Store",
-        "qrLabelAndroid": "Código QR de Boardsesh en Google Play",
+        "qrLabelIos": "Código QR de 点岩 en la App Store",
+        "qrLabelAndroid": "Código QR de 点岩 en Google Play",
         "copyLink": "Copiar enlace",
         "share": "Compartir",
         "copied": "Enlace copiado",
         "copyFailed": "No se ha podido copiar el enlace",
         "messageCopied": "Mensaje copiado",
         "messageCopyFailed": "No se ha podido copiar el mensaje",
-        "message": "Bájate Boardsesh para tus sesiones de plafón.\niPhone: {{iosUrl}}\nAndroid: {{androidUrl}}"
+        "message": "Bájate 点岩 para tus sesiones de plafón.\niPhone: {{iosUrl}}\nAndroid: {{androidUrl}}"
       }
     },
     "acknowledgements": {
       "title": "Agradecimientos",
-      "intro": "Boardsesh existe gracias a quienes lo construyen, lo apoyan y aguantan que no pare de hablar de plafones. Gracias.",
+      "intro": "点岩 existe gracias a quienes lo construyen, lo apoyan y aguantan que no pare de hablar de plafones. Gracias.",
       "openSourceRootsTitle": "Orígenes de código abierto",
-      "openSourceRootsBody": "Empecé con un fork de Climbdex. A medida que crecía la idea, abrí un repositorio propio para Boardsesh. Climbdex y BoardLib sentaron las bases de cómo importamos los bloques. Gracias a Luke Emery-Fertitta por crear ambos proyectos.",
+      "openSourceRootsBody": "Empecé con un fork de Climbdex. A medida que crecía la idea, abrí un repositorio propio para 点岩. Climbdex y BoardLib sentaron las bases de cómo importamos los bloques. Gracias a Luke Emery-Fertitta por crear ambos proyectos.",
       "contributorsTitle": "Colaboradores",
       "contributorsBody": "Todas las personas que han aportado código, arreglos e ideas en GitHub.",
       "sponsorsTitle": "Patrocinadores",
       "sponsorsBody": "Escaladores que mantienen esto en marcha a través de GitHub Sponsors.",
       "sponsorsEmpty": "Aún no hay patrocinadores, ¿quieres ser el primero?",
       "privateSponsorsThanks": "y {{count}} más patrocinando en privado — gracias también",
-      "becomeSponsor": "Apoya Boardsesh",
-      "supportFallback": "Boardsesh es gratis y lo financia la comunidad. {{url}}",
+      "becomeSponsor": "Apoya 点岩",
+      "supportFallback": "点岩 es gratis y lo financia la comunidad. {{url}}",
       "poweredByTitle": "Con tecnología de",
-      "xpremBody": "Mercure Technologies le dio a Boardsesh una licencia enterprise de xprem, el servidor detrás de nuestras actualizaciones over-the-air. Por eso las correcciones llegan a tu móvil sin esperar la revisión de la tienda de apps, y por eso puedes probar una versión preliminar desde Novedades.",
+      "xpremBody": "Mercure Technologies le dio a 点岩 una licencia enterprise de xprem, el servidor detrás de nuestras actualizaciones over-the-air. Por eso las correcciones llegan a tu móvil sin esperar la revisión de la tienda de apps, y por eso puedes probar una versión preliminar desde Novedades.",
       "personalTitle": "Agradecimientos personales",
       "discordTitle": "Toda la gente de nuestro Discord",
       "discordBody": "Gracias por la beta, la motivación y los reportes de fallos. Toca para unirte.",
       "friendsTitle": "La cuerda",
-      "friendsBody": "{{names}}, gracias por seguir queriendo sesionar conmigo, a pesar de haberles obligado a todos a hacer beta testing en vez de escalar. Vuestra experiencia real ha ayudado mucho a marcar el rumbo de Boardsesh.",
+      "friendsBody": "{{names}}, gracias por seguir queriendo sesionar conmigo, a pesar de haberles obligado a todos a hacer beta testing en vez de escalar. Vuestra experiencia real ha ayudado mucho a marcar el rumbo de 点岩.",
       "alexBody": "Por dar feedback de diseño desde su retiro al otro lado del mundo — espero que volvamos a coincidir en la pared algún día.",
-      "dogBody": "Gracias a Scout por todo el apoyo emocional, es la verdadera MVP de Boardsesh. A pesar de no escalar y solo querer ser una perra de playa.",
+      "dogBody": "Gracias a Scout por todo el apoyo emocional, es la verdadera MVP de 点岩. A pesar de no escalar y solo querer ser una perra de playa.",
       "ossLicensesLink": "Licencias open source",
-      "ossLicensesBody": "El software open source con el que se construye Boardsesh"
+      "ossLicensesBody": "El software open source con el que se construye 点岩"
     },
     "licenses": {
       "title": "Licencias open source",
-      "intro": "Boardsesh se construye con estos paquetes open source. Gracias a quienes los mantienen.",
+      "intro": "点岩 se construye con estos paquetes open source. Gracias a quienes los mantienen.",
       "viewSource": "Ver código",
       "close": "Cerrar"
     },
@@ -1059,7 +1059,7 @@
       },
       "link": {
         "title": "Trae contigo tus encadenes de {{boardName}}",
-        "body": "Tu cuenta de {{boardName}} es independiente de Boardsesh. Vincúlala para traer tus encadenes a tu logbook.",
+        "body": "Tu cuenta de {{boardName}} es independiente de 点岩. Vincúlala para traer tus encadenes a tu logbook.",
         "footnote": "Para vincular necesitas tu usuario de {{boardName}}, no tu correo.",
         "continue": "Vincular mi cuenta de {{boardName}}",
         "skip": "Ahora no",
@@ -1101,7 +1101,7 @@
       },
       "updateReady": {
         "title": "Actualización lista",
-        "message": "¿Reiniciar Boardsesh ahora para usar la última versión?",
+        "message": "¿Reiniciar 点岩 ahora para usar la última versión?",
         "restart": "Reiniciar",
         "later": "Más tarde"
       },
@@ -1155,7 +1155,7 @@
       },
       "offlineMode": {
         "title": "El modo sin conexión está activado",
-        "body": "No se habla con el servidor de Boardsesh hasta que lo desactives. Los plafones descargados siguen funcionando.",
+        "body": "No se habla con el servidor de 点岩 hasta que lo desactives. Los plafones descargados siguen funcionando.",
         "pill": "Modo sin conexión",
         "goOnline": "Conectarte"
       },
@@ -1177,7 +1177,7 @@
     "offlineState": {
       "title": "Sin conexión",
       "body": "Esto necesita conexión. Los plafones que has descargado se siguen explorando, buscando y registrando sin conexión.",
-      "serverTitle": "Ahora mismo no podemos conectar con Boardsesh",
+      "serverTitle": "Ahora mismo no podemos conectar con 点岩",
       "serverBody": "Esto necesita nuestro servidor. Los plafones descargados se siguen explorando, buscando y registrando, y tus encadenes esperan en el móvil.",
       "offlineModeTitle": "El modo sin conexión está activado",
       "offlineModeBody": "Esto necesita conexión. Desactiva el modo sin conexión desde el aviso o en Ajustes para cargarlo.",
@@ -1186,7 +1186,7 @@
       "retry": "Reintentar"
     },
     "storePrompt": {
-      "title": "Consigue la app de Boardsesh",
+      "title": "Consigue la app de 点岩",
       "body": "Enciende tu plafón y registra cada encadene, incluso sin conexión.",
       "googlePlay": "Disponible en Google Play",
       "appStore": "Descárgala en el App Store",
@@ -1206,14 +1206,14 @@
       "unknown": "Desconocido"
     },
     "supportAsks": {
-      "accountRow": "Apoya Boardsesh",
-      "cardTitle": "Ayuda a construir Boardsesh",
-      "cardBody": "Boardsesh es gratis para quien escala. El apoyo mensual paga el tiempo que lleva construirlo.",
+      "accountRow": "Apoya 点岩",
+      "cardTitle": "Ayuda a construir 点岩",
+      "cardBody": "点岩 es gratis para quien escala. El apoyo mensual paga el tiempo que lleva construirlo.",
       "giveMonthly": "Aportar cada mes",
       "giveOnce": "Aportar una vez",
       "hideCard": "Ocultar esta tarjeta",
       "settingTitle": "Mostrar peticiones de apoyo",
-      "settingFooter": "Una fila «Apoya Boardsesh» en Cuenta y una tarjeta en Inicio la primera semana de cada mes."
+      "settingFooter": "Una fila «Apoya 点岩» en Cuenta y una tarjeta en Inicio la primera semana de cada mes."
     }
   },
   "lightControl": {
@@ -1244,19 +1244,19 @@
     "attempts_other": "{{count}} intentos"
   },
   "capacitorRetirement": {
-    "title": "Boardsesh tiene una app nueva",
-    "description": "Esta versión ya no está en servicio. Descarga la nueva Boardsesh y tu logbook, tus sesiones y tu grupo se van contigo.",
+    "title": "点岩 tiene una app nueva",
+    "description": "Esta versión ya no está en servicio. Descarga la nueva 点岩 y tu logbook, tus sesiones y tu grupo se van contigo.",
     "cta": "Descargar la nueva app",
     "fallbackCta": "Abrir la página de la tienda"
   },
   "footer": {
     "tagline": "Tus plafones. Una app. Gratis para tu próxima sesión.",
     "navLabel": "Pie de página",
-    "trademarkNote": "Compatible con los plafones {{boards}}. Boardsesh es independiente y no está creado ni respaldado por ningún fabricante, incluido Aurora Climbing. Las marcas pertenecen a sus titulares.",
+    "trademarkNote": "Compatible con los plafones {{boards}}. 点岩 es independiente y no está creado ni respaldado por ningún fabricante, incluido Aurora Climbing. Las marcas pertenecen a sus titulares.",
     "storeTrademarks": "Apple y el logotipo de Apple son marcas comerciales de Apple Inc., registradas en EE. UU. y otros países. App Store es una marca de servicio de Apple Inc. Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
     "links": {
       "about": "Sobre nosotros",
-      "support": "Apoya Boardsesh",
+      "support": "Apoya 点岩",
       "help": "Ayuda",
       "playlists": "Listas",
       "auroraMigration": "Trae tu logbook",
@@ -1298,11 +1298,11 @@
   },
   "chineseTranslation": {
     "title": "Ayúdanos con el chino de escalada",
-    "body": "Te damos la bienvenida a Boardsesh en chino simplificado. Usamos IA para traducir la app y algunos términos de escalada pueden sonar poco naturales.",
+    "body": "Te damos la bienvenida a 点岩 en chino simplificado. Usamos IA para traducir la app y algunos términos de escalada pueden sonar poco naturales.",
     "terms": "¿Cómo llamas a un encadenamiento, un flash, la beta o un Spraywall? Ayúdanos a elegir las palabras que usan quienes escalan.",
     "invitation": "Comparte tus sugerencias en nuestro formulario de Google. Es opcional y puedes volver a encontrarlo en Ajustes → General → Ayudar a traducir.",
     "openForm": "Ayudar con los términos de escalada",
-    "continue": "Continuar a Boardsesh",
+    "continue": "Continuar a 点岩",
     "formPending": "Nuestro formulario de terminología aún no está listo. Puedes colaborar desde Ayudar a traducir en Ajustes → General.",
     "formDescription": "Rellena nuestro formulario de Google para ayudarnos a elegir términos de escalada naturales en chino."
   }

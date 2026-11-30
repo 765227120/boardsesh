@@ -144,7 +144,7 @@ async function performRegistration(
       return true;
     if (Platform.OS === 'android')
       await Notifications.setNotificationChannelAsync('default', {
-        name: 'Boardsesh',
+        name: '点岩',
         importance: Notifications.AndroidImportance.DEFAULT,
       });
     const permission = await Notifications.getPermissionsAsync();

@@ -12,7 +12,7 @@
     },
     "a11y": {
       "clearSearch": "Clear search",
-      "opensOutsideApp": "Opens outside Boardsesh"
+      "opensOutsideApp": "Opens outside 点岩"
     },
     "settings": {
       "title": "Settings",
@@ -50,7 +50,7 @@
         "title": "Board look",
         "rendererUnavailable": {
           "title": "Update the app",
-          "body": "This build can't draw the Aura look yet. Update Boardsesh to unlock it — for now your board renders in Classic."
+          "body": "This build can't draw the Aura look yet. Update 点岩 to unlock it — for now your board renders in Classic."
         },
         "mode": {
           "title": "Render",
@@ -75,7 +75,7 @@
             "maxContrast": "The strongest wash and filled holds.",
             "auraBold": "A wider, harder glow that carries across the room.",
             "auraOutline": "A solid outline on each hold, with a tight glow.",
-            "classic": "The circle markers Boardsesh has always drawn.",
+            "classic": "The circle markers 点岩 has always drawn.",
             "custom": "Tune every part of the look yourself."
           },
           "activeBadge": "Active",
@@ -164,7 +164,7 @@
         "accessibility": {
           "title": "Accessibility",
           "pageTitle": "Hold colours & shapes",
-          "classicOnlyNote": "Marker shape, brush, and size only apply to the Classic render. In Boardsesh, the lit hold's own silhouette is the shape — turn on role glyphs below for a shape-based cue instead.",
+          "classicOnlyNote": "Marker shape, brush, and size only apply to the Classic render. In 点岩, the lit hold's own silhouette is the shape — turn on role glyphs below for a shape-based cue instead.",
           "roleGlyphs": {
             "label": "Role glyphs",
             "note": "Adds a shape to each lit hold — a ring, bar, or X — so roles stay easy to tell apart without colour."
@@ -240,7 +240,7 @@
         "pickerSubtitle": "Set the lightness first, then saturation and hue.",
         "shapeLabel": "Shape",
         "modeLabel": "Hold colour mode",
-        "defaultCopy": "Boardsesh will use the default colour for this hold type and skip it in Bluetooth overrides.",
+        "defaultCopy": "点岩 will use the default colour for this hold type and skip it in Bluetooth overrides.",
         "hexLabel": "Hex",
         "invalidHex": "Use a hex colour like #33ccff.",
         "mode": {
@@ -295,7 +295,7 @@
           "cards": {
             "default": {
               "title": "Default",
-              "subtitle": "The colours Boardsesh ships with."
+              "subtitle": "The colours 点岩 ships with."
             },
             "protanopia": {
               "subtitle": "Stays apart when reds look dark."
@@ -375,7 +375,7 @@
         "both": "Both"
       },
       "displayOptions": {
-        "boardseshGrades": "Show Boardsesh grades",
+        "boardseshGrades": "Show 点岩 grades",
         "boardseshGradesDescription": "Grades built from real sends across boards. The setter's grade stays until enough sends come in.",
         "personalGrades": "Use my grades",
         "personalGradesDescription": "Show the grade you gave a climb instead of the crowd's, and sort and filter by it."
@@ -383,7 +383,7 @@
       "offline": {
         "title": "Offline",
         "offlineMode": "Offline mode",
-        "offlineModeDescription": "Stop talking to the Boardsesh server until you turn this off. Downloaded boards keep working and sends queue up on your phone.",
+        "offlineModeDescription": "Stop talking to the 点岩 server until you turn this off. Downloaded boards keep working and sends queue up on your phone.",
         "autoDownload": "Keep boards offline",
         "autoDownloadDescription": "Download every board you use so you can browse and log sends with no signal. New boards download automatically.",
         "downloadingAll_one": "Downloading 1 board for offline",
@@ -397,7 +397,7 @@
         "title": "Language",
         "system": "System",
         "description": "System follows your device language.",
-        "contributeTitle": "Help translate Boardsesh",
+        "contributeTitle": "Help translate 点岩",
         "contributeSubtitle": "These come from the community. Open the {{language}} files on GitHub to fix or add a phrase."
       },
       "startup": {
@@ -428,12 +428,12 @@
         "downgradeConfirm": "Sign out anyway",
         "downgradeCancel": "Stay signed in",
         "failureTitle": "Sign-out wasn't confirmed",
-        "failure": "Boardsesh couldn't confirm sign-out. Reconnect and sign out again before leaving this device."
+        "failure": "点岩 couldn't confirm sign-out. Reconnect and sign out again before leaving this device."
       },
       "previews": {
         "title": "Previews",
         "promptOnLaunchTitle": "Show previews on launch",
-        "promptOnLaunchSubtitle": "Applies the next time you launch Boardsesh",
+        "promptOnLaunchSubtitle": "Applies the next time you launch 点岩",
         "pickTitle": "Test a PR preview",
         "pickSubtitle": "Try a change before it ships and tell us how it went",
         "testPlanTitle": "Test plan #{{prNumber}}",
@@ -464,7 +464,7 @@
           "climberLogs": "Climber logs",
           "setterNotes": "Setter’s notes",
           "betaVideos": "Beta videos",
-          "boardseshGrade": "Boardsesh grade",
+          "boardseshGrade": "点岩 grade",
           "community": "Community",
           "similarClimbs": "Similar climbs"
         },
@@ -622,7 +622,7 @@
         "modeAfterTickHint": "Your rest restarts every time you log an attempt or a send.",
         "modeOnTheMinuteHint": "Fixed windows from the moment you turn it on. Logging attempts or sends never resets the clock.",
         "autoAdvance": "Move to the next climb",
-        "autoAdvanceHint": "Lights it on the wall for you, only while Boardsesh is open.",
+        "autoAdvanceHint": "Lights it on the wall for you, only while 点岩 is open.",
         "autoAdvanceBlocked": "Only the climber holding the board can move the queue.",
         "autoAdvanceNeedsLength": "Pick a rest length to move the queue automatically.",
         "cuesTitle": "Cues",
@@ -674,70 +674,70 @@
     },
     "about": {
       "title": "About",
-      "heroTitle": "Boardsesh",
+      "heroTitle": "点岩",
       "heroBody": "Run your board from your phone: find climbs, line up sends, light the wall, and keep the session moving.",
-      "sectionTitle": "What Boardsesh is for",
+      "sectionTitle": "What 点岩 is for",
       "whatItDoesTitle": "Climb without app-hopping",
       "whatItDoesBody": "Search, queue, light, log, and share climbs from one place while you stay focused on the wall.",
       "boardsTitle": "For your boards",
-      "boardsBody": "Boardsesh supports sessions on your Kilter, Tension, and MoonBoard setups without pretending to be an official app.",
+      "boardsBody": "点岩 supports sessions on your Kilter, Tension, and MoonBoard setups without pretending to be an official app.",
       "openTitle": "Built in the open",
       "openBody": "The project is open source so climbers can report rough edges, request features, and help steer what comes next.",
-      "independentBody": "Boardsesh is not affiliated with or endorsed by Aurora Climbing, Kilter, Tension, Moon Climbing, or any board manufacturer.",
+      "independentBody": "点岩 is not affiliated with or endorsed by Aurora Climbing, Kilter, Tension, Moon Climbing, or any board manufacturer.",
       "viewOnGithub": "View on GitHub",
       "emailPartners": "Email us",
       "joinDiscord": "Join Discord",
       "partnerTitle": "Partner with us officially",
-      "partnerBody": "Boardsesh works with Kilter, Tension, and MoonBoard from the outside. If you build boards and want to make something official together, we're keen to talk.",
+      "partnerBody": "点岩 works with Kilter, Tension, and MoonBoard from the outside. If you build boards and want to make something official together, we're keen to talk.",
       "acknowledgementsLink": "Acknowledgements",
-      "acknowledgementsLinkBody": "The people behind Boardsesh",
+      "acknowledgementsLinkBody": "The people behind 点岩",
       "shareApp": {
-        "link": "Share Boardsesh",
+        "link": "Share 点岩",
         "linkBody": "QR code for your crew's phones",
-        "title": "Share Boardsesh",
+        "title": "Share 点岩",
         "body": "Have your crew scan this with their phone camera to get the app.",
         "appStore": "App Store",
         "googlePlay": "Google Play",
         "storeToggleLabel": "Store",
-        "qrLabelIos": "QR code for Boardsesh on the App Store",
-        "qrLabelAndroid": "QR code for Boardsesh on Google Play",
+        "qrLabelIos": "QR code for 点岩 on the App Store",
+        "qrLabelAndroid": "QR code for 点岩 on Google Play",
         "copyLink": "Copy link",
         "share": "Share",
         "copied": "Link copied",
         "copyFailed": "Couldn't copy the link",
         "messageCopied": "Message copied",
         "messageCopyFailed": "Couldn't copy the message",
-        "message": "Get Boardsesh for your board sessions.\niPhone: {{iosUrl}}\nAndroid: {{androidUrl}}"
+        "message": "Get 点岩 for your board sessions.\niPhone: {{iosUrl}}\nAndroid: {{androidUrl}}"
       }
     },
     "acknowledgements": {
       "title": "Acknowledgements",
-      "intro": "Boardsesh exists because of the people who build it, back it, and put up with endless board talk. Thank you.",
+      "intro": "点岩 exists because of the people who build it, back it, and put up with endless board talk. Thank you.",
       "openSourceRootsTitle": "Open source roots",
-      "openSourceRootsBody": "I started with a fork of Climbdex. As the idea grew, I started a separate repo for Boardsesh. Climbdex and BoardLib laid the groundwork for how we import climbs. Thanks to Luke Emery-Fertitta for creating both.",
+      "openSourceRootsBody": "I started with a fork of Climbdex. As the idea grew, I started a separate repo for 点岩. Climbdex and BoardLib laid the groundwork for how we import climbs. Thanks to Luke Emery-Fertitta for creating both.",
       "contributorsTitle": "Contributors",
       "contributorsBody": "Everyone who's shipped code, fixes, and ideas on GitHub.",
       "sponsorsTitle": "Sponsors",
       "sponsorsBody": "Climbers keeping the lights on through GitHub Sponsors.",
       "sponsorsEmpty": "No sponsors yet — want to be the first?",
       "privateSponsorsThanks": "and {{count}} more sponsoring privately — thank you too",
-      "becomeSponsor": "Support Boardsesh",
-      "supportFallback": "Boardsesh is free and community-funded. {{url}}",
+      "becomeSponsor": "Support 点岩",
+      "supportFallback": "点岩 is free and community-funded. {{url}}",
       "poweredByTitle": "Powered by",
-      "xpremBody": "Mercure Technologies gave Boardsesh an enterprise license for xprem, the server behind our over-the-air updates. It's why fixes reach your phone without waiting on an app store review, and why you can try a preview build from What's New.",
+      "xpremBody": "Mercure Technologies gave 点岩 an enterprise license for xprem, the server behind our over-the-air updates. It's why fixes reach your phone without waiting on an app store review, and why you can try a preview build from What's New.",
       "personalTitle": "Personal thanks",
       "discordTitle": "Everyone on our Discord",
       "discordBody": "Thanks for the beta, the psyche, and the bug reports. Tap to join.",
       "friendsTitle": "The crew",
-      "friendsBody": "{{names}}, thanks for still wanting to sesh with me, despite me forcing everyone to beta test instead of climb. Your real world feedback has really helped set direction for Boardsesh.",
+      "friendsBody": "{{names}}, thanks for still wanting to sesh with me, despite me forcing everyone to beta test instead of climb. Your real world feedback has really helped set direction for 点岩.",
       "alexBody": "For providing design feedback while in retirement from the other side of the globe — hope to cross climbing paths again some day.",
-      "dogBody": "Thanks Scout for all the emotional support, she's the real MVP of Boardsesh. Despite not even climbing and just wanting to be a beach dog.",
+      "dogBody": "Thanks Scout for all the emotional support, she's the real MVP of 点岩. Despite not even climbing and just wanting to be a beach dog.",
       "ossLicensesLink": "Open source licenses",
-      "ossLicensesBody": "The open source software Boardsesh is built on"
+      "ossLicensesBody": "The open source software 点岩 is built on"
     },
     "licenses": {
       "title": "Open source licenses",
-      "intro": "Boardsesh is built with these open source packages. Thank you to their maintainers.",
+      "intro": "点岩 is built with these open source packages. Thank you to their maintainers.",
       "viewSource": "View source",
       "close": "Close"
     },
@@ -783,7 +783,7 @@
       },
       "link": {
         "title": "Bring your {{boardName}} sends with you",
-        "body": "Your {{boardName}} account is separate from Boardsesh. Link it to bring your sends into your logbook.",
+        "body": "Your {{boardName}} account is separate from 点岩. Link it to bring your sends into your logbook.",
         "footnote": "Linking needs your {{boardName}} username, not your email.",
         "continue": "Link my {{boardName}} account",
         "skip": "Not now",
@@ -825,7 +825,7 @@
       },
       "updateReady": {
         "title": "Update ready",
-        "message": "Restart Boardsesh now to use the latest version?",
+        "message": "Restart 点岩 now to use the latest version?",
         "restart": "Restart",
         "later": "Later"
       },
@@ -879,7 +879,7 @@
       },
       "offlineMode": {
         "title": "Offline mode is on",
-        "body": "No more talking to the Boardsesh server until you turn it off. Downloaded boards keep working.",
+        "body": "No more talking to the 点岩 server until you turn it off. Downloaded boards keep working.",
         "pill": "Offline mode",
         "goOnline": "Go online"
       },
@@ -901,7 +901,7 @@
     "offlineState": {
       "title": "No signal",
       "body": "This one needs a connection. Boards you've downloaded still browse, search and log offline.",
-      "serverTitle": "Can't reach Boardsesh right now",
+      "serverTitle": "Can't reach 点岩 right now",
       "serverBody": "This one needs our server. Downloaded boards still browse, search and log, and your sends wait on your phone.",
       "offlineModeTitle": "Offline mode is on",
       "offlineModeBody": "This one needs a connection. Turn Offline mode off from the banner or in Settings to load it.",
@@ -910,7 +910,7 @@
       "retry": "Try again"
     },
     "storePrompt": {
-      "title": "Get the Boardsesh app",
+      "title": "Get the 点岩 app",
       "body": "Light up your board and log every send, even with no signal.",
       "googlePlay": "Get it on Google Play",
       "appStore": "Download on the App Store",
@@ -930,14 +930,14 @@
       "unknown": "Unknown"
     },
     "supportAsks": {
-      "accountRow": "Support Boardsesh",
-      "cardTitle": "Help build Boardsesh",
-      "cardBody": "Boardsesh is free for every climber. Monthly support pays for the time it takes to build it.",
+      "accountRow": "Support 点岩",
+      "cardTitle": "Help build 点岩",
+      "cardBody": "点岩 is free for every climber. Monthly support pays for the time it takes to build it.",
       "giveMonthly": "Give monthly",
       "giveOnce": "Give once",
       "hideCard": "Hide this card",
       "settingTitle": "Show support asks",
-      "settingFooter": "A Support Boardsesh row in Account, and a card on Home in the first week of each month."
+      "settingFooter": "A Support 点岩 row in Account, and a card on Home in the first week of each month."
     }
   },
   "lightControl": {
@@ -975,7 +975,7 @@
     "notifications": "Notifications",
     "userMenu": "User menu",
     "startClimbing": "Start climbing in the app",
-    "home": "Boardsesh home",
+    "home": "点岩 home",
     "yourProfile": "Your profile",
     "openMenu": "Open menu"
   },
@@ -999,7 +999,7 @@
   },
   "share": {
     "profileTitle": "{{name}}'s climbing profile",
-    "profileText": "Check out {{name}}'s climbing profile on Boardsesh",
+    "profileText": "Check out {{name}}'s climbing profile on 点岩",
     "viewedFallbackName": "Climber",
     "linkCopied": "Link copied to clipboard!",
     "shareFailed": "Failed to share"
@@ -1020,7 +1020,7 @@
     "about": "About",
     "whatsNew": "What's New",
     "newBadge": "New",
-    "rateBoardsesh": "Rate Boardsesh",
+    "rateBoardsesh": "Rate 点岩",
     "reportBug": "Report a bug",
     "joinDiscord": "Join Discord",
     "logout": "Log out",
@@ -1244,19 +1244,19 @@
     "resetZoom": "Reset zoom"
   },
   "capacitorRetirement": {
-    "title": "Boardsesh has a new app",
-    "description": "This version is retired. Grab the rebuilt Boardsesh and your logbook, sessions, and crew come with you.",
+    "title": "点岩 has a new app",
+    "description": "This version is retired. Grab the rebuilt 点岩 and your logbook, sessions, and crew come with you.",
     "cta": "Get the new app",
     "fallbackCta": "Open the store page instead"
   },
   "footer": {
     "tagline": "Your boards. One app. Free for your next session.",
     "navLabel": "Footer",
-    "trademarkNote": "Works with {{boards}} boards. Boardsesh is independent and is not made or endorsed by any board maker, including Aurora Climbing. Trademarks belong to their owners.",
+    "trademarkNote": "Works with {{boards}} boards. 点岩 is independent and is not made or endorsed by any board maker, including Aurora Climbing. Trademarks belong to their owners.",
     "storeTrademarks": "Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.",
     "links": {
       "about": "About",
-      "support": "Support Boardsesh",
+      "support": "Support 点岩",
       "help": "Help",
       "playlists": "Playlists",
       "auroraMigration": "Bring your logbook",
@@ -1298,11 +1298,11 @@
   },
   "chineseTranslation": {
     "title": "Help us speak climbing Chinese",
-    "body": "Welcome to Boardsesh in Simplified Chinese. We used AI to translate the app, and some climbing terms may sound unnatural.",
+    "body": "Welcome to 点岩 in Simplified Chinese. We used AI to translate the app, and some climbing terms may sound unnatural.",
     "terms": "What do you call a send, a flash, beta, or a Spraywall? Help us choose the words climbers actually use.",
     "invitation": "Share your suggestions in our Google Form. It is optional, and you can find it again under Settings → General → Help translate.",
     "openForm": "Help with climbing terms",
-    "continue": "Continue to Boardsesh",
+    "continue": "Continue to 点岩",
     "formPending": "Our terminology form is not ready yet. You can still help through Help translate in Settings → General.",
     "formDescription": "Fill out our Google Form to help us choose natural Chinese climbing terms."
   }

@@ -13,7 +13,7 @@
     "body": "Häng auf der Verwaltungsseite deiner Halle ein Board an diesen Kiosk, dann taucht die Wand hier auf."
   },
   "retry": {
-    "title": "Boardsesh ist gerade nicht erreichbar",
+    "title": "点岩 ist gerade nicht erreichbar",
     "body": "Bleib dran — dieser Bildschirm verbindet sich von allein neu. Die Wand ist zurück, sobald wir es sind."
   },
   "board": {
@@ -47,13 +47,13 @@
   "embed": {
     "metadata": {
       "boardTitle": "{{boardName}} — Live-Blick aufs Board",
-      "boardDescription": "Sieh, was gerade auf {{boardName}} beleuchtet ist. Läuft mit Boardsesh.",
+      "boardDescription": "Sieh, was gerade auf {{boardName}} beleuchtet ist. Läuft mit 点岩.",
       "boardFallbackTitle": "Live-Blick aufs Board",
-      "boardFallbackDescription": "Live-Widget für Kletterboards. Läuft mit Boardsesh.",
+      "boardFallbackDescription": "Live-Widget für Kletterboards. Läuft mit 点岩.",
       "leaderboardTitle": "{{gymName}} — Rangliste",
-      "leaderboardDescription": "Wer bei {{gymName}} toppt. Läuft mit Boardsesh.",
+      "leaderboardDescription": "Wer bei {{gymName}} toppt. Läuft mit 点岩.",
       "leaderboardFallbackTitle": "Hallen-Rangliste",
-      "leaderboardFallbackDescription": "Widget für die Hallen-Rangliste. Läuft mit Boardsesh."
+      "leaderboardFallbackDescription": "Widget für die Hallen-Rangliste. Läuft mit 点岩."
     },
     "leaderboard": {
       "errorTitle": "Rangliste nicht verfügbar",
@@ -74,14 +74,14 @@
   },
   "gymPage": {
     "metaTitle": "Kletterhalle {{gymName}}",
-    "metaDescription": "Sieh dir die Boards und die Live-Wand von {{gymName}} auf Boardsesh an.",
+    "metaDescription": "Sieh dir die Boards und die Live-Wand von {{gymName}} auf 点岩 an.",
     "metaTitleName": "{{gymName}}",
     "metaTitleLocation": "{{gymName}}, {{location}}",
     "metaTitleBoards": "{{venue}}: {{boards}}",
     "metaBoardAngle": "{{board}} mit {{angle}}°",
-    "metaDescriptionBoards": "{{venue}} bietet {{boards}}. Sieh, was an der Wand leuchtet, und öffne die Boulder in Boardsesh.",
-    "metaDescriptionLocation": "{{gymName}} ({{location}}). Sieh dir die Boards und die Live-Wand auf Boardsesh an.",
-    "breadcrumbHome": "Boardsesh",
+    "metaDescriptionBoards": "{{venue}} bietet {{boards}}. Sieh, was an der Wand leuchtet, und öffne die Boulder in 点岩.",
+    "metaDescriptionLocation": "{{gymName}} ({{location}}). Sieh dir die Boards und die Live-Wand auf 点岩 an.",
+    "breadcrumbHome": "点岩",
     "breadcrumbGyms": "Hallen",
     "manageGym": "Halle verwalten",
     "seeOnTheWall": "Sieh, was an der Wand hängt",
@@ -135,10 +135,10 @@
       "metaTitle": "QR-Poster für {{gymName}}",
       "metaDescription": "Ein druckfertiger Code zum Scannen direkt an der Wand.",
       "heading": "Code scannen, Wand beleuchten",
-      "pitch": "Hol dir Boardsesh, such dir einen Boulder aus, und die Griffe leuchten am Board vor dir auf. Jede Begehung landet gleich im Logbuch.",
+      "pitch": "Hol dir 点岩, such dir einen Boulder aus, und die Griffe leuchten am Board vor dir auf. Jede Begehung landet gleich im Logbuch.",
       "typedUrlLabel": "Keine Kamera? Tipp das ein:",
       "compatibility": "Funktioniert mit Kilter, Tension und MoonBoard.",
-      "independence": "Boardsesh ist eine unabhängige App. Sie ist weder mit Aurora Climbing, Moon Climbing oder einem anderen Board-Hersteller verbunden noch wird sie von ihnen unterstützt.",
+      "independence": "点岩 ist eine unabhängige App. Sie ist weder mit Aurora Climbing, Moon Climbing oder einem anderen Board-Hersteller verbunden noch wird sie von ihnen unterstützt.",
       "printAction": "Poster drucken",
       "backToGym": "Zurück zur Halle"
     },
@@ -164,7 +164,7 @@
     "fallbackTitle": "QR-Poster",
     "metaDescription": "Ein druckfertiger QR-Code. Scann ihn, um die Boulder hier zu sehen und deine Begehungen einzutragen.",
     "scanStep": "Scann den Code mit deiner Kamera",
-    "openSource": "Boardsesh ist kostenlos und Open Source.",
+    "openSource": "点岩 ist kostenlos und Open Source.",
     "printedOn": "Gedruckt: {{monthYear}}",
     "layoutLabel": "Poster-Layout",
     "layouts": {
@@ -174,14 +174,14 @@
     },
     "unlistedNotice": "Wer diesen Code scannt, kann die Spraywall öffnen.",
     "spray": {
-      "headline": "Diese Spraywall ist auf Boardsesh",
+      "headline": "Diese Spraywall ist auf 点岩",
       "pickStep": "Such dir einen Boulder auf dem Foto aus",
       "logStep": "Trag deine Begehung ein oder schraub deinen eigenen",
       "justInstalled": "Gerade installiert? Scann noch mal, um diese Spraywall zu öffnen.",
       "backAction": "Zurück zur Spraywall"
     },
     "led": {
-      "headline": "Dieses Board ist auf Boardsesh",
+      "headline": "Dieses Board ist auf 点岩",
       "pickStep": "Such dir einen Boulder aus und beleuchte ihn am Board",
       "logStep": "Getoppt? Trag deine Begehung ein",
       "justInstalled": "Gerade installiert? Scann noch mal, um dieses Board zu öffnen.",
@@ -401,7 +401,7 @@
       "scopeInvalidError": "Wähl eines der Boards dieses Kiosks.",
       "installQrHeading": "QR-Code zur App-Installation",
       "installQrSwitch": "QR-Code zur App-Installation auf jedem Board zeigen",
-      "installQrHelper": "Jedes Board zeigt einen Code, den Kletterer*innen scannen, um sich Boardsesh zu holen und ihre Begehungen an dieser Wand einzutragen.",
+      "installQrHelper": "Jedes Board zeigt einen Code, den Kletterer*innen scannen, um sich 点岩 zu holen und ihre Begehungen an dieser Wand einzutragen.",
       "discardTitle": "Änderungen verwerfen?",
       "discardBody": "Deine Layout-Änderungen sind noch nicht gespeichert.",
       "keepEditing": "Weiter bearbeiten",
@@ -470,7 +470,7 @@
     },
     "aiAssistants": {
       "title": "KI-Assistenten",
-      "body": "Verwalte deine Hallen mit ChatGPT oder Claude. Verbinde dein Boardsesh-Konto einmal.",
+      "body": "Verwalte deine Hallen mit ChatGPT oder Claude. Verbinde dein 点岩-Konto einmal.",
       "connect": "Assistenten verbinden",
       "connections": "Verbindungen verwalten",
       "checking": "Verbindungen werden geprüft…",
@@ -478,7 +478,7 @@
       "paused": "Der Zugriff des Assistenten ist pausiert",
       "notConnected": "Noch kein Assistent verbunden",
       "statusUnavailable": "Prüfe deine Verbindungen in den Einstellungen",
-      "pilotBody": "Der Zugang ist aktuell nur auf Einladung möglich. Warte auf eine Einladung von Boardsesh, bevor du dich zum Verbinden anmeldest.",
+      "pilotBody": "Der Zugang ist aktuell nur auf Einladung möglich. Warte auf eine Einladung von 点岩, bevor du dich zum Verbinden anmeldest.",
       "pilotDetails": "Infos zum Pilotzugang lesen"
     }
   },
@@ -515,12 +515,12 @@
     "preview": {
       "heading": "Kiosk-Vorschau",
       "sampleChip": "Akzent-Beispiel",
-      "poweredByNote": "Das Badge „Läuft mit Boardsesh“ steht auf jedem Kiosk und in jeder Einbettung und lässt sich nicht entfernen."
+      "poweredByNote": "Das Badge „Läuft mit 点岩“ steht auf jedem Kiosk und in jeder Einbettung und lässt sich nicht entfernen."
     },
     "reset": {
       "button": "Branding auf Standard zurücksetzen",
       "title": "Branding zurücksetzen?",
-      "body": "Löscht dein Logo und alle drei Farben. Kioske und Einbettungen sehen wieder aus wie Boardsesh.",
+      "body": "Löscht dein Logo und alle drei Farben. Kioske und Einbettungen sehen wieder aus wie 点岩.",
       "confirm": "Zurücksetzen",
       "cancel": "Abbrechen",
       "done": "Branding zurückgesetzt."

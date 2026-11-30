@@ -143,7 +143,7 @@ export default function LoginScreen() {
             contentFit="contain"
             accessible={false}
           />
-          <Text style={[styles.title, { color: theme.brandColors.primary }]}>Boardsesh</Text>
+          <Text style={[styles.title, { color: theme.brandColors.primary }]}>点岩</Text>
           <Text emphasized style={[styles.tagline, { color: theme.systemColors.label }]} accessibilityRole="header">
             {t('nativeStart.tagline')}
           </Text>

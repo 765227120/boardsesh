@@ -2,11 +2,11 @@
   "metadata": {
     "signIn": {
       "title": "Sign in to connect an app",
-      "description": "Sign in to Boardsesh, then choose what an app can see."
+      "description": "Sign in to 点岩, then choose what an app can see."
     },
     "consent": {
       "title": "Connect an app",
-      "description": "Choose whether an app can connect to your Boardsesh account."
+      "description": "Choose whether an app can connect to your 点岩 account."
     }
   },
   "states": {
@@ -20,13 +20,13 @@
     },
     "unavailable": {
       "title": "Connecting apps isn't available right now",
-      "body": "Try again later. Your Boardsesh account isn't affected."
+      "body": "Try again later. Your 点岩 account isn't affected."
     }
   },
   "signIn": {
     "signedOut": {
       "title": "Sign in to connect an app",
-      "body": "An app wants to connect to your Boardsesh account. Sign in first, and you'll see what it can access before anything is shared."
+      "body": "An app wants to connect to your 点岩 account. Sign in first, and you'll see what it can access before anything is shared."
     },
     "stale": {
       "title": "Sign in again to continue",
@@ -43,8 +43,8 @@
     "errors": {
       "invalidCredentials": "That email and password don't match. Try again.",
       "unavailable": "Sign-in isn't working right now. Try again in a minute.",
-      "accountNotLinked": "That account belongs to a different Boardsesh sign-in. Sign in the way you first signed up, or sign out and try again.",
-      "linkRefused": "That account isn't linked to your Boardsesh sign-in yet. Sign in with your password or the account you usually use.",
+      "accountNotLinked": "That account belongs to a different 点岩 sign-in. Sign in the way you first signed up, or sign out and try again.",
+      "linkRefused": "That account isn't linked to your 点岩 sign-in yet. Sign in with your password or the account you usually use.",
       "generic": "Sign-in didn't finish. Try again."
     }
   },
@@ -52,7 +52,7 @@
     "loading": "Checking what the app is asking for",
     "sending": "Sending your answer",
     "unnamedApp": "Unnamed app",
-    "title": "Connect {{app}} to your Boardsesh account?",
+    "title": "Connect {{app}} to your 点岩 account?",
     "titleReconnect": "Connect {{app}} again?",
     "publisher": "Made by {{publisher}}",
     "signedInAs": "Signed in as {{account}}.",
@@ -73,11 +73,11 @@
       "gymsRead": "Read the gyms you can manage, including their boards, members and activity reports",
       "gymsWrite": "Update your gyms, boards, TVs and discussions within your current permissions",
       "gymsAccessWrite": "Change staff access where your current role allows it",
-      "gymsAdminRead": "Inspect duplicate gym and board records across Boardsesh as a global admin",
+      "gymsAdminRead": "Inspect duplicate gym and board records across 点岩 as a global admin",
       "gymsAdminWrite": "Correct and merge gym and board records, including making board locations public, as a global admin"
     },
     "cannot": "It can't change anything in your account, and it never sees your password.",
-    "notReviewed": "Boardsesh hasn't reviewed this app. Only connect apps you trust.",
+    "notReviewed": "点岩 hasn't reviewed this app. Only connect apps you trust.",
     "redirect": "After you choose, you go back to {{host}}.",
     "links": {
       "label": "About {{app}}",
@@ -112,7 +112,7 @@
     },
     "appUnavailable": {
       "title": "This app can't connect",
-      "body": "It isn't available on Boardsesh right now, so nothing was shared."
+      "body": "It isn't available on 点岩 right now, so nothing was shared."
     },
     "signInAgain": {
       "title": "Sign in again to continue",
@@ -120,7 +120,7 @@
       "button": "Sign in"
     },
     "busy": {
-      "title": "Boardsesh is busy",
+      "title": "点岩 is busy",
       "body": "Nothing was shared. Try again in a minute."
     },
     "failed": {

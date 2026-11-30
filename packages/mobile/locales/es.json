@@ -1,13 +1,13 @@
 {
   "ios": {
-    "NSHealthUpdateUsageDescription": "Boardsesh guarda tus sesiones de escalada terminadas en Apple Health como entrenamientos.",
-    "NSHealthShareUsageDescription": "Boardsesh lee tu peso corporal para estimar calorías y tus entrenamientos de Boardsesh guardados para evitar duplicados.",
-    "NSBluetoothAlwaysUsageDescription": "Boardsesh usa Bluetooth para conectarse a tu Kilter Board, Tension Board o MoonBoard e iluminar las presas. No se envían datos personales por Bluetooth.",
-    "NSBluetoothPeripheralUsageDescription": "Boardsesh usa Bluetooth para conectarse a tu plafón y controlar las presas LED.",
-    "NSLocalNetworkUsageDescription": "Boardsesh se conecta al controlador LED de tu red para iluminar las presas de tu Spraywall.",
-    "NSLocationWhenInUseUsageDescription": "Boardsesh usa tu ubicación para mostrarte plafones y rocódromos cerca de ti, y para situar en el mapa el plafón que añadas.",
-    "NSLocationAlwaysAndWhenInUseUsageDescription": "Boardsesh usa tu ubicación para mostrarte plafones y rocódromos cerca de ti, y para situar en el mapa el plafón que añadas.",
-    "NSCameraUsageDescription": "Boardsesh usa tu cámara para que puedas fotografiar un plafón y crear bloques en él.",
-    "NSPhotoLibraryUsageDescription": "Boardsesh usa tu fototeca para que puedas elegir una foto de perfil, una foto de tu muro o una captura de pantalla para enviar con tu reporte."
+    "NSHealthUpdateUsageDescription": "点岩 guarda tus sesiones de escalada terminadas en Apple Health como entrenamientos.",
+    "NSHealthShareUsageDescription": "点岩 lee tu peso corporal para estimar calorías y tus entrenamientos de 点岩 guardados para evitar duplicados.",
+    "NSBluetoothAlwaysUsageDescription": "点岩 usa Bluetooth para conectarse a tu Kilter Board, Tension Board o MoonBoard e iluminar las presas. No se envían datos personales por Bluetooth.",
+    "NSBluetoothPeripheralUsageDescription": "点岩 usa Bluetooth para conectarse a tu plafón y controlar las presas LED.",
+    "NSLocalNetworkUsageDescription": "点岩 se conecta al controlador LED de tu red para iluminar las presas de tu Spraywall.",
+    "NSLocationWhenInUseUsageDescription": "点岩 usa tu ubicación para mostrarte plafones y rocódromos cerca de ti, y para situar en el mapa el plafón que añadas.",
+    "NSLocationAlwaysAndWhenInUseUsageDescription": "点岩 usa tu ubicación para mostrarte plafones y rocódromos cerca de ti, y para situar en el mapa el plafón que añadas.",
+    "NSCameraUsageDescription": "点岩 usa tu cámara para que puedas fotografiar un plafón y crear bloques en él.",
+    "NSPhotoLibraryUsageDescription": "点岩 usa tu fototeca para que puedas elegir una foto de perfil, una foto de tu muro o una captura de pantalla para enviar con tu reporte."
   }
 }

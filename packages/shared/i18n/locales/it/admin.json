@@ -2,7 +2,7 @@
   "metadata": {
     "admin": {
       "title": "Area admin",
-      "description": "Area admin di Boardsesh"
+      "description": "Area admin di 点岩"
     },
     "retention": {
       "title": "Retention",
@@ -119,14 +119,14 @@
       "loadError": "Impossibile caricare questa conversazione.",
       "loadOlder": "Carica i messaggi precedenti",
       "empty": "Le risposte a questa segnalazione appariranno qui.",
-      "staff": "Boardsesh",
+      "staff": "点岩",
       "reporter": "Autore della segnalazione",
       "close": "Chiudi",
       "retry": "Riprova",
       "latestReply": "Ultima risposta",
       "publicNotice": "Le risposte vengono condivise nel ticket GitHub pubblico collegato.",
       "openGithub": "Rispondi su GitHub",
-      "githubHint": "Per scrivere a chi ha inviato la segnalazione, scrivi solo /reply nella prima riga di un commento GitHub. Solo i collaboratori autorizzati di Boardsesh possono inviare questi messaggi."
+      "githubHint": "Per scrivere a chi ha inviato la segnalazione, scrivi solo /reply nella prima riga di un commento GitHub. Solo i collaboratori autorizzati di 点岩 possono inviare questi messaggi."
     },
     "filters": {
       "reporter": "ID account di chi ha segnalato",
@@ -137,7 +137,7 @@
   "retention": {
     "heading": "Retention degli utenti",
     "subheading": "Tra gli utenti iscritti nella settimana W, quanti erano attivi il giorno N: la classica retention Dn. Calcolata sia per le salite registrate (blocchi segnati) sia per qualsiasi attività nell'app.",
-    "definitions": "Coorte = settimana di iscrizione (UTC). Dn conta un utente se ha avuto attività nelle 24 ore che iniziano N giorni dopo l'iscrizione (quindi D7 = attivo esattamente il giorno 7, non in un momento qualsiasi dei primi 7 giorni). Salite = almeno un blocco registrato in Boardsesh (escluse le salite importate da Aurora). Qualsiasi attività = una salita, creare o unirsi a una party session, un preferito, una playlist (creata o fissata), un follow (utente, tracciatore o playlist), l'iscrizione ai nuovi blocchi, un commento, un voto, un voto a una proposta o l'invio di un feedback. Le coorti più recenti della finestra mostrano —.",
+    "definitions": "Coorte = settimana di iscrizione (UTC). Dn conta un utente se ha avuto attività nelle 24 ore che iniziano N giorni dopo l'iscrizione (quindi D7 = attivo esattamente il giorno 7, non in un momento qualsiasi dei primi 7 giorni). Salite = almeno un blocco registrato in 点岩 (escluse le salite importate da Aurora). Qualsiasi attività = una salita, creare o unirsi a una party session, un preferito, una playlist (creata o fissata), un follow (utente, tracciatore o playlist), l'iscrizione ai nuovi blocchi, un commento, un voto, un voto a una proposta o l'invio di un feedback. Le coorti più recenti della finestra mostrano —.",
     "back": "Torna all'admin",
     "table": {
       "cohortWeek": "Settimana della coorte",
@@ -590,7 +590,7 @@
     "loadError": "Impossibile caricare i pannelli registrati.",
     "empty": "Nessun pannello corrisponde a questa ricerca.",
     "owner": "Proprietario: {{name}}",
-    "systemOwner": "Boardsesh",
+    "systemOwner": "点岩",
     "noGym": "Nessuna palestra collegata",
     "editNamed": "Modifica {{name}}",
     "results_one": "{{count}} pannello",

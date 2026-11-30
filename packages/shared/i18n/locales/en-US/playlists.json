@@ -2,16 +2,16 @@
   "metadata": {
     "library": {
       "title": "Climbing playlists for Kilter, Tension and MoonBoard",
-      "description": "Public climbing playlists built by climbers, plus sets Boardsesh rebuilds every night. Open one in the app and climb it."
+      "description": "Public climbing playlists built by climbers, plus sets 点岩 rebuilds every night. Open one in the app and climb it."
     },
     "detail": {
       "fallbackTitle": "Playlist",
-      "fallbackDescription": "See the climbs in this playlist on Boardsesh.",
+      "fallbackDescription": "See the climbs in this playlist on 点岩.",
       "privateTitle": "Private Playlist",
       "privateDescription": "This playlist is private.",
-      "generatedDescription_one": "{{count}} {{board}} climb in {{name}}. Open the playlist in Boardsesh and climb it.",
-      "generatedDescription_other": "{{count}} {{board}} climbs in {{name}}. Open the playlist in Boardsesh and climb them.",
-      "ogAlt": "The {{name}} playlist on Boardsesh",
+      "generatedDescription_one": "{{count}} {{board}} climb in {{name}}. Open the playlist in 点岩 and climb it.",
+      "generatedDescription_other": "{{count}} {{board}} climbs in {{name}}. Open the playlist in 点岩 and climb them.",
+      "ogAlt": "The {{name}} playlist on 点岩",
       "ogTitle": "{{name}} · {{board}} list",
       "ogTitleWithBand": "{{name}} · {{band}} {{board}} list",
       "ogDescriptionRange_one": "{{count}} {{board}} climb from {{low}} to {{high}}. Get on the wall.",
@@ -201,7 +201,7 @@
       "public": "Public",
       "private": "Private"
     },
-    "shareText": "Check out this climbing playlist on Boardsesh",
+    "shareText": "Check out this climbing playlist on 点岩",
     "shareFallbackTitle": "Playlist",
     "shareSuccess": "Link copied to clipboard!",
     "shareError": "Failed to share",

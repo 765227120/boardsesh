@@ -13,7 +13,7 @@
   "close": "Close",
   "syncError": "Your choice is saved here. We will sync it to your account when you are back online.",
   "mobileTitle": "Your privacy, your choice",
-  "mobileBody": "Allow product analytics and optional session replay to help us improve Boardsesh. No thanks keeps these off. Basic crash and performance diagnostics stay on. Your choice applies wherever you are signed in. You can change it in Settings → Privacy anytime.",
+  "mobileBody": "Allow product analytics and optional session replay to help us improve 点岩. No thanks keeps these off. Basic crash and performance diagnostics stay on. Your choice applies wherever you are signed in. You can change it in Settings → Privacy anytime.",
   "analyticsLabel": "Share analytics",
   "regionDefaultNote": "Analytics is on by default in your region. You can turn it off here anytime.",
   "bannerSummary": "Analytics, session replay and ad measurement with Meta and Reddit stay off unless you allow them. Crash reports stay on. Change it anytime.",

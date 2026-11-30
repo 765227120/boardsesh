@@ -2,11 +2,11 @@
   "metadata": {
     "signIn": {
       "title": "Melde dich an, um eine App zu verbinden",
-      "description": "Melde dich bei Boardsesh an und entscheide, was eine App sehen darf."
+      "description": "Melde dich bei 点岩 an und entscheide, was eine App sehen darf."
     },
     "consent": {
       "title": "App verbinden",
-      "description": "Entscheide, ob sich eine App mit deinem Boardsesh-Konto verbinden darf."
+      "description": "Entscheide, ob sich eine App mit deinem 点岩-Konto verbinden darf."
     }
   },
   "states": {
@@ -20,13 +20,13 @@
     },
     "unavailable": {
       "title": "Apps lassen sich gerade nicht verbinden",
-      "body": "Versuch es später noch mal. Dein Boardsesh-Konto ist davon nicht betroffen."
+      "body": "Versuch es später noch mal. Dein 点岩-Konto ist davon nicht betroffen."
     }
   },
   "signIn": {
     "signedOut": {
       "title": "Melde dich an, um eine App zu verbinden",
-      "body": "Eine App möchte sich mit deinem Boardsesh-Konto verbinden. Melde dich zuerst an. Bevor etwas geteilt wird, siehst du, worauf sie zugreifen kann."
+      "body": "Eine App möchte sich mit deinem 点岩-Konto verbinden. Melde dich zuerst an. Bevor etwas geteilt wird, siehst du, worauf sie zugreifen kann."
     },
     "stale": {
       "title": "Melde dich erneut an, um fortzufahren",
@@ -43,8 +43,8 @@
     "errors": {
       "invalidCredentials": "E-Mail und Passwort passen nicht zusammen. Versuch es noch mal.",
       "unavailable": "Die Anmeldung funktioniert gerade nicht. Versuch es in einer Minute noch mal.",
-      "accountNotLinked": "Dieses Konto gehört zu einer anderen Boardsesh-Anmeldung. Melde dich so an, wie du dich registriert hast, oder melde dich ab und versuch es noch mal.",
-      "linkRefused": "Dieses Konto ist noch nicht mit deiner Boardsesh-Anmeldung verknüpft. Melde dich mit deinem Passwort oder dem Konto an, das du sonst nutzt.",
+      "accountNotLinked": "Dieses Konto gehört zu einer anderen 点岩-Anmeldung. Melde dich so an, wie du dich registriert hast, oder melde dich ab und versuch es noch mal.",
+      "linkRefused": "Dieses Konto ist noch nicht mit deiner 点岩-Anmeldung verknüpft. Melde dich mit deinem Passwort oder dem Konto an, das du sonst nutzt.",
       "generic": "Die Anmeldung wurde nicht abgeschlossen. Versuch es noch mal."
     }
   },
@@ -52,7 +52,7 @@
     "loading": "Wir prüfen, worum die App bittet",
     "sending": "Deine Antwort wird gesendet",
     "unnamedApp": "Unbenannte App",
-    "title": "{{app}} mit deinem Boardsesh-Konto verbinden?",
+    "title": "{{app}} mit deinem 点岩-Konto verbinden?",
     "titleReconnect": "{{app}} erneut verbinden?",
     "publisher": "Entwickelt von {{publisher}}",
     "signedInAs": "Angemeldet als {{account}}.",
@@ -73,11 +73,11 @@
       "gymsRead": "Die Hallen lesen, die du verwalten kannst, samt Boards, Mitgliedern und Aktivitätsberichten",
       "gymsWrite": "Deine Hallen, Boards, Bildschirme und Diskussionen im Rahmen deiner aktuellen Rechte ändern",
       "gymsAccessWrite": "Teamzugriffe ändern, soweit deine aktuelle Rolle es erlaubt",
-      "gymsAdminRead": "Als globale*r Administrator*in doppelte Hallen- und Boardeinträge in Boardsesh prüfen",
+      "gymsAdminRead": "Als globale*r Administrator*in doppelte Hallen- und Boardeinträge in 点岩 prüfen",
       "gymsAdminWrite": "Als globale*r Administrator*in Hallen- und Boardeinträge korrigieren und zusammenführen, einschließlich der Veröffentlichung von Boardstandorten"
     },
     "cannot": "Die App kann nichts in deinem Konto ändern und sieht nie dein Passwort.",
-    "notReviewed": "Boardsesh hat diese App nicht geprüft. Verbinde nur Apps, denen du vertraust.",
+    "notReviewed": "点岩 hat diese App nicht geprüft. Verbinde nur Apps, denen du vertraust.",
     "redirect": "Nach deiner Wahl geht es zurück zu {{host}}.",
     "links": {
       "label": "Über {{app}}",
@@ -112,7 +112,7 @@
     },
     "appUnavailable": {
       "title": "Diese App kann sich nicht verbinden",
-      "body": "Die App ist auf Boardsesh gerade nicht verfügbar, deshalb wurde nichts geteilt."
+      "body": "Die App ist auf 点岩 gerade nicht verfügbar, deshalb wurde nichts geteilt."
     },
     "signInAgain": {
       "title": "Melde dich erneut an, um fortzufahren",
@@ -120,7 +120,7 @@
       "button": "Anmelden"
     },
     "busy": {
-      "title": "Boardsesh ist gerade ausgelastet",
+      "title": "点岩 ist gerade ausgelastet",
       "body": "Es wurde nichts geteilt. Versuch es in einer Minute noch mal."
     },
     "failed": {

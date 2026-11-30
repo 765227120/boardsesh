@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "title": "Tes apps | Boardsesh pour les développeurs",
-    "description": "Enregistre une app qui lit le carnet Boardsesh d'un grimpeur une fois qu'il l'a approuvée."
+    "title": "Tes apps | 点岩 pour les développeurs",
+    "description": "Enregistre une app qui lit le carnet 点岩 d'un grimpeur une fois qu'il l'a approuvée."
   },
   "page": {
-    "eyebrow": "Boardsesh pour les développeurs",
+    "eyebrow": "点岩 pour les développeurs",
     "title": "Tes apps",
-    "lead": "Enregistre une app pour que les grimpeurs puissent la connecter à leur carnet Boardsesh. Rien n'est partagé tant qu'un grimpeur n'a pas approuvé ton app sur l'écran de consentement.",
+    "lead": "Enregistre une app pour que les grimpeurs puissent la connecter à leur carnet 点岩. Rien n'est partagé tant qu'un grimpeur n'a pas approuvé ton app sur l'écran de consentement.",
     "register": "Enregistrer une app",
     "limits": "Jusqu'à {{apps}} apps par compte. Chaque nouvelle app peut connecter {{connections}} grimpeurs, dont {{perDay}} nouveaux par jour."
   },
@@ -19,19 +19,19 @@
     },
     "notAvailable": {
       "title": "L'enregistrement d'apps n'est pas encore ouvert",
-      "body": "Boardsesh n'a pas encore activé les apps partenaires. Repasse plus tard."
+      "body": "点岩 n'a pas encore activé les apps partenaires. Repasse plus tard."
     },
     "notAllowlisted": {
       "title": "L'enregistrement d'apps est sur invitation pour le moment",
-      "body": "Ton compte n'est pas sur la liste d'invités. Demande l'accès à l'équipe Boardsesh."
+      "body": "Ton compte n'est pas sur la liste d'invités. Demande l'accès à l'équipe 点岩."
     },
     "inviteCheckFailed": {
       "title": "Impossible de vérifier ton invitation",
-      "body": "Boardsesh n'a pas pu consulter la liste d'invités. Réessaie dans une minute."
+      "body": "点岩 n'a pas pu consulter la liste d'invités. Réessaie dans une minute."
     },
     "paused": {
       "title": "L'enregistrement d'apps est en pause",
-      "body": "Boardsesh a mis les apps partenaires en pause un instant. Réessaie dans une minute."
+      "body": "点岩 a mis les apps partenaires en pause un instant. Réessaie dans une minute."
     },
     "failed": {
       "title": "Tes apps ne se sont pas chargées",
@@ -64,7 +64,7 @@
     "newPerDay": "Jusqu'à {{count}} nouveaux grimpeurs par jour",
     "registeredTerm": "Enregistrée",
     "suspended": {
-      "title": "Suspendue par Boardsesh",
+      "title": "Suspendue par 点岩",
       "body": "Cette app ne reçoit aucun token et ne peut être ni modifiée ni supprimée. Raison : {{reason}}",
       "noReason": "Cette app ne reçoit aucun token et ne peut être ni modifiée ni supprimée."
     },
@@ -107,16 +107,16 @@
     "creating": "Enregistrement…",
     "save": "Enregistrer les modifications",
     "saving": "Enregistrement…",
-    "refused": "Boardsesh n'a pas enregistré cette app",
+    "refused": "点岩 n'a pas enregistré cette app",
     "readTerms": "Lis les conditions pour les développeurs (s'ouvrent dans un nouvel onglet)",
-    "acceptTerms": "J'accepte les conditions Boardsesh pour les développeurs pour cette app",
+    "acceptTerms": "J'accepte les conditions 点岩 pour les développeurs pour cette app",
     "acceptTermsRequired": "Accepte les conditions pour les développeurs pour enregistrer une app."
   },
   "secret": {
     "createdTitle": "{{app}} est enregistrée",
     "rotatedTitle": "Nouveau secret pour {{app}}",
-    "createdWarning": "Copie le client secret maintenant. Boardsesh ne l'affichera plus.",
-    "rotatedWarning": "L'ancien secret ne fonctionne plus. Copie le nouveau maintenant : Boardsesh ne l'affichera plus.",
+    "createdWarning": "Copie le client secret maintenant. 点岩 ne l'affichera plus.",
+    "rotatedWarning": "L'ancien secret ne fonctionne plus. Copie le nouveau maintenant : 点岩 ne l'affichera plus.",
     "lostHelp": "Perdu plus tard ? Crée un nouveau secret depuis la carte de l'app. L'ancien cesse de fonctionner aussitôt.",
     "publicNote": "C'est une app publique, donc il n'y a pas de secret. Envoie un PKCE code challenge à chaque autorisation.",
     "clientSecret": "Client secret",
@@ -146,10 +146,10 @@
     "deleted": "{{app}} supprimée"
   },
   "errors": {
-    "busy": "Boardsesh est occupé. Réessaie dans quelques secondes.",
+    "busy": "点岩 est occupé. Réessaie dans quelques secondes.",
     "rateLimited": "Trop de modifications en une minute. Patiente un instant, puis réessaie.",
     "gone": "Cette app n'existe plus. La liste a été actualisée.",
-    "suspended": "Boardsesh a suspendu cette app, elle ne peut donc pas être modifiée.",
+    "suspended": "点岩 a suspendu cette app, elle ne peut donc pas être modifiée.",
     "emailNotVerified": "Vérifie ton adresse e-mail avant d'enregistrer une app.",
     "generic": "Une erreur est survenue. Réessaie."
   },
@@ -162,20 +162,20 @@
   },
   "terms": {
     "metadata": {
-      "title": "Developer terms | Boardsesh for developers",
-      "description": "The terms an app accepts when it registers to connect to Boardsesh accounts."
+      "title": "Developer terms | 点岩 for developers",
+      "description": "The terms an app accepts when it registers to connect to 点岩 accounts."
     },
-    "title": "Boardsesh developer terms",
+    "title": "点岩 developer terms",
     "version": "Version {{version}}",
-    "intro": "These terms apply to anyone who registers an app that connects to Boardsesh accounts through the Boardsesh API. You accept them when you register an app, for yourself and for everyone who works on the app with you.",
+    "intro": "These terms apply to anyone who registers an app that connects to 点岩 accounts through the 点岩 API. You accept them when you register an app, for yourself and for everyone who works on the app with you.",
     "data": {
       "title": "Climbers’ data",
       "items": {
         "purpose": "Use what a climber shares only for the features they connected your app for.",
         "noSale": "Don’t sell or rent it, and don’t share it with anyone for advertising, profiling or data brokering.",
         "setterClimbs": "A tick comes with the climb it is on, including a draft or an unlisted climb someone else set. That detail is there so the climber can see their own logbook. Don’t publish it, show it to other people or build a list of climbs from it.",
-        "delete": "Delete a climber’s Boardsesh data when they disconnect your app or ask you to, unless they ask you to keep it.",
-        "privacyPolicy": "Have a privacy policy that says what you do with Boardsesh data, and register its link with your app. Climbers see it before they approve.",
+        "delete": "Delete a climber’s 点岩 data when they disconnect your app or ask you to, unless they ask you to keep it.",
+        "privacyPolicy": "Have a privacy policy that says what you do with 点岩 data, and register its link with your app. Climbers see it before they approve.",
         "security": "Keep tokens and client secrets on your server or in the device’s secure storage, never in a URL or a log. If you learn that one leaked, or that someone reached climbers’ data without permission, tell us at legal@boardsesh.com within 72 hours."
       }
     },
@@ -184,20 +184,20 @@
       "items": {
         "limits": "Stay within the rate limits, and wait as long as Retry-After says.",
         "scopes": "Ask only for the scopes you use. Don’t try to get around a scope, a limit, a suspension or a climber’s choices.",
-        "catalog": "Don’t use the API to copy Boardsesh’s climb catalogue. The public nightly snapshots are there for that.",
-        "service": "Board control, sessions and the climb catalogue are not part of the API. An app whose accounts, climbing, board control or sessions run on Boardsesh’s servers needs our written permission, which we don’t currently give."
+        "catalog": "Don’t use the API to copy 点岩’s climb catalogue. The public nightly snapshots are there for that.",
+        "service": "Board control, sessions and the climb catalogue are not part of the API. An app whose accounts, climbing, board control or sessions run on 点岩’s servers needs our written permission, which we don’t currently give."
       }
     },
     "names": {
       "title": "Names and trademarks",
       "items": {
-        "worksWith": "Say that your app works with Boardsesh, for example “Works with Boardsesh” or “Import your Boardsesh logbook”. Don’t suggest that Boardsesh made, reviewed or endorses your app.",
-        "ownName": "Don’t use Boardsesh, or anything that looks like it, in your app’s name, publisher name or icon.",
-        "boardBrands": "Kilter, Tension, MoonBoard and other board names belong to their owners. Use them only to say which board a climb is on, and don’t suggest that a board maker endorses your app or Boardsesh."
+        "worksWith": "Say that your app works with 点岩, for example “Works with 点岩” or “Import your 点岩 logbook”. Don’t suggest that 点岩 made, reviewed or endorses your app.",
+        "ownName": "Don’t use 点岩, or anything that looks like it, in your app’s name, publisher name or icon.",
+        "boardBrands": "Kilter, Tension, MoonBoard and other board names belong to their owners. Use them only to say which board a climb is on, and don’t suggest that a board maker endorses your app or 点岩."
       }
     },
     "ours": {
-      "title": "What Boardsesh may do",
+      "title": "What 点岩 may do",
       "items": {
         "suspend": "Suspend or delete an app that breaks these terms, puts climbers at risk or overloads the service. When we suspend an app, the console shows you the reason.",
         "changes": "Change the API under the versioning rules in the developer docs, and change these terms. The console shows the new version, and the next app you register accepts it.",
@@ -206,17 +206,17 @@
     },
     "ending": {
       "title": "Stopping",
-      "body": "You can delete your app in the console at any time, and every climber’s connection to it ends at once. Then delete the Boardsesh data you hold, unless a climber asked you to keep theirs."
+      "body": "You can delete your app in the console at any time, and every climber’s connection to it ends at once. Then delete the 点岩 data you hold, unless a climber asked you to keep theirs."
     },
     "contact": "Questions about these terms: legal@boardsesh.com"
   },
   "docs": {
     "metadata": {
-      "title": "Lis le carnet d'un grimpeur avec l'API Boardsesh",
+      "title": "Lis le carnet d'un grimpeur avec l'API 点岩",
       "description": "Enregistre une app, envoie le grimpeur l'approuver, puis lis son carnet : un téléchargement complet d'abord, ensuite seulement ce qui a changé. Scopes, limites et erreurs sur une page."
     },
     "title": "Connecte une app au carnet d'un grimpeur",
-    "lead": "Laisse un planificateur d'entraînement, un carnet ou ton propre script lire les entrées du carnet Boardsesh d'un grimpeur une fois qu'il a approuvé. Il peut la déconnecter à tout moment.",
+    "lead": "Laisse un planificateur d'entraînement, un carnet ou ton propre script lire les entrées du carnet 点岩 d'un grimpeur une fois qu'il a approuvé. Il peut la déconnecter à tout moment.",
     "access": {
       "invitation": {
         "title": "L'inscription se fait sur invitation",
@@ -231,7 +231,7 @@
     "can": {
       "title": "Ce que peut faire une app",
       "items": {
-        "read": "Lire chaque entrée que le grimpeur a enregistrée, sur toutes les boards, y compris celles qu'il garde privées sur Boardsesh.",
+        "read": "Lire chaque entrée que le grimpeur a enregistrée, sur toutes les boards, y compris celles qu'il garde privées sur 点岩.",
         "sync": "Télécharger tout le carnet une fois, puis ne récupérer que ce qui a changé. Un changement apparaît en général en moins d'une seconde.",
         "profile": "Lire son nom affiché et son avatar, si tu demandes ce scope.",
         "disconnect": "Le grimpeur peut déconnecter ton app à tout moment dans Réglages, Apps connectées. Ton prochain appel échoue alors, et tu supprimes ce que tu avais stocké.",
@@ -270,7 +270,7 @@
         "code": "Un code dure {{seconds}} secondes et ne sert qu'une fois. L'envoyer deux fois met aussi fin aux tokens qu'il a émis : relance l'autorisation au lieu de réessayer.",
         "tokens": "Un access token dure 1 heure. Un refresh token dure {{days}} jours et change à chaque usage : stocke le nouveau avant d'utiliser le nouvel access token, et ne renouvelle jamais en parallèle pour un même grimpeur.",
         "signin": "Un grimpeur dont la dernière connexion remonte à plus de 30 jours, ou précède son dernier changement de mot de passe, se reconnecte avant l'écran de consentement.",
-        "disconnect": "Si un grimpeur déconnecte ton app, réinitialise son mot de passe ou supprime son compte, l'API répond 401 invalid_token et un renouvellement répond invalid_grant. Affiche un état Reconnecter Boardsesh, arrête d'appeler pour ce grimpeur et supprime ce que tu avais stocké."
+        "disconnect": "Si un grimpeur déconnecte ton app, réinitialise son mot de passe ou supprime son compte, l'API répond 401 invalid_token et un renouvellement répond invalid_grant. Affiche un état Reconnecter 点岩, arrête d'appeler pour ce grimpeur et supprime ce que tu avais stocké."
       }
     },
     "requests": {
@@ -306,7 +306,7 @@
         "insufficientScope": "Le token ne porte pas le scope que cet appel exige.",
         "cursorExpired": "Le curseur est trop ancien ou n'est plus valide. Relance un téléchargement complet sans curseur.",
         "rateLimited": "Une limite est dépassée. Attends le nombre de secondes de Retry-After.",
-        "busy": "Boardsesh est occupé ou a mis l'accès des apps en pause un instant. Attends Retry-After et réessaie. Cela ne veut jamais dire que le grimpeur s'est déconnecté."
+        "busy": "点岩 est occupé ou a mis l'accès des apps en pause un instant. Attends Retry-After et réessaie. Cela ne veut jamais dire que le grimpeur s'est déconnecté."
       }
     },
     "versioning": {
@@ -318,9 +318,9 @@
       "title": "Pour aller plus loin",
       "items": {
         "docs": "L'API publique de lecture des blocs et des cotations",
-        "privacy": "Comment Boardsesh traite tes données",
+        "privacy": "Comment 点岩 traite tes données",
         "legal": "Conditions et usage des marques",
-        "support": "Pose ta question à l'équipe Boardsesh"
+        "support": "Pose ta question à l'équipe 点岩"
       }
     }
   },
@@ -356,7 +356,7 @@
       "description": "Enregistre une application, autorise avec PKCE et conserve les identifiants renouvelés en sécurité.",
       "registration": {
         "title": "Enregistre ton application",
-        "body": "Connecte-toi sur /developers/apps et vérifie ton adresse de développement. Choisis une application publique native pour un outil en ligne de commande, mobile ou de bureau ; publique web pour le navigateur ; confidentielle si ton serveur échange le code. Garde le secret uniquement sur ce serveur.\n\nEnregistre l’URI de retour exacte. Une application native peut utiliser http://127.0.0.1:8765/oauth/boardsesh ou http://[::1]:8765/oauth/boardsesh : le port de bouclage est ignoré. https et les schémas privés contenant un point sont acceptés. localhost, jokers, fragments, hôtes et schémas Boardsesh sont refusés. Limites : 10 applications par compte, 10 retours par application, 25 personnes connectées et 20 nouvelles connexions en 24 heures. Pour les augmenter, contacte support@boardsesh.com."
+        "body": "Connecte-toi sur /developers/apps et vérifie ton adresse de développement. Choisis une application publique native pour un outil en ligne de commande, mobile ou de bureau ; publique web pour le navigateur ; confidentielle si ton serveur échange le code. Garde le secret uniquement sur ce serveur.\n\nEnregistre l’URI de retour exacte. Une application native peut utiliser http://127.0.0.1:8765/oauth/boardsesh ou http://[::1]:8765/oauth/boardsesh : le port de bouclage est ignoré. https et les schémas privés contenant un point sont acceptés. localhost, jokers, fragments, hôtes et schémas 点岩 sont refusés. Limites : 10 applications par compte, 10 retours par application, 25 personnes connectées et 20 nouvelles connexions en 24 heures. Pour les augmenter, contacte support@boardsesh.com."
       },
       "authorize": {
         "title": "Autorise dans le navigateur du système",
@@ -368,7 +368,7 @@
       },
       "disconnect": {
         "title": "Révoque toute la connexion",
-        "body": "DELETE /v1/connection ne demande aucun scope supplémentaire. Un 204 confirme la déconnexion : supprime les identifiants et la copie du carnet, sauf demande de conservation. Un 401 seul ne confirme pas un DELETE précédent. Renouvelle une fois et réessaie ; si les identifiants ne fonctionnent plus, demande de vérifier les applications connectées dans Boardsesh. Révoquer un jeton OAuth ne déconnecte pas toutes les familles. Un changement de mot de passe ou une suppression de compte déconnecte aussi les applications."
+        "body": "DELETE /v1/connection ne demande aucun scope supplémentaire. Un 204 confirme la déconnexion : supprime les identifiants et la copie du carnet, sauf demande de conservation. Un 401 seul ne confirme pas un DELETE précédent. Renouvelle une fois et réessaie ; si les identifiants ne fonctionnent plus, demande de vérifier les applications connectées dans 点岩. Révoquer un jeton OAuth ne déconnecte pas toutes les familles. Un changement de mot de passe ou une suppression de compte déconnecte aussi les applications."
       }
     },
     "sync": {
@@ -395,8 +395,8 @@
         "body": "Demande logbook:read sessions:read offline_access pour importer les séances personnelles, déduites et partagées rejointes par le grimpeur, une fois terminées. Les séances actives et les séances permanentes de salle sont exclues. Les données comprennent le bilan, les heures de début et de fin enregistrées, durationSeconds et le plan et les résultats complets de l’entraînement, y compris ceux d’autres applications. Si les heures enregistrées sont absentes ou inversées, la durée vaut null ; ne l’estime jamais à partir des entrées du carnet. Le bilan et les libellés privés d’un autre créateur ne sont pas transmis. Les liens de beta et les positions des prises sont exclus.\n\nCrée ou mets à jour les entrées session par session.id, supprime les entrées session.deleted par id et utilise tick.sessionId pour regrouper les blocs. Les références peuvent arriver sur des pages différentes. GET /v1/logbook/sessions/{id} renvoie une séance autorisée. Conserve les deux types d’entités dans la même copie de remplacement et enregistre-les avec leur curseur.\n\nLes tokens existants limités aux entrées du carnet ne reçoivent pas cet accès. Demande un nouveau consentement avec sessions:read, remplace la paire de tokens enregistrée et lance une importation complète de remplacement sans l’ancien curseur. Un curseur du niveau d’accès précédent renvoie 410. Le remplacement inclut les séances antérieures à l’intégration ; les plans d’entraînement ou horaires historiques manquants ne peuvent pas être reconstitués."
       },
       "attribution": {
-        "title": "Mentionner Boardsesh et proposer un lien vers la séance",
-        "body": "La vue principale de chaque séance importée doit mentionner Boardsesh de façon visible. “Boardsesh” ou “Enregistré avec Boardsesh” dans un petit pied de page ou une note suffit. Une mention cachée dans un menu à points de suspension ne suffit pas.\n\nNous recommandons aussi une action “Ouvrir dans Boardsesh” utilisant url ou appUrl de la séance. Elle peut se trouver dans un menu à points de suspension et n’a pas besoin d’être l’action principale. Les liens d’historique exigent une connexion avec un compte ayant enregistré ou rejoint la séance ; ils ouvrent le détail en lecture seule et ne rejoignent jamais une séance. La solution HTTPS doit rester utilisable sans l’application."
+        "title": "Mentionner 点岩 et proposer un lien vers la séance",
+        "body": "La vue principale de chaque séance importée doit mentionner 点岩 de façon visible. “点岩” ou “Enregistré avec 点岩” dans un petit pied de page ou une note suffit. Une mention cachée dans un menu à points de suspension ne suffit pas.\n\nNous recommandons aussi une action “Ouvrir dans 点岩” utilisant url ou appUrl de la séance. Elle peut se trouver dans un menu à points de suspension et n’a pas besoin d’être l’action principale. Les liens d’historique exigent une connexion avec un compte ayant enregistré ou rejoint la séance ; ils ouvrent le détail en lecture seule et ne rejoignent jamais une séance. La solution HTTPS doit rester utilisable sans l’application."
       }
     },
     "errors": {
@@ -424,7 +424,7 @@
       }
     },
     "changelog": {
-      "title": "Historique de l’API Boardsesh",
+      "title": "Historique de l’API 点岩",
       "description": "Consulte les changements du contrat, du plus récent au plus ancien.",
       "contract": {
         "title": "Changements du contrat",
@@ -475,7 +475,7 @@
   },
   "gymMcp": {
     "title": "Gère tes salles avec un assistant IA",
-    "lead": "Connecte ChatGPT ou Claude à Boardsesh pour consulter l’activité et gérer ta salle depuis une conversation.",
+    "lead": "Connecte ChatGPT ou Claude à 点岩 pour consulter l’activité et gérer ta salle depuis une conversation.",
     "availability": "L’accès est ouvert par étapes. Si ton compte ne peut pas encore se connecter, continue avec Gérer la salle et réessaie quand tu auras accès.",
     "links": {
       "gyms": "Trouver ta salle",
@@ -491,7 +491,7 @@
       "steps": {
         "add": "Ajoute un serveur MCP distant personnalisé dans les plugins ChatGPT ou les connecteurs Claude.",
         "paste": "Colle l’URL. Choisis OAuth et l’option d’identité publiée du client.",
-        "signIn": "Connecte-toi à Boardsesh et vérifie les autorisations avant d’accepter l’accès.",
+        "signIn": "Connecte-toi à 点岩 et vérifie les autorisations avant d’accepter l’accès.",
         "try": "Ouvre une conversation avec le connecteur et demande quelles salles tu peux gérer."
       },
       "requirements": "Tu n’installes rien et tu n’enregistres pas d’application développeur. Ton compte et ton espace de travail doivent autoriser les connexions MCP personnalisées. Les réglages et offres disponibles varient selon le fournisseur.",
@@ -500,10 +500,10 @@
     },
     "access": {
       "title": "Ce que ton assistant peut faire",
-      "gyms": "Une connexion couvre toutes les salles que ton compte Boardsesh peut gérer, y compris celles auxquelles tu accéderas plus tard. Ton rôle actuel limite chaque action.",
+      "gyms": "Une connexion couvre toutes les salles que ton compte 点岩 peut gérer, y compris celles auxquelles tu accéderas plus tard. Ton rôle actuel limite chaque action.",
       "actions": "Lire les rapports d’activité, modifier le profil et l’identité visuelle de la salle, gérer les boards et écrans, répondre aux commentaires et gérer les accès autorisés de l’équipe.",
-      "approvals": "Vérifie les demandes de modification avant de les approuver dans ton assistant. L’assistant décide quand demander une approbation ; Boardsesh vérifie tes autorisations actuelles pour chaque opération.",
-      "privacy": "Les résultats des outils sont partagés avec l’assistant que tu choisis. Saisis ton mot de passe Boardsesh uniquement sur la page de connexion Boardsesh."
+      "approvals": "Vérifie les demandes de modification avant de les approuver dans ton assistant. L’assistant décide quand demander une approbation ; 点岩 vérifie tes autorisations actuelles pour chaque opération.",
+      "privacy": "Les résultats des outils sont partagés avec l’assistant que tu choisis. Saisis ton mot de passe 点岩 uniquement sur la page de connexion 点岩."
     },
     "examples": {
       "title": "Essaie une demande",
@@ -516,6 +516,6 @@
       "title": "Arrêter l’accès de l’assistant",
       "body": "Ouvre les paramètres, trouve l’assistant dans Applications connectées et choisis Déconnecter. Les prochaines demandes ne fonctionneront plus. Les informations déjà partagées restent chez l’assistant."
     },
-    "pilotAvailability": "Ce connecteur est en phase pilote sur invitation. Seuls les comptes Boardsesh invités peuvent se connecter. Attends ton invitation avant de suivre les étapes de connexion ci-dessous."
+    "pilotAvailability": "Ce connecteur est en phase pilote sur invitation. Seuls les comptes 点岩 invités peuvent se connecter. Attends ton invitation avant de suivre les étapes de connexion ci-dessous."
   }
 }

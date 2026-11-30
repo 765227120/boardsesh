@@ -2,11 +2,11 @@
   "metadata": {
     "signIn": {
       "title": "登录以连接应用",
-      "description": "登录 Boardsesh，然后选择应用可以查看的内容。"
+      "description": "登录 点岩，然后选择应用可以查看的内容。"
     },
     "consent": {
       "title": "连接应用",
-      "description": "选择是否允许应用连接你的 Boardsesh 账号。"
+      "description": "选择是否允许应用连接你的 点岩 账号。"
     }
   },
   "states": {
@@ -20,13 +20,13 @@
     },
     "unavailable": {
       "title": "暂时无法连接应用",
-      "body": "请稍后重试。你的 Boardsesh 账号不受影响。"
+      "body": "请稍后重试。你的 点岩 账号不受影响。"
     }
   },
   "signIn": {
     "signedOut": {
       "title": "登录以连接应用",
-      "body": "有应用希望连接你的 Boardsesh 账号。请先登录；在分享任何内容前，你可以查看它申请的访问权限。"
+      "body": "有应用希望连接你的 点岩 账号。请先登录；在分享任何内容前，你可以查看它申请的访问权限。"
     },
     "stale": {
       "title": "请重新登录以继续",
@@ -43,8 +43,8 @@
     "errors": {
       "invalidCredentials": "邮箱和密码不匹配。请重试。",
       "unavailable": "暂时无法登录。请一分钟后重试。",
-      "accountNotLinked": "该账号属于另一个 Boardsesh 登录身份。请使用最初注册时的方式登录，或退出后重试。",
-      "linkRefused": "该账号尚未关联到你的 Boardsesh 登录身份。请使用密码或你平常使用的账号登录。",
+      "accountNotLinked": "该账号属于另一个 点岩 登录身份。请使用最初注册时的方式登录，或退出后重试。",
+      "linkRefused": "该账号尚未关联到你的 点岩 登录身份。请使用密码或你平常使用的账号登录。",
       "generic": "登录未完成。请重试。"
     }
   },
@@ -52,7 +52,7 @@
     "loading": "正在检查应用申请的权限",
     "sending": "正在发送你的选择",
     "unnamedApp": "未命名应用",
-    "title": "将 {{app}} 连接到你的 Boardsesh 账号？",
+    "title": "将 {{app}} 连接到你的 点岩 账号？",
     "titleReconnect": "重新连接 {{app}}？",
     "publisher": "由 {{publisher}} 开发",
     "signedInAs": "当前登录账号：{{account}}。",
@@ -73,11 +73,11 @@
       "gymsRead": "读取你能管理的岩馆，包括训练板、成员和活动报告",
       "gymsWrite": "在你当前权限范围内更新岩馆、训练板、屏幕和讨论",
       "gymsAccessWrite": "在当前角色允许的范围内更改工作人员访问权限",
-      "gymsAdminRead": "以全局管理员身份检查 Boardsesh 中重复的岩馆和训练板记录",
+      "gymsAdminRead": "以全局管理员身份检查 点岩 中重复的岩馆和训练板记录",
       "gymsAdminWrite": "以全局管理员身份更正和合并岩馆及训练板记录，包括公开训练板位置"
     },
     "cannot": "它不能更改你的账号内容，也永远无法看到你的密码。",
-    "notReviewed": "Boardsesh 尚未审核此应用。请只连接你信任的应用。",
+    "notReviewed": "点岩 尚未审核此应用。请只连接你信任的应用。",
     "redirect": "选择后，你将返回 {{host}}。",
     "links": {
       "label": "关于 {{app}}",
@@ -112,7 +112,7 @@
     },
     "appUnavailable": {
       "title": "此应用无法连接",
-      "body": "该应用目前无法在 Boardsesh 上使用，未分享任何内容。"
+      "body": "该应用目前无法在 点岩 上使用，未分享任何内容。"
     },
     "signInAgain": {
       "title": "请重新登录以继续",
@@ -120,7 +120,7 @@
       "button": "登录"
     },
     "busy": {
-      "title": "Boardsesh 正忙",
+      "title": "点岩 正忙",
       "body": "未分享任何内容。请一分钟后重试。"
     },
     "failed": {

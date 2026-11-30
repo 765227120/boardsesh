@@ -13,7 +13,7 @@
     "body": "Ajoute une board à cette borne depuis la page de gestion de ta salle et le mur s'affichera ici."
   },
   "retry": {
-    "title": "Impossible de joindre Boardsesh pour le moment",
+    "title": "Impossible de joindre 点岩 pour le moment",
     "body": "Pas de panique : cet écran se reconnecte tout seul. Le mur revient dès que c'est bon."
   },
   "board": {
@@ -47,13 +47,13 @@
   "embed": {
     "metadata": {
       "boardTitle": "{{boardName}} — vue de la board en direct",
-      "boardDescription": "Ce qui est allumé sur {{boardName}} en ce moment. Propulsé par Boardsesh.",
+      "boardDescription": "Ce qui est allumé sur {{boardName}} en ce moment. Propulsé par 点岩.",
       "boardFallbackTitle": "Vue de la board en direct",
-      "boardFallbackDescription": "Widget de board en direct. Propulsé par Boardsesh.",
+      "boardFallbackDescription": "Widget de board en direct. Propulsé par 点岩.",
       "leaderboardTitle": "{{gymName}} — classement",
-      "leaderboardDescription": "Qui enchaîne à {{gymName}}. Propulsé par Boardsesh.",
+      "leaderboardDescription": "Qui enchaîne à {{gymName}}. Propulsé par 点岩.",
       "leaderboardFallbackTitle": "Classement de la salle",
-      "leaderboardFallbackDescription": "Widget de classement de salle. Propulsé par Boardsesh."
+      "leaderboardFallbackDescription": "Widget de classement de salle. Propulsé par 点岩."
     },
     "leaderboard": {
       "errorTitle": "Classement indisponible",
@@ -74,14 +74,14 @@
   },
   "gymPage": {
     "metaTitle": "Salle d'escalade {{gymName}}",
-    "metaDescription": "Découvre les boards et le mur en direct de {{gymName}} sur Boardsesh.",
+    "metaDescription": "Découvre les boards et le mur en direct de {{gymName}} sur 点岩.",
     "metaTitleName": "{{gymName}}",
     "metaTitleLocation": "{{gymName}}, {{location}}",
     "metaTitleBoards": "{{venue}} : {{boards}}",
     "metaBoardAngle": "{{board}} à {{angle}}°",
-    "metaDescriptionBoards": "{{venue}} propose {{boards}}. Découvre ce qui est allumé sur le mur et ouvre les blocs dans Boardsesh.",
-    "metaDescriptionLocation": "{{gymName}} ({{location}}). Découvre les boards et le mur en direct sur Boardsesh.",
-    "breadcrumbHome": "Boardsesh",
+    "metaDescriptionBoards": "{{venue}} propose {{boards}}. Découvre ce qui est allumé sur le mur et ouvre les blocs dans 点岩.",
+    "metaDescriptionLocation": "{{gymName}} ({{location}}). Découvre les boards et le mur en direct sur 点岩.",
+    "breadcrumbHome": "点岩",
     "breadcrumbGyms": "Salles",
     "manageGym": "Gérer la salle",
     "seeOnTheWall": "Voir ce qui est sur le mur",
@@ -135,10 +135,10 @@
       "metaTitle": "Affiche QR pour {{gymName}}",
       "metaDescription": "Un code prêt à imprimer que les grimpeurs scannent au pied du mur.",
       "heading": "Scanne le code, allume le mur",
-      "pitch": "Prends Boardsesh, choisis un bloc et les prises s'allument sur la board devant toi. Et fais la croix dans la foulée.",
+      "pitch": "Prends 点岩, choisis un bloc et les prises s'allument sur la board devant toi. Et fais la croix dans la foulée.",
       "typedUrlLabel": "Pas d'appareil photo ? Tape ceci :",
       "compatibility": "Compatible avec Kilter, Tension et MoonBoard.",
-      "independence": "Boardsesh est une appli indépendante. Elle n'est ni affiliée à Aurora Climbing, à Moon Climbing ou à un fabricant de boards, ni approuvée par eux.",
+      "independence": "点岩 est une appli indépendante. Elle n'est ni affiliée à Aurora Climbing, à Moon Climbing ou à un fabricant de boards, ni approuvée par eux.",
       "printAction": "Imprimer cette affiche",
       "backToGym": "Retour à la salle"
     },
@@ -164,7 +164,7 @@
     "fallbackTitle": "Affiche QR",
     "metaDescription": "Un code QR prêt à imprimer. Les grimpeurs le scannent pour voir les blocs d'ici et faire la croix.",
     "scanStep": "Scanne le code avec ton appareil photo",
-    "openSource": "Boardsesh est gratuit et open source.",
+    "openSource": "点岩 est gratuit et open source.",
     "printedOn": "Imprimé en {{monthYear}}",
     "layoutLabel": "Mise en page de l'affiche",
     "layouts": {
@@ -174,14 +174,14 @@
     },
     "unlistedNotice": "Toute personne qui scanne ce code peut ouvrir le Spraywall.",
     "spray": {
-      "headline": "Ce Spraywall est sur Boardsesh",
+      "headline": "Ce Spraywall est sur 点岩",
       "pickStep": "Choisis un bloc sur la photo",
       "logStep": "Fais la croix ou ouvre le tien",
       "justInstalled": "Tu viens d'installer l'appli ? Scanne à nouveau pour ouvrir ce Spraywall.",
       "backAction": "Retour au Spraywall"
     },
     "led": {
-      "headline": "Cette board est sur Boardsesh",
+      "headline": "Cette board est sur 点岩",
       "pickStep": "Choisis un bloc et allume-le sur la board",
       "logStep": "Enchaîné ? Fais la croix",
       "justInstalled": "Tu viens d'installer l'appli ? Scanne à nouveau pour ouvrir cette board.",
@@ -401,7 +401,7 @@
       "scopeInvalidError": "Choisis une des boards de la borne.",
       "installQrHeading": "QR d'installation",
       "installQrSwitch": "Afficher le QR d'installation sur chaque board",
-      "installQrHelper": "Chaque board affiche un code que les grimpeurs scannent pour installer Boardsesh et enregistrer leurs croix sur ce mur.",
+      "installQrHelper": "Chaque board affiche un code que les grimpeurs scannent pour installer 点岩 et enregistrer leurs croix sur ce mur.",
       "discardTitle": "Abandonner les modifications ?",
       "discardBody": "Tes changements de disposition ne sont pas encore enregistrés.",
       "keepEditing": "Continuer à modifier",
@@ -470,7 +470,7 @@
     },
     "aiAssistants": {
       "title": "Assistants IA",
-      "body": "Gère tes salles avec ChatGPT ou Claude. Connecte ton compte Boardsesh une seule fois.",
+      "body": "Gère tes salles avec ChatGPT ou Claude. Connecte ton compte 点岩 une seule fois.",
       "connect": "Connecter un assistant",
       "connections": "Gérer les connexions",
       "checking": "Vérification des connexions…",
@@ -478,7 +478,7 @@
       "paused": "L’accès de l’assistant est en pause",
       "notConnected": "Aucun assistant connecté pour le moment",
       "statusUnavailable": "Vérifie tes connexions dans les paramètres",
-      "pilotBody": "Les connexions aux assistants sont en phase pilote sur invitation. Attends une invitation de Boardsesh avant de te connecter.",
+      "pilotBody": "Les connexions aux assistants sont en phase pilote sur invitation. Attends une invitation de 点岩 avant de te connecter.",
       "pilotDetails": "Lire les conditions du pilote"
     }
   },
@@ -515,12 +515,12 @@
     "preview": {
       "heading": "Aperçu de la borne",
       "sampleChip": "Exemple d'accent",
-      "poweredByNote": "Le badge « Propulsé par Boardsesh » apparaît sur chaque borne et chaque intégration et ne peut pas être retiré."
+      "poweredByNote": "Le badge « Propulsé par 点岩 » apparaît sur chaque borne et chaque intégration et ne peut pas être retiré."
     },
     "reset": {
       "button": "Rétablir l'identité par défaut",
       "title": "Rétablir l'identité ?",
-      "body": "Efface ton logo et les trois couleurs. Les bornes et intégrations reviennent au style Boardsesh.",
+      "body": "Efface ton logo et les trois couleurs. Les bornes et intégrations reviennent au style 点岩.",
       "confirm": "Rétablir",
       "cancel": "Annuler",
       "done": "Identité rétablie."

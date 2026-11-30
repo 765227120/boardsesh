@@ -26,7 +26,7 @@
   "metadata": {
     "list": {
       "title": "Blocs sur {{boardName}} à {{angle}}°",
-      "description": "Les blocs les plus enchaînés sur {{boardName}} à {{angle}}°. Choisis-en un et allume-le sur ta board avec Boardsesh.",
+      "description": "Les blocs les plus enchaînés sur {{boardName}} à {{angle}}°. Choisis-en un et allume-le sur ta board avec 点岩.",
       "fallbackTitle": "Blocs",
       "fallbackDescription": "Parcourez les blocs",
       "paginatedTitle": "Blocs sur {{boardName}} à {{angle}}° — Page {{page}}",
@@ -45,7 +45,7 @@
       "descriptionSends_one": "{{ascents}} croix.",
       "descriptionSends_other": "{{ascents}} croix.",
       "descriptionRated": "Note de {{quality}} sur 5.",
-      "descriptionCta": "Allume-le sur ta board avec Boardsesh.",
+      "descriptionCta": "Allume-le sur ta board avec 点岩.",
       "imageAlt": "{{climbName}} - {{grade}} sur la board {{boardName}}",
       "imageAltUngraded": "{{climbName}} sur la board {{boardName}}",
       "fallbackTitle": "Bloc",
@@ -145,8 +145,8 @@
     "anyFeet": "Pieds libres"
   },
   "boardseshGrade": {
-    "title": "Grade Boardsesh",
-    "moonboardBody": "Nous n'avons pas encore de données de cotation communautaires pour le MoonBoard. Enregistre tes croix Moon sur Boardsesh pour aider à la débloquer.",
+    "title": "Grade 点岩",
+    "moonboardBody": "Nous n'avons pas encore de données de cotation communautaires pour le MoonBoard. Enregistre tes croix Moon sur 点岩 pour aider à la débloquer.",
     "woodsBody": "Nous n'avons pas encore de données de cotation communautaires pour le Woods Board. Enregistre tes croix sur le Woods pour aider à la débloquer.",
     "sprayBody": "Sur une Spraywall, la crew cote chaque bloc. La première ascension fixe la cotation, puis la cotation de chaque grimpeur la fait évoluer.",
     "loadError": "Impossible de charger le grade pour le moment.",
@@ -157,8 +157,8 @@
     "setterCall": "Avis de l'ouvreur",
     "hero": {
       "thisBoard": "Ancien grade",
-      "everywhere": "Grade Boardsesh",
-      "thisBoardOnly": "Grade Boardsesh",
+      "everywhere": "Grade 点岩",
+      "thisBoardOnly": "Grade 点岩",
       "approx": "Environ {{amount}}"
     },
     "payoff": {
@@ -192,16 +192,16 @@
       "bodyRange": "Personne n'a encore enchaîné à cet angle : sans doute {{low}}–{{high}}, une estimation approximative basée sur la façon dont d'autres boards changent selon l'angle."
     },
     "dumbbell": {
-      "legendBoardsesh": "Grade Boardsesh",
+      "legendBoardsesh": "Grade 点岩",
       "legendCrowd": "Ancien grade",
       "legendSize": "Point plus grand = plus de croix",
-      "tapCaption_one": "{{angle}}° · ancien grade {{crowd}} · grade Boardsesh {{boardsesh}} · {{count}} croix",
-      "tapCaption_other": "{{angle}}° · ancien grade {{crowd}} · grade Boardsesh {{boardsesh}} · {{count}} croix",
+      "tapCaption_one": "{{angle}}° · ancien grade {{crowd}} · grade 点岩 {{boardsesh}} · {{count}} croix",
+      "tapCaption_other": "{{angle}}° · ancien grade {{crowd}} · grade 点岩 {{boardsesh}} · {{count}} croix",
       "tapCaptionAgree_one": "{{angle}}° · les deux grades sont d'accord · {{grade}} · {{count}} croix",
       "tapCaptionAgree_other": "{{angle}}° · les deux grades sont d'accord · {{grade}} · {{count}} croix",
-      "tapCaptionEstimated": "{{angle}}° · grade Boardsesh {{boardsesh}} · estimé, pas encore grimpé",
-      "singleAngle_one": "À {{angle}}° · ancien grade {{crowd}} · grade Boardsesh {{boardsesh}} · {{count}} croix",
-      "singleAngle_other": "À {{angle}}° · ancien grade {{crowd}} · grade Boardsesh {{boardsesh}} · {{count}} croix",
+      "tapCaptionEstimated": "{{angle}}° · grade 点岩 {{boardsesh}} · estimé, pas encore grimpé",
+      "singleAngle_one": "À {{angle}}° · ancien grade {{crowd}} · grade 点岩 {{boardsesh}} · {{count}} croix",
+      "singleAngle_other": "À {{angle}}° · ancien grade {{crowd}} · grade 点岩 {{boardsesh}} · {{count}} croix",
       "crowdOnlyNote": "Pas encore assez de croix inter-boards pour comparer par angle."
     },
     "yours": {
@@ -969,7 +969,7 @@
   "frontDoor": {
     "breadcrumb": {
       "aria": "Fil d’Ariane",
-      "home": "Boardsesh",
+      "home": "点岩",
       "board": "{{boardName}}",
       "list": "Blocs à {{angle}}°"
     },
@@ -1046,23 +1046,23 @@
       "wall": {
         "title": "Vois ce qui est allumé sur la board",
         "body": "Tout le monde à la board voit le bloc allumé en ce moment et ceux allumés avant lui, en direct.",
-        "alt": "Boardsesh affichant le bloc allumé sur la board au-dessus de la liste des blocs"
+        "alt": "点岩 affichant le bloc allumé sur la board au-dessus de la liste des blocs"
       },
       "boards": {
         "title": "Toutes tes boards, une seule app",
         "body": "Une app pour toutes tes boards. Compatible avec Kilter, Tension, MoonBoard et d’autres.",
-        "alt": "Boardsesh sur une board Kilter, un Spraywall et une board Tension"
+        "alt": "点岩 sur une board Kilter, un Spraywall et une board Tension"
       },
       "logbook": {
         "title": "Un seul carnet",
         "body": "Toutes tes croix, de toutes tes boards, au même endroit.",
         "link": "Importe ton carnet",
-        "alt": "Tes croix et ta progression sur toutes tes boards dans le profil Boardsesh"
+        "alt": "Tes croix et ta progression sur toutes tes boards dans le profil 点岩"
       },
       "workouts": {
         "title": "Entraînements",
         "body": "Des 4×4 et des séances de volume à ton niveau, avec un minuteur intégré.",
-        "alt": "Préparation d’une séance de volume en V2 dans Boardsesh"
+        "alt": "Préparation d’une séance de volume en V2 dans 点岩"
       }
     },
     "community": {
@@ -1108,7 +1108,7 @@
     "keepLookingHeading": "Continue à chercher",
     "setterLink": "Plus de blocs de {{setter}}",
     "gymsLink": "Trouver une salle avec des Spraywalls",
-    "homeLink": "Accueil Boardsesh",
+    "homeLink": "Accueil 点岩",
     "photoAlt": "{{climbName}}, {{grade}}, allumé sur le Spraywall {{wallName}}",
     "noPhoto": "Ce Spraywall n’a pas encore de photo à montrer.",
     "metadata": {
@@ -1118,16 +1118,16 @@
     "wall": {
       "summary": "Un Spraywall à {{angle}}° avec {{holdCount}} prises.",
       "photoAlt": "Le Spraywall {{wallName}}",
-      "openInApp": "Ouvre ce Spraywall dans l’app Boardsesh pour voir ses blocs, ouvrir les tiens et enregistrer tes croix.",
+      "openInApp": "Ouvre ce Spraywall dans l’app 点岩 pour voir ses blocs, ouvrir les tiens et enregistrer tes croix.",
       "openButton": "Ouvrir dans l’app",
-      "haveApp": "Tu as déjà Boardsesh ?",
+      "haveApp": "Tu as déjà 点岩 ?",
       "install": {
         "helper": "Pas encore l’app ? Installe-la et grimpe sur ce Spraywall.",
         "scanAgain": "Tu viens de l’installer ? Scanne à nouveau le code pour ouvrir ce Spraywall."
       },
       "metadata": {
         "title": "{{wallName}} | Spraywall",
-        "description": "{{wallName}}, un Spraywall à {{angle}}°. Vois le Spraywall et ouvre-le dans l’app Boardsesh.",
+        "description": "{{wallName}}, un Spraywall à {{angle}}°. Vois le Spraywall et ouvre-le dans l’app 点岩.",
         "ogTitle": "{{wallName}} · Spraywall",
         "ogDescription_one": "Un Spraywall à {{angle}}° avec {{count}} prise. Découvre le Spraywall et essaie ce qui est ouvert.",
         "ogDescription_other": "Un Spraywall à {{angle}}° avec {{count}} prises. Découvre le Spraywall et essaie ce qui est ouvert."

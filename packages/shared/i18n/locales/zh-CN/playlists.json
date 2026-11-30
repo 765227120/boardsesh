@@ -2,16 +2,16 @@
   "metadata": {
     "library": {
       "title": "适用于 Kilter、Tension 和 MoonBoard 的攀爬线路集",
-      "description": "由攀爬者创建的公开线路集，以及 Boardsesh 每晚更新的推荐线路集。在应用中打开，开始攀爬。"
+      "description": "由攀爬者创建的公开线路集，以及 点岩 每晚更新的推荐线路集。在应用中打开，开始攀爬。"
     },
     "detail": {
       "fallbackTitle": "线路集",
-      "fallbackDescription": "查看此线路集在 Boardsesh 上的线路。",
+      "fallbackDescription": "查看此线路集在 点岩 上的线路。",
       "privateTitle": "私密线路集",
       "privateDescription": "此线路集为私密。",
-      "generatedDescription_one": "{{name}} 中有 {{count}} 条 {{board}} 线路。在 Boardsesh 中打开线路集，开始攀爬。",
-      "generatedDescription_other": "{{name}} 中有 {{count}} 条 {{board}} 线路。在 Boardsesh 中打开线路集，开始攀爬。",
-      "ogAlt": "Boardsesh 上的 {{name}} 线路集",
+      "generatedDescription_one": "{{name}} 中有 {{count}} 条 {{board}} 线路。在 点岩 中打开线路集，开始攀爬。",
+      "generatedDescription_other": "{{name}} 中有 {{count}} 条 {{board}} 线路。在 点岩 中打开线路集，开始攀爬。",
+      "ogAlt": "点岩 上的 {{name}} 线路集",
       "ogTitle": "{{name}} · {{board}} 线路集",
       "ogTitleWithBand": "{{name}} · {{band}} {{board}} 线路集",
       "ogDescriptionRange_one": "{{count}} 条 {{board}} 线路，难度 {{low}} 至 {{high}}。上墙试试。",
@@ -201,7 +201,7 @@
       "public": "公开",
       "private": "私密"
     },
-    "shareText": "看看 Boardsesh 上的这个攀爬线路集",
+    "shareText": "看看 点岩 上的这个攀爬线路集",
     "shareFallbackTitle": "线路集",
     "shareSuccess": "链接已复制到剪贴板！",
     "shareError": "分享失败",

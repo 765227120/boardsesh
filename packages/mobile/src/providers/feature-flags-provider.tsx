@@ -133,9 +133,9 @@ export const FEATURE_FLAG_DEFINITIONS = [
   },
   {
     key: 'boardsesh-grade',
-    label: 'Boardsesh grade',
+    label: '点岩 grade',
     description:
-      'Show the data-science "Boardsesh grade" section in the play drawer (cross-board grade, confidence tier, send counts). Off hides the section.',
+      'Show the data-science "点岩 grade" section in the play drawer (cross-board grade, confidence tier, send counts). Off hides the section.',
   },
   {
     key: 'anonymous-climb-view-kill',
@@ -209,7 +209,7 @@ export const FEATURE_FLAG_DEFINITIONS = [
     key: 'donation-links-web-kill',
     label: 'Donation links kill switch (browser app)',
     description:
-      'Emergency kill switch for support asks in the Expo browser app at /app, which no store rule covers and so ignores donation-links-v2. On hides the Support Boardsesh row in Account and turns the Acknowledgements link back into unlinked text, without a deploy. Native builds never read it. Unresolved reads as enabled.',
+      'Emergency kill switch for support asks in the Expo browser app at /app, which no store rule covers and so ignores donation-links-v2. On hides the Support 点岩 row in Account and turns the Acknowledgements link back into unlinked text, without a deploy. Native builds never read it. Unresolved reads as enabled.',
   },
   {
     key: 'directory-reports',
@@ -722,7 +722,7 @@ export function useFirstConnectCtaEnabled(): boolean {
 }
 
 /**
- * Gate for the play drawer's "Boardsesh grade" section. Missing/undefined (flags
+ * Gate for the play drawer's "点岩 grade" section. Missing/undefined (flags
  * not loaded yet) reads as OFF — the section stays hidden until PostHog resolves.
  */
 export function useBoardseshGradeEnabled(): boolean {

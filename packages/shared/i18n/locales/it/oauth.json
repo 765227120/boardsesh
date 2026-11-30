@@ -2,11 +2,11 @@
   "metadata": {
     "signIn": {
       "title": "Accedi per collegare un'app",
-      "description": "Accedi a Boardsesh, poi scegli cosa può vedere un'app."
+      "description": "Accedi a 点岩, poi scegli cosa può vedere un'app."
     },
     "consent": {
       "title": "Collega un'app",
-      "description": "Scegli se un'app può collegarsi al tuo account Boardsesh."
+      "description": "Scegli se un'app può collegarsi al tuo account 点岩."
     }
   },
   "states": {
@@ -20,13 +20,13 @@
     },
     "unavailable": {
       "title": "Al momento non è possibile collegare app",
-      "body": "Riprova più tardi. Il tuo account Boardsesh non cambia."
+      "body": "Riprova più tardi. Il tuo account 点岩 non cambia."
     }
   },
   "signIn": {
     "signedOut": {
       "title": "Accedi per collegare un'app",
-      "body": "Un'app vuole collegarsi al tuo account Boardsesh. Prima accedi: vedrai a cosa può accedere prima che venga condiviso qualcosa."
+      "body": "Un'app vuole collegarsi al tuo account 点岩. Prima accedi: vedrai a cosa può accedere prima che venga condiviso qualcosa."
     },
     "stale": {
       "title": "Accedi di nuovo per continuare",
@@ -43,8 +43,8 @@
     "errors": {
       "invalidCredentials": "Email e password non corrispondono. Riprova.",
       "unavailable": "L'accesso non funziona in questo momento. Riprova tra un minuto.",
-      "accountNotLinked": "Questo account appartiene a un altro accesso Boardsesh. Accedi con il metodo usato alla registrazione, oppure esci e riprova.",
-      "linkRefused": "Questo account non è ancora collegato al tuo accesso Boardsesh. Accedi con la password o con l'account che usi di solito.",
+      "accountNotLinked": "Questo account appartiene a un altro accesso 点岩. Accedi con il metodo usato alla registrazione, oppure esci e riprova.",
+      "linkRefused": "Questo account non è ancora collegato al tuo accesso 点岩. Accedi con la password o con l'account che usi di solito.",
       "generic": "L'accesso non è andato a buon fine. Riprova."
     }
   },
@@ -52,7 +52,7 @@
     "loading": "Controllo di cosa chiede l'app",
     "sending": "Invio della tua risposta",
     "unnamedApp": "App senza nome",
-    "title": "Collegare {{app}} al tuo account Boardsesh?",
+    "title": "Collegare {{app}} al tuo account 点岩?",
     "titleReconnect": "Collegare di nuovo {{app}}?",
     "publisher": "Creata da {{publisher}}",
     "signedInAs": "Accesso effettuato come {{account}}.",
@@ -73,11 +73,11 @@
       "gymsRead": "Leggere le palestre che puoi gestire, inclusi pannelli, membri e rapporti di attività",
       "gymsWrite": "Aggiornare palestre, pannelli, schermi e discussioni secondo i tuoi permessi attuali",
       "gymsAccessWrite": "Modificare gli accessi dello staff dove il tuo ruolo attuale lo consente",
-      "gymsAdminRead": "Esaminare i duplicati delle palestre e dei pannelli in Boardsesh come amministratore globale",
+      "gymsAdminRead": "Esaminare i duplicati delle palestre e dei pannelli in 点岩 come amministratore globale",
       "gymsAdminWrite": "Correggere e unire le schede di palestre e pannelli, anche rendendo pubbliche le posizioni dei pannelli, come amministratore globale"
     },
     "cannot": "Non può modificare nulla del tuo account e non vede mai la tua password.",
-    "notReviewed": "Boardsesh non ha verificato questa app. Collega solo app di cui ti fidi.",
+    "notReviewed": "点岩 non ha verificato questa app. Collega solo app di cui ti fidi.",
     "redirect": "Dopo la tua scelta torni su {{host}}.",
     "links": {
       "label": "Informazioni su {{app}}",
@@ -112,7 +112,7 @@
     },
     "appUnavailable": {
       "title": "Questa app non può collegarsi",
-      "body": "Al momento non è disponibile su Boardsesh, quindi non è stato condiviso nulla."
+      "body": "Al momento non è disponibile su 点岩, quindi non è stato condiviso nulla."
     },
     "signInAgain": {
       "title": "Accedi di nuovo per continuare",
@@ -120,7 +120,7 @@
       "button": "Accedi"
     },
     "busy": {
-      "title": "Boardsesh è sovraccarico",
+      "title": "点岩 è sovraccarico",
       "body": "Non è stato condiviso nulla. Riprova tra un minuto."
     },
     "failed": {

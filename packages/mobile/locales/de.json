@@ -1,13 +1,13 @@
 {
   "ios": {
-    "NSHealthUpdateUsageDescription": "Boardsesh sichert deine beendeten Kletter-Sessions als Workouts in Apple Health.",
-    "NSHealthShareUsageDescription": "Boardsesh liest dein Körpergewicht, um Kalorien zu schätzen, und deine gesicherten Boardsesh-Workouts, damit nichts doppelt landet.",
-    "NSBluetoothAlwaysUsageDescription": "Boardsesh verbindet sich über Bluetooth mit deinem Kilter Board, Tension Board oder MoonBoard und beleuchtet die Griffe. Über Bluetooth werden keine persönlichen Daten übertragen.",
-    "NSBluetoothPeripheralUsageDescription": "Boardsesh verbindet sich über Bluetooth mit deinem Board und steuert die LED-Griffe.",
-    "NSLocalNetworkUsageDescription": "Boardsesh verbindet sich mit dem LED-Controller in deinem Netzwerk, um die Griffe an deiner Spraywall zu beleuchten.",
-    "NSLocationWhenInUseUsageDescription": "Boardsesh nutzt deinen Standort, um dir Boards und Kletterhallen in deiner Nähe zu zeigen und ein Board, das du hinzufügst, auf der Karte einzutragen.",
-    "NSLocationAlwaysAndWhenInUseUsageDescription": "Boardsesh nutzt deinen Standort, um dir Boards und Kletterhallen in deiner Nähe zu zeigen und ein Board, das du hinzufügst, auf der Karte einzutragen.",
-    "NSCameraUsageDescription": "Boardsesh nutzt deine Kamera, damit du eine Wand fotografieren und darauf Boulder setzen kannst.",
-    "NSPhotoLibraryUsageDescription": "Boardsesh nutzt deine Fotomediathek, damit du ein Profilbild, ein Foto deiner Wand oder einen Screenshot für dein Feedback auswählen kannst."
+    "NSHealthUpdateUsageDescription": "点岩 sichert deine beendeten Kletter-Sessions als Workouts in Apple Health.",
+    "NSHealthShareUsageDescription": "点岩 liest dein Körpergewicht, um Kalorien zu schätzen, und deine gesicherten 点岩-Workouts, damit nichts doppelt landet.",
+    "NSBluetoothAlwaysUsageDescription": "点岩 verbindet sich über Bluetooth mit deinem Kilter Board, Tension Board oder MoonBoard und beleuchtet die Griffe. Über Bluetooth werden keine persönlichen Daten übertragen.",
+    "NSBluetoothPeripheralUsageDescription": "点岩 verbindet sich über Bluetooth mit deinem Board und steuert die LED-Griffe.",
+    "NSLocalNetworkUsageDescription": "点岩 verbindet sich mit dem LED-Controller in deinem Netzwerk, um die Griffe an deiner Spraywall zu beleuchten.",
+    "NSLocationWhenInUseUsageDescription": "点岩 nutzt deinen Standort, um dir Boards und Kletterhallen in deiner Nähe zu zeigen und ein Board, das du hinzufügst, auf der Karte einzutragen.",
+    "NSLocationAlwaysAndWhenInUseUsageDescription": "点岩 nutzt deinen Standort, um dir Boards und Kletterhallen in deiner Nähe zu zeigen und ein Board, das du hinzufügst, auf der Karte einzutragen.",
+    "NSCameraUsageDescription": "点岩 nutzt deine Kamera, damit du eine Wand fotografieren und darauf Boulder setzen kannst.",
+    "NSPhotoLibraryUsageDescription": "点岩 nutzt deine Fotomediathek, damit du ein Profilbild, ein Foto deiner Wand oder einen Screenshot für dein Feedback auswählen kannst."
   }
 }

@@ -262,7 +262,7 @@
       "title": "找不到你的 {{boardName}} 完攀？",
       "titleGeneric": "以前在训练板上攀爬过？",
       "body": "登录不会自动连接 {{boardName}} 账户，它们是两套独立的登录。关联后即可开始同步完攀，同步完成后会显示在这里。",
-      "bodyGeneric": "Kilter 或 Tension 账户与 Boardsesh 是两套独立的登录。关联后即可开始同步完攀，同步完成后会显示在这里。",
+      "bodyGeneric": "Kilter 或 Tension 账户与 点岩 是两套独立的登录。关联后即可开始同步完攀，同步完成后会显示在这里。",
       "cta": "关联我的 {{boardName}} 账户",
       "ctaGeneric": "关联训练板账户",
       "moonboardTitle": "导入你的 MoonBoard 攀爬记录",

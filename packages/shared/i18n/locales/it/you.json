@@ -262,7 +262,7 @@
       "title": "Ti mancano le ripetizioni su {{boardName}}?",
       "titleGeneric": "Hai già scalato su un pannello?",
       "body": "L'accesso non ha collegato il tuo account {{boardName}}: sono due login separati. Collegalo per iniziare a sincronizzare le tue ripetizioni. Compaiono qui man mano che la sincronizzazione procede.",
-      "bodyGeneric": "Il tuo account Kilter o Tension è un login separato da Boardsesh. Collegalo per iniziare a sincronizzare le tue ripetizioni. Compaiono qui man mano che la sincronizzazione procede.",
+      "bodyGeneric": "Il tuo account Kilter o Tension è un login separato da 点岩. Collegalo per iniziare a sincronizzare le tue ripetizioni. Compaiono qui man mano che la sincronizzazione procede.",
       "cta": "Collega il mio account {{boardName}}",
       "ctaGeneric": "Collega un account del pannello",
       "moonboardTitle": "Porta qui il tuo diario MoonBoard",

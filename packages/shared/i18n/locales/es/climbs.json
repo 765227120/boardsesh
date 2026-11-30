@@ -26,7 +26,7 @@
   "metadata": {
     "list": {
       "title": "Bloques de {{boardName}} a {{angle}}°",
-      "description": "Los bloques más encadenados en {{boardName}} a {{angle}}°. Elige uno e ilumínalo en tu plafón con Boardsesh.",
+      "description": "Los bloques más encadenados en {{boardName}} a {{angle}}°. Elige uno e ilumínalo en tu plafón con 点岩.",
       "fallbackTitle": "Bloques",
       "fallbackDescription": "Explora bloques",
       "paginatedTitle": "Bloques de {{boardName}} a {{angle}}° — Página {{page}}",
@@ -45,7 +45,7 @@
       "descriptionSends_one": "{{ascents}} encadene.",
       "descriptionSends_other": "{{ascents}} encadenes.",
       "descriptionRated": "Valoración {{quality}} de 5.",
-      "descriptionCta": "Ilumínalo en tu plafón con Boardsesh.",
+      "descriptionCta": "Ilumínalo en tu plafón con 点岩.",
       "imageAlt": "{{climbName}} - {{grade}} en plafón {{boardName}}",
       "imageAltUngraded": "{{climbName}} en plafón {{boardName}}",
       "fallbackTitle": "Bloque",
@@ -145,9 +145,9 @@
     "anyFeet": "Pies libres"
   },
   "boardseshGrade": {
-    "title": "Grado Boardsesh",
-    "moonboardBody": "Aún no tenemos datos de grado de la comunidad para MoonBoard. Registra tus encadenes en Moon con Boardsesh para ayudar a desbloquearlo.",
-    "woodsBody": "Aún no tenemos datos de grado de la comunidad para el Woods Board. Registra tus encadenes en el plafón Woods con Boardsesh para ayudar a desbloquearlo.",
+    "title": "Grado 点岩",
+    "moonboardBody": "Aún no tenemos datos de grado de la comunidad para MoonBoard. Registra tus encadenes en Moon con 点岩 para ayudar a desbloquearlo.",
+    "woodsBody": "Aún no tenemos datos de grado de la comunidad para el Woods Board. Registra tus encadenes en el plafón Woods con 点岩 para ayudar a desbloquearlo.",
     "sprayBody": "En un Spraywall, el grupo gradúa cada bloque. El primer ascenso fija el grado y el grado de cada escalador lo va ajustando.",
     "loadError": "No se pudo cargar el grado ahora mismo.",
     "byAngle": "Cómo cuesta según el ángulo",
@@ -157,8 +157,8 @@
     "setterCall": "Criterio del setter",
     "hero": {
       "thisBoard": "Grado anterior",
-      "everywhere": "Grado Boardsesh",
-      "thisBoardOnly": "Grado Boardsesh",
+      "everywhere": "Grado 点岩",
+      "thisBoardOnly": "Grado 点岩",
       "approx": "Unos {{amount}}"
     },
     "payoff": {
@@ -192,16 +192,16 @@
       "bodyRange": "Todavía nadie ha encadenado este ángulo: probablemente {{low}}–{{high}}, una estimación aproximada basada en cómo cambian otros plafones según el ángulo."
     },
     "dumbbell": {
-      "legendBoardsesh": "Grado Boardsesh",
+      "legendBoardsesh": "Grado 点岩",
       "legendCrowd": "Grado anterior",
       "legendSize": "Punto más grande = más encadenes",
-      "tapCaption_one": "{{angle}}° · grado anterior {{crowd}} · grado Boardsesh {{boardsesh}} · {{count}} encadene",
-      "tapCaption_other": "{{angle}}° · grado anterior {{crowd}} · grado Boardsesh {{boardsesh}} · {{count}} encadenes",
+      "tapCaption_one": "{{angle}}° · grado anterior {{crowd}} · grado 点岩 {{boardsesh}} · {{count}} encadene",
+      "tapCaption_other": "{{angle}}° · grado anterior {{crowd}} · grado 点岩 {{boardsesh}} · {{count}} encadenes",
       "tapCaptionAgree_one": "{{angle}}° · ambos grados coinciden · {{grade}} · {{count}} encadene",
       "tapCaptionAgree_other": "{{angle}}° · ambos grados coinciden · {{grade}} · {{count}} encadenes",
-      "tapCaptionEstimated": "{{angle}}° · grado Boardsesh {{boardsesh}} · estimado, todavía sin encadenes",
-      "singleAngle_one": "A {{angle}}° · grado anterior {{crowd}} · grado Boardsesh {{boardsesh}} · {{count}} encadene",
-      "singleAngle_other": "A {{angle}}° · grado anterior {{crowd}} · grado Boardsesh {{boardsesh}} · {{count}} encadenes",
+      "tapCaptionEstimated": "{{angle}}° · grado 点岩 {{boardsesh}} · estimado, todavía sin encadenes",
+      "singleAngle_one": "A {{angle}}° · grado anterior {{crowd}} · grado 点岩 {{boardsesh}} · {{count}} encadene",
+      "singleAngle_other": "A {{angle}}° · grado anterior {{crowd}} · grado 点岩 {{boardsesh}} · {{count}} encadenes",
       "crowdOnlyNote": "Todavía no hay suficientes encadenes entre plafones para comparar por ángulo."
     },
     "yours": {
@@ -969,7 +969,7 @@
   "frontDoor": {
     "breadcrumb": {
       "aria": "Ruta de navegación",
-      "home": "Boardsesh",
+      "home": "点岩",
       "board": "{{boardName}}",
       "list": "Bloques a {{angle}}°"
     },
@@ -1046,23 +1046,23 @@
       "wall": {
         "title": "Mira qué hay en el plafón",
         "body": "Todos en el plafón ven qué bloque está iluminado ahora y cuáles lo estuvieron antes, en directo.",
-        "alt": "Boardsesh mostrando el bloque iluminado en el plafón encima de la lista de bloques"
+        "alt": "点岩 mostrando el bloque iluminado en el plafón encima de la lista de bloques"
       },
       "boards": {
         "title": "Todos tus plafones, una app",
         "body": "Una app para todos tus plafones. Funciona con Kilter, Tension, MoonBoard y más.",
-        "alt": "Boardsesh en un Kilter Board, un Spraywall y un Tension Board"
+        "alt": "点岩 en un Kilter Board, un Spraywall y un Tension Board"
       },
       "logbook": {
         "title": "Un solo logbook",
         "body": "Cada encadene de cada plafón, en un solo sitio.",
         "link": "Trae tu logbook",
-        "alt": "Encadenes y progreso de todos tus plafones en el perfil de Boardsesh"
+        "alt": "Encadenes y progreso de todos tus plafones en el perfil de 点岩"
       },
       "workouts": {
         "title": "Entrenamientos",
         "body": "4×4 y sesiones de volumen a tu grado, con temporizador incluido.",
-        "alt": "Preparando un entrenamiento de volumen en V2 en Boardsesh"
+        "alt": "Preparando un entrenamiento de volumen en V2 en 点岩"
       }
     },
     "community": {
@@ -1108,7 +1108,7 @@
     "keepLookingHeading": "Sigue buscando",
     "setterLink": "Más bloques de {{setter}}",
     "gymsLink": "Encuentra un rocódromo con plafones",
-    "homeLink": "Inicio de Boardsesh",
+    "homeLink": "Inicio de 点岩",
     "photoAlt": "{{climbName}}, {{grade}}, iluminado en el Spraywall {{wallName}}",
     "noPhoto": "Este Spraywall aún no tiene foto que mostrar.",
     "metadata": {
@@ -1118,16 +1118,16 @@
     "wall": {
       "summary": "Un Spraywall a {{angle}}° con {{holdCount}} presas.",
       "photoAlt": "El Spraywall {{wallName}}",
-      "openInApp": "Abre este Spraywall en la app de Boardsesh para ver sus bloques, equipar los tuyos y registrar tus ascensiones.",
+      "openInApp": "Abre este Spraywall en la app de 点岩 para ver sus bloques, equipar los tuyos y registrar tus ascensiones.",
       "openButton": "Abrir en la app",
-      "haveApp": "¿Ya tienes Boardsesh?",
+      "haveApp": "¿Ya tienes 点岩?",
       "install": {
         "helper": "¿Aún no tienes la app? Descárgala y escala en este Spraywall.",
         "scanAgain": "¿Acabas de instalarla? Vuelve a escanear el código para abrir este Spraywall."
       },
       "metadata": {
         "title": "{{wallName}} | Spraywall",
-        "description": "{{wallName}}, un Spraywall a {{angle}}°. Mira el Spraywall y ábrelo en la app de Boardsesh.",
+        "description": "{{wallName}}, un Spraywall a {{angle}}°. Mira el Spraywall y ábrelo en la app de 点岩.",
         "ogTitle": "{{wallName}} · Spraywall",
         "ogDescription_one": "Un Spraywall a {{angle}}° con {{count}} presa. Mira el Spraywall y prueba lo que hay montado.",
         "ogDescription_other": "Un Spraywall a {{angle}}° con {{count}} presas. Mira el Spraywall y prueba lo que hay montado."

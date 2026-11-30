@@ -26,7 +26,7 @@
   "metadata": {
     "list": {
       "title": "{{boardName}} climbs at {{angle}}°",
-      "description": "The most-sent climbs on {{boardName}} at {{angle}}°. Pick one and light it on your board with Boardsesh.",
+      "description": "The most-sent climbs on {{boardName}} at {{angle}}°. Pick one and light it on your board with 点岩.",
       "fallbackTitle": "Climbs",
       "fallbackDescription": "Browse climbs",
       "paginatedTitle": "{{boardName}} Climbs at {{angle}}° — Page {{page}}",
@@ -45,7 +45,7 @@
       "descriptionSends_one": "{{ascents}} send.",
       "descriptionSends_other": "{{ascents}} sends.",
       "descriptionRated": "Rated {{quality}} of 5.",
-      "descriptionCta": "Light it on your board with Boardsesh.",
+      "descriptionCta": "Light it on your board with 点岩.",
       "imageAlt": "{{climbName}} - {{grade}} on {{boardName}} board",
       "imageAltUngraded": "{{climbName}} on {{boardName}} board",
       "fallbackTitle": "Climb",
@@ -145,9 +145,9 @@
     "anyFeet": "Any feet"
   },
   "boardseshGrade": {
-    "title": "Boardsesh grade",
-    "moonboardBody": "We don't have community grade data for MoonBoard yet. Log your Moon sends on Boardsesh to help unlock it.",
-    "woodsBody": "We don't have community grade data for the Woods Board yet. Log your Woods sends on Boardsesh to help unlock it.",
+    "title": "点岩 grade",
+    "moonboardBody": "We don't have community grade data for MoonBoard yet. Log your Moon sends on 点岩 to help unlock it.",
+    "woodsBody": "We don't have community grade data for the Woods Board yet. Log your Woods sends on 点岩 to help unlock it.",
     "sprayBody": "On a Spraywall the crew grades each climb. The first ascent sets the grade, and every climber's grade after that moves it.",
     "loadError": "Couldn't load the grade right now.",
     "byAngle": "How it climbs by angle",
@@ -157,8 +157,8 @@
     "setterCall": "Setter's call",
     "hero": {
       "thisBoard": "Old grade",
-      "everywhere": "Boardsesh grade",
-      "thisBoardOnly": "Boardsesh grade",
+      "everywhere": "点岩 grade",
+      "thisBoardOnly": "点岩 grade",
       "approx": "About {{amount}}"
     },
     "payoff": {
@@ -192,16 +192,16 @@
       "bodyRange": "Nobody's climbed this angle yet — likely {{low}}–{{high}}, a rough estimate based on how other boards typically change at steeper or shallower angles."
     },
     "dumbbell": {
-      "legendBoardsesh": "Boardsesh grade",
+      "legendBoardsesh": "点岩 grade",
       "legendCrowd": "Old grade",
       "legendSize": "Bigger dot = more sends",
-      "tapCaption_one": "{{angle}}° · old grade {{crowd}} · Boardsesh grade {{boardsesh}} · {{count}} send",
-      "tapCaption_other": "{{angle}}° · old grade {{crowd}} · Boardsesh grade {{boardsesh}} · {{count}} sends",
+      "tapCaption_one": "{{angle}}° · old grade {{crowd}} · 点岩 grade {{boardsesh}} · {{count}} send",
+      "tapCaption_other": "{{angle}}° · old grade {{crowd}} · 点岩 grade {{boardsesh}} · {{count}} sends",
       "tapCaptionAgree_one": "{{angle}}° · both grades agree · {{grade}} · {{count}} send",
       "tapCaptionAgree_other": "{{angle}}° · both grades agree · {{grade}} · {{count}} sends",
-      "tapCaptionEstimated": "{{angle}}° · Boardsesh grade {{boardsesh}} · estimated, not yet climbed",
-      "singleAngle_one": "At {{angle}}° · old grade {{crowd}} · Boardsesh grade {{boardsesh}} · {{count}} send",
-      "singleAngle_other": "At {{angle}}° · old grade {{crowd}} · Boardsesh grade {{boardsesh}} · {{count}} sends",
+      "tapCaptionEstimated": "{{angle}}° · 点岩 grade {{boardsesh}} · estimated, not yet climbed",
+      "singleAngle_one": "At {{angle}}° · old grade {{crowd}} · 点岩 grade {{boardsesh}} · {{count}} send",
+      "singleAngle_other": "At {{angle}}° · old grade {{crowd}} · 点岩 grade {{boardsesh}} · {{count}} sends",
       "crowdOnlyNote": "Not enough cross-board sends yet to compare by angle."
     },
     "yours": {
@@ -969,7 +969,7 @@
   "frontDoor": {
     "breadcrumb": {
       "aria": "Breadcrumb",
-      "home": "Boardsesh",
+      "home": "点岩",
       "board": "{{boardName}}",
       "list": "Climbs at {{angle}}°"
     },
@@ -1046,23 +1046,23 @@
       "wall": {
         "title": "Know what's on the board",
         "body": "Everyone at the board sees what's lit now and what was up before it, as it happens.",
-        "alt": "Boardsesh showing the climb lit on the board above the climb list"
+        "alt": "点岩 showing the climb lit on the board above the climb list"
       },
       "boards": {
         "title": "Every board, one app",
         "body": "One app for all your boards. Works with Kilter, Tension, MoonBoard and more.",
-        "alt": "Boardsesh on a Kilter board, a Spraywall and a Tension board"
+        "alt": "点岩 on a Kilter board, a Spraywall and a Tension board"
       },
       "logbook": {
         "title": "One logbook",
         "body": "Every send from every board in one place.",
         "link": "Bring your logbook",
-        "alt": "Sends and progress across boards in the Boardsesh profile"
+        "alt": "Sends and progress across boards in the 点岩 profile"
       },
       "workouts": {
         "title": "Workouts",
         "body": "4×4s and volume sessions at your grade, with a built-in timer.",
-        "alt": "Setting up a volume workout at V2 in Boardsesh"
+        "alt": "Setting up a volume workout at V2 in 点岩"
       }
     },
     "community": {
@@ -1108,7 +1108,7 @@
     "keepLookingHeading": "Keep looking",
     "setterLink": "More climbs by {{setter}}",
     "gymsLink": "Find a gym with boards",
-    "homeLink": "Boardsesh home",
+    "homeLink": "点岩 home",
     "photoAlt": "{{climbName}}, {{grade}}, lit up on the {{wallName}} spray wall",
     "noPhoto": "This spray wall has no photo to show yet.",
     "metadata": {
@@ -1118,16 +1118,16 @@
     "wall": {
       "summary": "A spray wall at {{angle}}° with {{holdCount}} holds.",
       "photoAlt": "The {{wallName}} spray wall",
-      "openInApp": "Open this spray wall in the Boardsesh app to browse its climbs, set your own and log your sends.",
+      "openInApp": "Open this spray wall in the 点岩 app to browse its climbs, set your own and log your sends.",
       "openButton": "Open in the app",
-      "haveApp": "Already have Boardsesh?",
+      "haveApp": "Already have 点岩?",
       "install": {
         "helper": "No app yet? Get it and climb on this spray wall.",
         "scanAgain": "Just installed? Scan again to open this spray wall."
       },
       "metadata": {
         "title": "{{wallName}} | spray wall",
-        "description": "{{wallName}}, a spray wall at {{angle}}°. See the spray wall and open it in the Boardsesh app.",
+        "description": "{{wallName}}, a spray wall at {{angle}}°. See the spray wall and open it in the 点岩 app.",
         "ogTitle": "{{wallName}} · spray wall",
         "ogDescription_one": "A spray wall at {{angle}}° with {{count}} hold. See the spray wall and try what's been set.",
         "ogDescription_other": "A spray wall at {{angle}}° with {{count}} holds. See the spray wall and try what's been set."

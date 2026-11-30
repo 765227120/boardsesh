@@ -2,7 +2,7 @@
   "metadata": {
     "admin": {
       "title": "管理面板",
-      "description": "Boardsesh 管理面板"
+      "description": "点岩 管理面板"
     },
     "retention": {
       "title": "留存率",
@@ -157,14 +157,14 @@
       "loadError": "无法加载此对话。",
       "loadOlder": "加载更早的消息",
       "empty": "此报告的回复会显示在这里。",
-      "staff": "Boardsesh",
+      "staff": "点岩",
       "reporter": "报告提交者",
       "close": "关闭",
       "retry": "重试",
       "latestReply": "最新回复",
       "publicNotice": "回复会同步至关联的公开 GitHub 问题。",
       "openGithub": "在 GitHub 上回复",
-      "githubHint": "要联系报告提交者，请在 GitHub 评论的第一行只写 /reply。只有获得授权的 Boardsesh 贡献者才能发送这些消息。"
+      "githubHint": "要联系报告提交者，请在 GitHub 评论的第一行只写 /reply。只有获得授权的 点岩 贡献者才能发送这些消息。"
     },
     "filters": {
       "reporter": "报告提交者的账户 ID",
@@ -175,7 +175,7 @@
   "retention": {
     "heading": "用户留存率",
     "subheading": "在第 W 周注册的用户中，有多少在第 N 天活跃，即经典的 Dn 留存率。分别统计攀爬记录和任意应用内活动。",
-    "definitions": "群组按注册周划分（UTC）。Dn 表示用户在注册 N 天后开始的 24 小时内有活动（因此 D7 指恰好第 7 天活跃，而非前 7 天内任意时间活跃）。攀爬记录指在 Boardsesh 至少记录一条线路（不计从 Aurora 导入的记录）。任意活动包括攀爬记录、发起或加入共同攀爬活动、收藏、创建或置顶线路集、关注用户/定线员/线路集、订阅新线路、评论、投票、提案投票或提交反馈。尚未达到统计窗口的群组显示 —。",
+    "definitions": "群组按注册周划分（UTC）。Dn 表示用户在注册 N 天后开始的 24 小时内有活动（因此 D7 指恰好第 7 天活跃，而非前 7 天内任意时间活跃）。攀爬记录指在 点岩 至少记录一条线路（不计从 Aurora 导入的记录）。任意活动包括攀爬记录、发起或加入共同攀爬活动、收藏、创建或置顶线路集、关注用户/定线员/线路集、订阅新线路、评论、投票、提案投票或提交反馈。尚未达到统计窗口的群组显示 —。",
     "back": "返回管理面板",
     "table": {
       "cohortWeek": "注册周",
@@ -628,7 +628,7 @@
     "loadError": "无法加载已注册训练板。",
     "empty": "没有符合搜索条件的训练板。",
     "owner": "所有者：{{name}}",
-    "systemOwner": "Boardsesh",
+    "systemOwner": "点岩",
     "noGym": "未关联岩馆",
     "editNamed": "编辑 {{name}}",
     "results_one": "{{count}} 块训练板",

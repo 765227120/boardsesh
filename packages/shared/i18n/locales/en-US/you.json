@@ -262,7 +262,7 @@
       "title": "Missing your {{boardName}} sends?",
       "titleGeneric": "Climbed on a board before?",
       "body": "Signing in didn't connect your {{boardName}} account — they're two separate logins. Link it to start syncing your sends. They appear here as syncing finishes.",
-      "bodyGeneric": "Your Kilter or Tension account is a separate login from Boardsesh. Link it to start syncing your sends. They appear here as syncing finishes.",
+      "bodyGeneric": "Your Kilter or Tension account is a separate login from 点岩. Link it to start syncing your sends. They appear here as syncing finishes.",
       "cta": "Link my {{boardName}} account",
       "ctaGeneric": "Link a board account",
       "moonboardTitle": "Bring your MoonBoard logbook over",

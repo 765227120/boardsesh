@@ -1,13 +1,13 @@
 {
   "ios": {
-    "NSHealthUpdateUsageDescription": "Boardsesh enregistre tes séances d'escalade terminées dans Apple Health comme entraînements.",
-    "NSHealthShareUsageDescription": "Boardsesh lit ton poids pour estimer les calories et tes entraînements Boardsesh enregistrés pour éviter les doublons.",
-    "NSBluetoothAlwaysUsageDescription": "Boardsesh utilise le Bluetooth pour se connecter à ta Kilter Board, Tension Board ou MoonBoard et allumer les prises. Aucune donnée personnelle n'est envoyée par Bluetooth.",
-    "NSBluetoothPeripheralUsageDescription": "Boardsesh utilise le Bluetooth pour se connecter à ta board et piloter les prises LED.",
-    "NSLocalNetworkUsageDescription": "Boardsesh se connecte au contrôleur LED de ton réseau pour allumer les prises de ton Spraywall.",
-    "NSLocationWhenInUseUsageDescription": "Boardsesh utilise ta position pour te montrer les boards et les salles près de toi, et pour placer sur la carte la board que tu ajoutes.",
-    "NSLocationAlwaysAndWhenInUseUsageDescription": "Boardsesh utilise ta position pour te montrer les boards et les salles près de toi, et pour placer sur la carte la board que tu ajoutes.",
-    "NSCameraUsageDescription": "Boardsesh utilise ton appareil photo pour que tu puisses photographier un mur et y créer des blocs.",
-    "NSPhotoLibraryUsageDescription": "Boardsesh utilise ta photothèque pour que tu puisses choisir une photo de profil, une photo de ton mur ou une capture d'écran à joindre à ton retour."
+    "NSHealthUpdateUsageDescription": "点岩 enregistre tes séances d'escalade terminées dans Apple Health comme entraînements.",
+    "NSHealthShareUsageDescription": "点岩 lit ton poids pour estimer les calories et tes entraînements 点岩 enregistrés pour éviter les doublons.",
+    "NSBluetoothAlwaysUsageDescription": "点岩 utilise le Bluetooth pour se connecter à ta Kilter Board, Tension Board ou MoonBoard et allumer les prises. Aucune donnée personnelle n'est envoyée par Bluetooth.",
+    "NSBluetoothPeripheralUsageDescription": "点岩 utilise le Bluetooth pour se connecter à ta board et piloter les prises LED.",
+    "NSLocalNetworkUsageDescription": "点岩 se connecte au contrôleur LED de ton réseau pour allumer les prises de ton Spraywall.",
+    "NSLocationWhenInUseUsageDescription": "点岩 utilise ta position pour te montrer les boards et les salles près de toi, et pour placer sur la carte la board que tu ajoutes.",
+    "NSLocationAlwaysAndWhenInUseUsageDescription": "点岩 utilise ta position pour te montrer les boards et les salles près de toi, et pour placer sur la carte la board que tu ajoutes.",
+    "NSCameraUsageDescription": "点岩 utilise ton appareil photo pour que tu puisses photographier un mur et y créer des blocs.",
+    "NSPhotoLibraryUsageDescription": "点岩 utilise ta photothèque pour que tu puisses choisir une photo de profil, une photo de ton mur ou une capture d'écran à joindre à ton retour."
   }
 }

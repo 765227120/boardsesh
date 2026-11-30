@@ -7,9 +7,9 @@
     "boardType": "训练板类型",
     "sprayWalls": "喷点墙",
     "format": "文件格式",
-    "boardseshFormat": "Boardsesh JSON",
+    "boardseshFormat": "点岩 JSON",
     "auroraFormat": "Aurora JSON",
-    "boardseshDescription": "此训练板类型的完整 Boardsesh 攀爬归档，包括攀爬记录、线路集和你创建的线路。",
+    "boardseshDescription": "此训练板类型的完整 点岩 攀爬归档，包括攀爬记录、线路集和你创建的线路。",
     "auroraDescription": "Aurora 格式的攀爬数据，供兼容工具或支持团队使用。下载此文件不会将历史导入官方训练板应用。",
     "signIn": "登录后即可导出攀爬数据。",
     "notRequested": "本周尚未准备导出文件。",
@@ -24,7 +24,7 @@
     "retryAt": "{{date}} 起可重试。",
     "download": "下载 JSON",
     "cleanupFailed": "无法移除临时导出文件，请重新导出。",
-    "sharingUnavailable": "此设备不支持分享。请在浏览器中打开 Boardsesh，下载 JSON 文件。",
+    "sharingUnavailable": "此设备不支持分享。请在浏览器中打开 点岩，下载 JSON 文件。",
     "shareFailed": "无法分享导出文件。点按保存或分享重试。",
     "nativeDownloadFailed": "无法下载导出文件。请检查网络连接，再点按保存或分享重试。",
     "saveOrShare": "保存或分享",
@@ -50,11 +50,11 @@
   "metadata": {
     "settings": {
       "title": "设置",
-      "description": "管理你的 Boardsesh 账户、个人资料和偏好设置"
+      "description": "管理你的 点岩 账户、个人资料和偏好设置"
     },
     "firstPassword": {
       "title": "添加密码",
-      "description": "为你的 Boardsesh 账号添加密码"
+      "description": "为你的 点岩 账号添加密码"
     }
   },
   "title": "设置",
@@ -88,7 +88,7 @@
   },
   "appHandoff": {
     "title": "其他设置在应用中",
-    "subtitle": "个人资料、已连接应用和账户删除都在 Boardsesh 应用中。",
+    "subtitle": "个人资料、已连接应用和账户删除都在 点岩 应用中。",
     "cta": "打开应用"
   },
   "deleteAccount": {
@@ -110,7 +110,7 @@
     "enabledTitle": "邮箱与密码登录",
     "enabledDescription": "{{email}} 已开启密码登录",
     "title": "邮箱与密码登录",
-    "description": "设置密码后可使用邮箱登录。适用于不支持 Google 登录的浏览器，例如 Boardsesh iOS 应用。",
+    "description": "设置密码后可使用邮箱登录。适用于不支持 Google 登录的浏览器，例如 点岩 iOS 应用。",
     "linkedProviderInfo_one": "你当前通过 {{providers}} 登录。设置密码不会影响 {{providers}} 登录。",
     "linkedProviderInfo_other": "你当前通过 {{providers}} 登录。设置密码不会影响第三方登录。",
     "passwordLabel": "密码",
@@ -134,8 +134,8 @@
   },
   "controllers": {
     "title": "ESP32 控制器",
-    "subtitle": "注册 ESP32 设备，通过蓝牙桥接控制训练板。这样可以配合 Kilter/Tension 官方应用使用 Boardsesh。",
-    "empty": "尚未注册控制器。添加 ESP32 即可配合官方应用使用 Boardsesh。",
+    "subtitle": "注册 ESP32 设备，通过蓝牙桥接控制训练板。这样可以配合 Kilter/Tension 官方应用使用 点岩。",
+    "empty": "尚未注册控制器。添加 ESP32 即可配合官方应用使用 点岩。",
     "add": "添加控制器",
     "card": {
       "unnamed": "未命名控制器",
@@ -164,7 +164,7 @@
     },
     "register": {
       "title": "注册 ESP32 控制器",
-      "description": "注册新的 ESP32 控制器，接收 Boardsesh 的 LED 指令。你会获得一个用于配置设备的 API 密钥。",
+      "description": "注册新的 ESP32 控制器，接收 点岩 的 LED 指令。你会获得一个用于配置设备的 API 密钥。",
       "nameLabel": "控制器名称（选填）",
       "namePlaceholder": "例如：客厅训练板",
       "boardLabel": "训练板类型",
@@ -200,7 +200,7 @@
       "kilterAuroraTitle": "Kilter（Aurora）",
       "kilterAuroraCopy": "用过 Aurora 开发的旧版 Kilter 应用？可以导入 JSON 导出文件，或发邮件向 Aurora Climbing 请求数据。",
       "kilterNewTitle": "Kilter（新版）",
-      "kilterNewCopy": "使用 Kilter 邮箱和密码登录，将完攀、尝试、评分和训练线路组导入 Boardsesh。",
+      "kilterNewCopy": "使用 Kilter 邮箱和密码登录，将完攀、尝试、评分和训练线路组导入 点岩。",
       "kilterSignIn": "登录 Kilter",
       "reconnect": "重新连接",
       "notConnected": "未连接。关联你的 {{boardName}} 账户以导入完攀，或导入 JSON 导出文件。",
@@ -220,10 +220,10 @@
       "error": "错误",
       "expired": "已过期",
       "syncing": "正在同步",
-      "duplicateAccountCircuits": "训练线路组未在同步：另一个 Boardsesh 账户关联了同一个训练板登录，因此你们双方的线路集同步都已暂停。完攀和评分仍会同步。",
+      "duplicateAccountCircuits": "训练线路组未在同步：另一个 点岩 账户关联了同一个训练板登录，因此你们双方的线路集同步都已暂停。完攀和评分仍会同步。",
       "syncingHint": "正在同步，请稍后查看",
-      "foreignAccountCircuits": "此账户未同步训练线路组，因为对应线路集属于另一个 Boardsesh 账户。完攀和评分仍会同步。请联系 Boardsesh 支持解决线路集归属问题。",
-      "ambiguousAccountCircuits": "训练线路组未同步，因为对应线路集有多个 Boardsesh 所有者。完攀和评分仍会同步。请联系 Boardsesh 支持解决线路集归属问题。"
+      "foreignAccountCircuits": "此账户未同步训练线路组，因为对应线路集属于另一个 点岩 账户。完攀和评分仍会同步。请联系 点岩 支持解决线路集归属问题。",
+      "ambiguousAccountCircuits": "训练线路组未同步，因为对应线路集有多个 点岩 所有者。完攀和评分仍会同步。请联系 点岩 支持解决线路集归属问题。"
     },
     "unsynced": {
       "title_one": "{{count}} 项内容等待同步",
@@ -244,7 +244,7 @@
       "submitting": "正在关联…",
       "linkError": "关联账户失败",
       "linkSuccess": "已关联 {{boardName}}，同步后将显示你的完攀。",
-      "accountAlreadyLinked": "另一位 Boardsesh 成员已关联此账户。如果这是你的账户，请先从对方账户取消关联，再重试。"
+      "accountAlreadyLinked": "另一位 点岩 成员已关联此账户。如果这是你的账户，请先从对方账户取消关联，再重试。"
     },
     "kilterLinkDialog": {
       "title": "登录 Kilter",
@@ -349,8 +349,8 @@
         "importingTitle": "正在导入 MoonBoard 数据…",
         "completeTitle": "MoonBoard 导入完成",
         "errorTitle": "MoonBoard 导入失败",
-        "previewIntro": "将此 MoonBoard 导出文件导入 Boardsesh：",
-        "previewIntroWithUser": "将 {{username}} 的 MoonBoard 数据导入 Boardsesh：",
+        "previewIntro": "将此 MoonBoard 导出文件导入 点岩：",
+        "previewIntroWithUser": "将 {{username}} 的 MoonBoard 数据导入 点岩：",
         "rows": "{{count}} 行 CSV 数据",
         "sends": "{{count}} 次完攀",
         "flashes": "一次完攀 {{count}} 次",
@@ -403,7 +403,7 @@
     }
   },
   "feedbackDialog": {
-    "titleRating": "评价 Boardsesh",
+    "titleRating": "评价 点岩",
     "titleBug": "报告问题",
     "submitRating": "发送",
     "submitBug": "发送",
@@ -476,11 +476,11 @@
     "scanTipOtherPhoneMoonBoard": "如另一部手机已连接，请先在那部手机上断开。旧款 MoonBoard 控制盒可能需要重启后，下一部手机才能连接。",
     "browseForNow": "先浏览看看",
     "locationHintTitle": "Android 需要位置权限才能发现训练板",
-    "locationHintBody": "Android 12 及更新版本在允许位置权限前，会隐藏蓝牙扫描结果。Boardsesh 不会用你的位置查找训练板，后续更新将彻底取消此要求。",
+    "locationHintBody": "Android 12 及更新版本在允许位置权限前，会隐藏蓝牙扫描结果。点岩 不会用你的位置查找训练板，后续更新将彻底取消此要求。",
     "locationHintGrant": "允许位置权限",
     "locationHintGranted": "已允许位置权限。关闭此页面并重新连接，即可发现训练板。",
     "locationServicesHintTitle": "定位已关闭",
-    "locationServicesHintBody": "Android 11 及更旧版本在关闭定位时会隐藏蓝牙扫描结果，即使已授予权限。Boardsesh 不会追踪你的位置，只需开启此开关来发现附近训练板。",
+    "locationServicesHintBody": "Android 11 及更旧版本在关闭定位时会隐藏蓝牙扫描结果，即使已授予权限。点岩 不会追踪你的位置，只需开启此开关来发现附近训练板。",
     "locationServicesHintEnable": "开启定位",
     "locationServicesHintEnabled": "定位已开启。关闭此页面并重新连接，即可发现训练板。",
     "cancel": "取消",
@@ -528,10 +528,10 @@
     "permissionRequired": "需要蓝牙权限",
     "errorPermissionDenied": "允许蓝牙权限后，即可连接训练板。",
     "tryAgain": "重试",
-    "blockedTitle": "Boardsesh 的蓝牙权限已被阻止",
-    "blockedBody": "请在设置中允许 Boardsesh 使用蓝牙，才能在训练板上点亮线路。",
-    "blockedBodyNearbyDevices": "请在设置中允许 Boardsesh 访问附近设备，才能在训练板上点亮线路。",
-    "blockedBodyLocation": "请在设置中允许 Boardsesh 访问位置。Android 需要此权限通过蓝牙发现训练板。",
+    "blockedTitle": "点岩 的蓝牙权限已被阻止",
+    "blockedBody": "请在设置中允许 点岩 使用蓝牙，才能在训练板上点亮线路。",
+    "blockedBodyNearbyDevices": "请在设置中允许 点岩 访问附近设备，才能在训练板上点亮线路。",
+    "blockedBodyLocation": "请在设置中允许 点岩 访问位置。Android 需要此权限通过蓝牙发现训练板。",
     "openSettings": "打开设置",
     "scanAgain": "重新扫描",
     "errorLedMissing": "无法发送到训练板，此配置缺少 LED 数据。",
@@ -564,12 +564,12 @@
     "peerDrivingBoard": "其他人正在控制训练板",
     "browserBlocked": {
       "title": "蓝牙访问被阻止",
-      "message": "浏览器阻止了蓝牙访问。请在浏览器设置中允许 Boardsesh 使用蓝牙，然后重试。\n\n使用 Brave？请在 brave://flags/#brave-web-bluetooth-api 启用 Web Bluetooth，重启 Brave 后重试。"
+      "message": "浏览器阻止了蓝牙访问。请在浏览器设置中允许 点岩 使用蓝牙，然后重试。\n\n使用 Brave？请在 brave://flags/#brave-web-bluetooth-api 启用 Web Bluetooth，重启 Brave 后重试。"
     },
     "browserUnavailable": "蓝牙目前不可用。请确认此设备支持蓝牙，开启蓝牙后重试。",
     "browserUnsupported": {
       "title": "浏览器蓝牙连接",
-      "message": "此浏览器暂时无法连接你的训练板。在电脑版 Firefox 中安装 WebBT 和 WebBT Server，然后重新加载 Boardsesh。Linux 支持仍处于实验阶段。你仍然可以浏览线路和难度。",
+      "message": "此浏览器暂时无法连接你的训练板。在电脑版 Firefox 中安装 WebBT 和 WebBT Server，然后重新加载 点岩。Linux 支持仍处于实验阶段。你仍然可以浏览线路和难度。",
       "setup": "设置 WebBT"
     }
   },
@@ -579,7 +579,7 @@
       "title": "Apple 健康",
       "autoSave": "自动保存攀爬活动",
       "autoSaveDescription": "结束的攀爬活动会作为攀岩训练添加到 Apple 健康，包含估算热量。",
-      "permissionDenied": "健康访问已关闭。请在设置中允许 Boardsesh 写入训练记录。",
+      "permissionDenied": "健康访问已关闭。请在设置中允许 点岩 写入训练记录。",
       "openSettings": "打开设置"
     },
     "strava": {
@@ -606,7 +606,7 @@
     },
     "partnerApps": {
       "title": "有访问权限的应用",
-      "empty": "还没有已连接应用。与你的 Boardsesh 账户连接的应用会显示在这里。",
+      "empty": "还没有已连接应用。与你的 点岩 账户连接的应用会显示在这里。",
       "footer": "断开连接会停止应用访问。它已经复制的信息仍会保留在应用中。",
       "gone": "此应用已断开连接。",
       "loadFailed": "无法加载此应用，请检查网络后重试。",
@@ -618,8 +618,8 @@
       "lastUsed": "上次使用于 {{time}}",
       "lastUsedRecently": "最近一小时内使用过",
       "notUsedYet": "尚未使用",
-      "suspended": "Boardsesh 已暂停此应用。它目前无法访问你的账号。",
-      "suspendedShort": "已被 Boardsesh 暂停",
+      "suspended": "点岩 已暂停此应用。它目前无法访问你的账号。",
+      "suspendedShort": "已被 点岩 暂停",
       "scopes": {
         "logbookRead": "查看你在所有训练板上的每条攀爬记录",
         "logbookOnlyMe": "包括你设为“仅自己”的记录",
@@ -635,7 +635,7 @@
         "gymsWrite": "在你当前权限范围内更新岩馆、训练板、屏幕和讨论",
         "gymsAccessWrite": "在当前角色允许的范围内更改工作人员访问权限",
         "gymAccess": "访问范围包括你现在能管理的所有岩馆，以及以后获得管理权限的岩馆。失去岩馆角色后，相应访问权限也会终止。",
-        "gymsAdminRead": "以全局管理员身份检查 Boardsesh 中重复的岩馆和训练板记录",
+        "gymsAdminRead": "以全局管理员身份检查 点岩 中重复的岩馆和训练板记录",
         "gymsAdminWrite": "以全局管理员身份更正和合并岩馆及训练板记录，包括公开训练板位置"
       },
       "disconnect": "断开连接",
@@ -650,7 +650,7 @@
   },
   "watchPairing": {
     "title": "配对 Garmin 手表",
-    "description": "在 Garmin 上启动 Boardsesh 活动，然后输入此代码，将手表与你的账户关联。",
+    "description": "在 Garmin 上启动 点岩 活动，然后输入此代码，将手表与你的账户关联。",
     "generate": "获取配对码",
     "regenerate": "新代码",
     "codeInstruction": "在手表上输入此代码",
@@ -739,7 +739,7 @@
   },
   "signInMethods": {
     "title": "登录方式",
-    "description": "在这里管理 Boardsesh 的登录方式。更改时需要确认是你本人，其他设备上的账号也会退出登录。",
+    "description": "在这里管理 点岩 的登录方式。更改时需要确认是你本人，其他设备上的账号也会退出登录。",
     "password": "密码",
     "passwordSet": "已设置",
     "passwordNotSet": "未设置",
@@ -771,7 +771,7 @@
       "unavailable": "操作未完成，请在一分钟后重试。",
       "reauthentication_required": "距上次登录已过了一段时间。请再次确认是你本人。",
       "last_usable_method": "无法移除你唯一的登录方式。",
-      "ownership_conflict": "这个账号已与另一个 Boardsesh 账号关联。",
+      "ownership_conflict": "这个账号已与另一个 点岩 账号关联。",
       "too_many_pending": "等待处理的更改过多。请在 15 分钟后重试。",
       "provider_unavailable": "此登录服务暂不可用。",
       "replayed": "此请求已被使用，请重新开始。",
@@ -805,7 +805,7 @@
     "replyPlaceholder": "添加回复",
     "send": "发送回复",
     "sendError": "无法发送回复，请重试。",
-    "staff": "Boardsesh",
+    "staff": "点岩",
     "you": "你",
     "readOnly": "报告关联 GitHub 问题后即可回复。",
     "github": "公开问题跟踪",
@@ -813,7 +813,7 @@
     "statusInProgress": "处理中",
     "statusResolved": "已解决",
     "statusWontFix": "已关闭",
-    "noMessages": "Boardsesh 的回复会显示在这里。",
+    "noMessages": "点岩 的回复会显示在这里。",
     "publicNotice": "你的回复会公开显示在我们的 GitHub 问题跟踪中。任何人都可以阅读。你无需 GitHub 账户，请勿包含个人信息。",
     "pending": "等待发布…",
     "failed": "此回复尚未发布到问题跟踪中。",

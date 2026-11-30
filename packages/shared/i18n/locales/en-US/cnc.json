@@ -10,7 +10,7 @@
     },
     "order": {
       "title": "Build plan {{licenceId}}",
-      "description": "Status and download for one Boardsesh build pack."
+      "description": "Status and download for one 点岩 build pack."
     }
   },
   "hero": {
@@ -28,7 +28,7 @@
       "bomLabel": "A cut list",
       "licenceLabel": "Your licence"
     },
-    "trademarkNote": "Boardsesh is not affiliated with Aurora Climbing, Kilter or any board maker. These are plans for building a wall that works with holds and LEDs you buy yourself.",
+    "trademarkNote": "点岩 is not affiliated with Aurora Climbing, Kilter or any board maker. These are plans for building a wall that works with holds and LEDs you buy yourself.",
     "cta": "Configure your wall"
   },
   "tiers": {

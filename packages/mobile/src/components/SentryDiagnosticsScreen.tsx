@@ -27,7 +27,7 @@ export function SentryDiagnosticsScreen() {
       'Test event sent',
       isSentryEnabled
         ? // i18n-ignore-next-line — tester-only screen
-          'A handled event was sent to the Boardsesh Sentry project. Filter by source:sentry-test.'
+          'A handled event was sent to the 点岩 Sentry project. Filter by source:sentry-test.'
         : // i18n-ignore-next-line — tester-only screen
           'Sentry is disabled in this build, so nothing was sent.',
     );

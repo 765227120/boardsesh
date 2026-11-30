@@ -1,10 +1,10 @@
 import { type ComponentProps } from 'react';
 import { Image } from 'expo-image';
 
-// The transparent Boardsesh mark (shared with the login screen). Kept in one
+// 点岩 mark (shared with the login screen). Kept in one
 // place so the static asset require lives behind a component — screens and their
 // tests never touch the raw png.
-const LOGO_SOURCE = require('../../assets/splash-icon.png');
+const LOGO_SOURCE = require('../../assets/dianyan/adaptive-icon.png');
 
 type BoardseshLogoProps = {
   size?: number;

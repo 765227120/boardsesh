@@ -30,11 +30,11 @@ type ScreenState = { kind: 'recovering' } | { kind: 'settled'; outcome: ChunkRec
 
 const COPY: Record<ChunkRecoveryOutcome | 'recovering', { title: string; message: string }> = {
   recovering: {
-    title: 'Loading the latest Boardsesh',
+    title: 'Loading the latest 点岩',
     message: 'This screen needs a fresh copy of the app. One moment.',
   },
   reloading: {
-    title: 'Boardsesh just updated',
+    title: '点岩 just updated',
     message: 'Reloading to get you the latest version.',
   },
   offline: {
@@ -44,7 +44,7 @@ const COPY: Record<ChunkRecoveryOutcome | 'recovering', { title: string; message
   // The browser says it is online, but the probe got no answer from the origin
   // (a captive portal, a flaky in-app browser): "offline" would be wrong.
   unreachable: {
-    title: "Couldn't reach Boardsesh",
+    title: "Couldn't reach 点岩",
     message: 'Check your connection, then reload.',
   },
   exhausted: {

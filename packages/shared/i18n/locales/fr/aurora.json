@@ -2,18 +2,18 @@
   "metadata": {
     "migration": {
       "title": "Importe ton carnet Kilter ou Tension",
-      "description": "Lie ton compte Kilter ou Tension pour récupérer tes croix dans Boardsesh, ou importe un fichier de l’ancienne app Kilter."
+      "description": "Lie ton compte Kilter ou Tension pour récupérer tes croix dans 点岩, ou importe un fichier de l’ancienne app Kilter."
     }
   },
   "migration": {
-    "title": "Récupère ton carnet dans Boardsesh",
+    "title": "Récupère ton carnet dans 点岩",
     "lead": "Tes croix Kilter et Tension peuvent te suivre. Choisis la marche à suivre selon l’endroit où se trouve ton historique.",
     "account": {
       "title": "Tu as un compte Kilter ou Tension",
       "step1": "Télécharge l’app gratuite et connecte-toi.",
       "step2": "Touche ton avatar, puis Paramètres, puis Applications connectées.",
       "step3": "Touche Se connecter à Kilter ou Lier sur la carte Tension.",
-      "sync": "Après avoir lié ton compte, Boardsesh cherche de nouvelles croix en arrière-plan. Le délai varie. Les imports vont uniquement vers Boardsesh ; rien de ce que tu notes ici ne repart vers leurs applications.",
+      "sync": "Après avoir lié ton compte, 点岩 cherche de nouvelles croix en arrière-plan. Le délai varie. Les imports vont uniquement vers 点岩 ; rien de ce que tu notes ici ne repart vers leurs applications.",
       "signIn": "Se connecter"
     },
     "legacy": {
@@ -21,7 +21,7 @@
       "request": "Demande une copie de tes données à Aurora",
       "export": "Tu recevras un fichier avec tes croix, tes essais et tes circuits.",
       "support": "Écris à l’assistance Aurora",
-      "signIn": "Connecte-toi à Boardsesh sur ton téléphone",
+      "signIn": "Connecte-toi à 点岩 sur ton téléphone",
       "upload": "Importe le fichier",
       "uploadInstructions": "Dans Applications connectées, ouvre la carte Kilter (Aurora) et sélectionne ton fichier."
     },

@@ -2,11 +2,11 @@
   "metadata": {
     "signIn": {
       "title": "Inicia sesión para conectar una app",
-      "description": "Inicia sesión en Boardsesh y elige qué puede ver una app."
+      "description": "Inicia sesión en 点岩 y elige qué puede ver una app."
     },
     "consent": {
       "title": "Conectar una app",
-      "description": "Elige si una app puede conectarse a tu cuenta de Boardsesh."
+      "description": "Elige si una app puede conectarse a tu cuenta de 点岩."
     }
   },
   "states": {
@@ -20,13 +20,13 @@
     },
     "unavailable": {
       "title": "Ahora mismo no se pueden conectar apps",
-      "body": "Inténtalo más tarde. Tu cuenta de Boardsesh no se ve afectada."
+      "body": "Inténtalo más tarde. Tu cuenta de 点岩 no se ve afectada."
     }
   },
   "signIn": {
     "signedOut": {
       "title": "Inicia sesión para conectar una app",
-      "body": "Una app quiere conectarse a tu cuenta de Boardsesh. Inicia sesión primero y verás a qué puede acceder antes de compartir nada."
+      "body": "Una app quiere conectarse a tu cuenta de 点岩. Inicia sesión primero y verás a qué puede acceder antes de compartir nada."
     },
     "stale": {
       "title": "Vuelve a iniciar sesión para continuar",
@@ -43,8 +43,8 @@
     "errors": {
       "invalidCredentials": "El correo y la contraseña no coinciden. Inténtalo de nuevo.",
       "unavailable": "El inicio de sesión no funciona ahora mismo. Inténtalo dentro de un minuto.",
-      "accountNotLinked": "Esa cuenta pertenece a otro inicio de sesión de Boardsesh. Inicia sesión como lo hiciste al registrarte, o cierra sesión y vuelve a intentarlo.",
-      "linkRefused": "Esa cuenta aún no está vinculada a tu inicio de sesión de Boardsesh. Inicia sesión con tu contraseña o con la cuenta que usas siempre.",
+      "accountNotLinked": "Esa cuenta pertenece a otro inicio de sesión de 点岩. Inicia sesión como lo hiciste al registrarte, o cierra sesión y vuelve a intentarlo.",
+      "linkRefused": "Esa cuenta aún no está vinculada a tu inicio de sesión de 点岩. Inicia sesión con tu contraseña o con la cuenta que usas siempre.",
       "generic": "El inicio de sesión no terminó. Inténtalo de nuevo."
     }
   },
@@ -52,7 +52,7 @@
     "loading": "Comprobando qué pide la app",
     "sending": "Enviando tu respuesta",
     "unnamedApp": "App sin nombre",
-    "title": "¿Conectar {{app}} a tu cuenta de Boardsesh?",
+    "title": "¿Conectar {{app}} a tu cuenta de 点岩?",
     "titleReconnect": "¿Volver a conectar {{app}}?",
     "publisher": "Creada por {{publisher}}",
     "signedInAs": "Sesión iniciada como {{account}}.",
@@ -73,11 +73,11 @@
       "gymsRead": "Leer los rocódromos que puedes gestionar, incluidos sus plafones, miembros e informes de actividad",
       "gymsWrite": "Actualizar tus rocódromos, plafones, pantallas y conversaciones según tus permisos actuales",
       "gymsAccessWrite": "Cambiar el acceso del personal donde tu rol actual lo permita",
-      "gymsAdminRead": "Revisar registros duplicados de rocódromos y plafones de Boardsesh como administrador global",
+      "gymsAdminRead": "Revisar registros duplicados de rocódromos y plafones de 点岩 como administrador global",
       "gymsAdminWrite": "Corregir y fusionar registros de rocódromos y plafones, incluida la publicación de sus ubicaciones, como administrador global"
     },
     "cannot": "No puede cambiar nada de tu cuenta y nunca ve tu contraseña.",
-    "notReviewed": "Boardsesh no ha revisado esta app. Conecta solo apps de confianza.",
+    "notReviewed": "点岩 no ha revisado esta app. Conecta solo apps de confianza.",
     "redirect": "Cuando elijas, volverás a {{host}}.",
     "links": {
       "label": "Sobre {{app}}",
@@ -112,7 +112,7 @@
     },
     "appUnavailable": {
       "title": "Esta app no puede conectarse",
-      "body": "Ahora mismo no está disponible en Boardsesh, así que no se ha compartido nada."
+      "body": "Ahora mismo no está disponible en 点岩, así que no se ha compartido nada."
     },
     "signInAgain": {
       "title": "Vuelve a iniciar sesión para continuar",
@@ -120,7 +120,7 @@
       "button": "Iniciar sesión"
     },
     "busy": {
-      "title": "Boardsesh está saturado",
+      "title": "点岩 está saturado",
       "body": "No se ha compartido nada. Inténtalo dentro de un minuto."
     },
     "failed": {

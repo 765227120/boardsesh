@@ -7,7 +7,7 @@ import type { ConnectivityReason } from './connectivity-store';
 const BACKEND_UNAVAILABLE_MESSAGES: Record<ConnectivityReason, string> = {
   offline_mode: 'Request skipped: offline mode is on',
   device_offline: 'Request skipped: the device has no usable connection',
-  backend_unreachable: 'Request skipped: the Boardsesh backend is unreachable',
+  backend_unreachable: 'Request skipped: the 点岩 backend is unreachable',
 };
 
 /**

@@ -2,7 +2,7 @@
   "metadata": {
     "admin": {
       "title": "Panneau d'administration",
-      "description": "Panneau d'administration Boardsesh"
+      "description": "Panneau d'administration 点岩"
     },
     "retention": {
       "title": "Rétention",
@@ -157,14 +157,14 @@
       "loadError": "Impossible de charger cette conversation.",
       "loadOlder": "Charger les messages précédents",
       "empty": "Les réponses à ce signalement apparaîtront ici.",
-      "staff": "Boardsesh",
+      "staff": "点岩",
       "reporter": "Auteur du signalement",
       "close": "Fermer",
       "retry": "Réessayer",
       "latestReply": "Dernière réponse",
       "publicNotice": "Les réponses sont partagées sur le ticket GitHub public lié.",
       "openGithub": "Répondre sur GitHub",
-      "githubHint": "Pour écrire à l’auteur du signalement, écris /reply seul sur la première ligne d’un commentaire GitHub. Seuls les contributeurs autorisés de Boardsesh peuvent envoyer ces messages."
+      "githubHint": "Pour écrire à l’auteur du signalement, écris /reply seul sur la première ligne d’un commentaire GitHub. Seuls les contributeurs autorisés de 点岩 peuvent envoyer ces messages."
     },
     "filters": {
       "reporter": "ID du compte ayant signalé le bug",
@@ -175,7 +175,7 @@
   "retention": {
     "heading": "Rétention utilisateur",
     "subheading": "Parmi les utilisateurs inscrits pendant la semaine W, combien reviennent dans les N jours, à la fois pour les ticks (blocs enregistrés) et pour toute activité dans l'application.",
-    "definitions": "Cohorte = semaine d'inscription (UTC). Ticks = au moins un bloc enregistré dans Boardsesh (ticks importés depuis Aurora exclus). Toute activité = tick, hôte ou participation à une session, favori, playlist créée ou épinglée, abonnement utilisateur, ouvreur ou playlist, abonnement aux nouveaux blocs, commentaire, vote, vote de proposition ou feedback. D7 = actif dans les 7 jours suivant l'inscription. Les cohortes plus récentes que la fenêtre affichent —.",
+    "definitions": "Cohorte = semaine d'inscription (UTC). Ticks = au moins un bloc enregistré dans 点岩 (ticks importés depuis Aurora exclus). Toute activité = tick, hôte ou participation à une session, favori, playlist créée ou épinglée, abonnement utilisateur, ouvreur ou playlist, abonnement aux nouveaux blocs, commentaire, vote, vote de proposition ou feedback. D7 = actif dans les 7 jours suivant l'inscription. Les cohortes plus récentes que la fenêtre affichent —.",
     "back": "Retour à l'administration",
     "table": {
       "cohortWeek": "Semaine de cohorte",
@@ -628,7 +628,7 @@
     "loadError": "Impossible de charger les boards enregistrées.",
     "empty": "Aucune board ne correspond à cette recherche.",
     "owner": "Propriétaire : {{name}}",
-    "systemOwner": "Boardsesh",
+    "systemOwner": "点岩",
     "noGym": "Aucune salle associée",
     "editNamed": "Modifier {{name}}",
     "results_one": "{{count}} board",

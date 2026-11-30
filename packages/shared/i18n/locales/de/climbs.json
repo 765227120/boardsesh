@@ -26,7 +26,7 @@
   "metadata": {
     "list": {
       "title": "Boulder am {{boardName}} bei {{angle}}°",
-      "description": "Die Boulder mit den meisten Begehungen am {{boardName}} bei {{angle}}°. Such dir einen aus und beleuchte ihn mit Boardsesh an deinem Board.",
+      "description": "Die Boulder mit den meisten Begehungen am {{boardName}} bei {{angle}}°. Such dir einen aus und beleuchte ihn mit 点岩 an deinem Board.",
       "fallbackTitle": "Boulder",
       "fallbackDescription": "Boulder durchstöbern",
       "paginatedTitle": "Boulder am {{boardName}} bei {{angle}}° — Seite {{page}}",
@@ -45,7 +45,7 @@
       "descriptionSends_one": "{{ascents}} Begehung.",
       "descriptionSends_other": "{{ascents}} Begehungen.",
       "descriptionRated": "Bewertung {{quality}} von 5.",
-      "descriptionCta": "Beleuchte ihn mit Boardsesh an deinem Board.",
+      "descriptionCta": "Beleuchte ihn mit 点岩 an deinem Board.",
       "imageAlt": "{{climbName}} - {{grade}} auf dem {{boardName}} Board",
       "imageAltUngraded": "{{climbName}} auf dem {{boardName}} Board",
       "fallbackTitle": "Boulder",
@@ -145,9 +145,9 @@
     "anyFeet": "Freie Füße"
   },
   "boardseshGrade": {
-    "title": "Boardsesh-Grad",
-    "moonboardBody": "Für MoonBoard haben wir noch keine Grad-Daten aus der Community. Trag deine Moon-Begehungen auf Boardsesh ein, damit es losgehen kann.",
-    "woodsBody": "Für das Woods Board haben wir noch keine Grad-Daten aus der Community. Trag deine Woods-Begehungen auf Boardsesh ein, damit es losgehen kann.",
+    "title": "点岩-Grad",
+    "moonboardBody": "Für MoonBoard haben wir noch keine Grad-Daten aus der Community. Trag deine Moon-Begehungen auf 点岩 ein, damit es losgehen kann.",
+    "woodsBody": "Für das Woods Board haben wir noch keine Grad-Daten aus der Community. Trag deine Woods-Begehungen auf 点岩 ein, damit es losgehen kann.",
     "sprayBody": "An einer Spraywall bewertet die Crew jeden Boulder. Die Erstbegehung legt den Grad fest, danach verschiebt ihn jede weitere Bewertung.",
     "loadError": "Der Grad konnte gerade nicht geladen werden.",
     "byAngle": "Wie er sich je Winkel klettert",
@@ -157,8 +157,8 @@
     "setterCall": "Einschätzung der Routenbauer*in",
     "hero": {
       "thisBoard": "Alter Grad",
-      "everywhere": "Boardsesh-Grad",
-      "thisBoardOnly": "Boardsesh-Grad",
+      "everywhere": "点岩-Grad",
+      "thisBoardOnly": "点岩-Grad",
       "approx": "Etwa {{amount}}"
     },
     "payoff": {
@@ -192,16 +192,16 @@
       "bodyRange": "In diesem Winkel hat es noch niemand getoppt – wahrscheinlich {{low}}–{{high}}, eine grobe Schätzung, abgeleitet davon, wie sich andere Boards je nach Winkel verändern."
     },
     "dumbbell": {
-      "legendBoardsesh": "Boardsesh-Grad",
+      "legendBoardsesh": "点岩-Grad",
       "legendCrowd": "Alter Grad",
       "legendSize": "Größerer Punkt = mehr Begehungen",
-      "tapCaption_one": "{{angle}}° · alter Grad {{crowd}} · Boardsesh-Grad {{boardsesh}} · {{count}} Begehung",
-      "tapCaption_other": "{{angle}}° · alter Grad {{crowd}} · Boardsesh-Grad {{boardsesh}} · {{count}} Begehungen",
+      "tapCaption_one": "{{angle}}° · alter Grad {{crowd}} · 点岩-Grad {{boardsesh}} · {{count}} Begehung",
+      "tapCaption_other": "{{angle}}° · alter Grad {{crowd}} · 点岩-Grad {{boardsesh}} · {{count}} Begehungen",
       "tapCaptionAgree_one": "{{angle}}° · beide Grade stimmen überein · {{grade}} · {{count}} Begehung",
       "tapCaptionAgree_other": "{{angle}}° · beide Grade stimmen überein · {{grade}} · {{count}} Begehungen",
-      "tapCaptionEstimated": "{{angle}}° · Boardsesh-Grad {{boardsesh}} · geschätzt, noch nicht geklettert",
-      "singleAngle_one": "Bei {{angle}}° · alter Grad {{crowd}} · Boardsesh-Grad {{boardsesh}} · {{count}} Begehung",
-      "singleAngle_other": "Bei {{angle}}° · alter Grad {{crowd}} · Boardsesh-Grad {{boardsesh}} · {{count}} Begehungen",
+      "tapCaptionEstimated": "{{angle}}° · 点岩-Grad {{boardsesh}} · geschätzt, noch nicht geklettert",
+      "singleAngle_one": "Bei {{angle}}° · alter Grad {{crowd}} · 点岩-Grad {{boardsesh}} · {{count}} Begehung",
+      "singleAngle_other": "Bei {{angle}}° · alter Grad {{crowd}} · 点岩-Grad {{boardsesh}} · {{count}} Begehungen",
       "crowdOnlyNote": "Noch zu wenige Begehungen über Boards hinweg, um nach Winkel zu vergleichen."
     },
     "yours": {
@@ -969,7 +969,7 @@
   "frontDoor": {
     "breadcrumb": {
       "aria": "Brotkrümelnavigation",
-      "home": "Boardsesh",
+      "home": "点岩",
       "board": "{{boardName}}",
       "list": "Boulder bei {{angle}}°"
     },
@@ -1046,23 +1046,23 @@
       "wall": {
         "title": "Sieh, was am Board leuchtet",
         "body": "Alle am Board sehen live, welcher Boulder gerade beleuchtet ist und welche vorher dran waren.",
-        "alt": "Boardsesh zeigt über der Boulderliste den Boulder, der am Board beleuchtet ist"
+        "alt": "点岩 zeigt über der Boulderliste den Boulder, der am Board beleuchtet ist"
       },
       "boards": {
         "title": "Jedes Board, eine App",
         "body": "Eine App für alle deine Boards. Funktioniert mit Kilter, Tension, MoonBoard und mehr.",
-        "alt": "Drei Handys mit Boardsesh: Kilter, Spraywall und Tension"
+        "alt": "Drei Handys mit 点岩: Kilter, Spraywall und Tension"
       },
       "logbook": {
         "title": "Ein Routenbuch",
         "body": "Jede Begehung von jedem Board an einem Ort.",
         "link": "Routenbuch mitnehmen",
-        "alt": "Begehungen und Fortschritt über alle Boards im Boardsesh-Profil"
+        "alt": "Begehungen und Fortschritt über alle Boards im 点岩-Profil"
       },
       "workouts": {
         "title": "Trainings",
         "body": "4×4 und Volumen-Sessions in deinem Grad, mit eingebautem Timer.",
-        "alt": "Ein Volumen-Training bei V2 in Boardsesh einrichten"
+        "alt": "Ein Volumen-Training bei V2 in 点岩 einrichten"
       }
     },
     "community": {
@@ -1108,7 +1108,7 @@
     "keepLookingHeading": "Weiterstöbern",
     "setterLink": "Mehr Boulder von {{setter}}",
     "gymsLink": "Finde eine Halle mit Boards",
-    "homeLink": "Boardsesh-Startseite",
+    "homeLink": "点岩-Startseite",
     "photoAlt": "{{climbName}}, {{grade}}, markiert auf der Spraywall {{wallName}}",
     "noPhoto": "Für diese Spraywall gibt es noch kein Foto.",
     "metadata": {
@@ -1118,16 +1118,16 @@
     "wall": {
       "summary": "Eine Spraywall mit {{angle}}° und {{holdCount}} Griffen.",
       "photoAlt": "Die Spraywall {{wallName}}",
-      "openInApp": "Öffne diese Spraywall in der Boardsesh-App, um ihre Boulder zu sehen, eigene zu schrauben und deine Begehungen zu erfassen.",
+      "openInApp": "Öffne diese Spraywall in der 点岩-App, um ihre Boulder zu sehen, eigene zu schrauben und deine Begehungen zu erfassen.",
       "openButton": "In der App öffnen",
-      "haveApp": "Hast du Boardsesh schon?",
+      "haveApp": "Hast du 点岩 schon?",
       "install": {
         "helper": "Noch keine App? Hol sie dir und klettere an dieser Spraywall.",
         "scanAgain": "Gerade installiert? Scann den Code noch einmal, um diese Spraywall zu öffnen."
       },
       "metadata": {
         "title": "{{wallName}} | Spraywall",
-        "description": "{{wallName}}, eine Spraywall mit {{angle}}°. Sieh dir die Spraywall an und öffne sie in der Boardsesh-App.",
+        "description": "{{wallName}}, eine Spraywall mit {{angle}}°. Sieh dir die Spraywall an und öffne sie in der 点岩-App.",
         "ogTitle": "{{wallName}} · Spraywall",
         "ogDescription_one": "Eine Spraywall mit {{angle}}° und {{count}} Griff. Sieh dir die Spraywall an und probier, was geschraubt ist.",
         "ogDescription_other": "Eine Spraywall mit {{angle}}° und {{count}} Griffen. Sieh dir die Spraywall an und probier, was geschraubt ist."

@@ -9,7 +9,7 @@ export const PARTNERSHIPS_EMAIL = 'partnerships@boardsesh.com';
  * the error) when no mail handler is available, so the caller can surface a toast.
  */
 export async function openPartnershipsEmail(): Promise<boolean> {
-  const subject = encodeURIComponent('Boardsesh partnership');
+  const subject = encodeURIComponent('点岩 partnership');
   const url = `mailto:${PARTNERSHIPS_EMAIL}?subject=${subject}`;
   try {
     await Linking.openURL(url);

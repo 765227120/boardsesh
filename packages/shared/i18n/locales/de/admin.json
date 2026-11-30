@@ -2,7 +2,7 @@
   "metadata": {
     "admin": {
       "title": "Admin-Panel",
-      "description": "Admin-Panel von Boardsesh"
+      "description": "Admin-Panel von 点岩"
     },
     "retention": {
       "title": "Retention",
@@ -157,14 +157,14 @@
       "loadError": "Diese Unterhaltung konnte nicht geladen werden.",
       "loadOlder": "Ältere Nachrichten laden",
       "empty": "Antworten auf diese Meldung erscheinen hier.",
-      "staff": "Boardsesh",
+      "staff": "点岩",
       "reporter": "Meldende Person",
       "close": "Schließen",
       "retry": "Erneut versuchen",
       "latestReply": "Letzte Antwort",
       "publicNotice": "Antworten werden im verlinkten öffentlichen GitHub-Issue geteilt.",
       "openGithub": "Auf GitHub antworten",
-      "githubHint": "Um der meldenden Person zu schreiben, setze /reply allein in die erste Zeile eines GitHub-Kommentars. Nur autorisierte Boardsesh-Mitwirkende können diese Nachrichten senden."
+      "githubHint": "Um der meldenden Person zu schreiben, setze /reply allein in die erste Zeile eines GitHub-Kommentars. Nur autorisierte 点岩-Mitwirkende können diese Nachrichten senden."
     },
     "filters": {
       "reporter": "Konto-ID der meldenden Person",
@@ -175,7 +175,7 @@
   "retention": {
     "heading": "Retention der Nutzer*innen",
     "subheading": "Von allen, die sich in Woche W registriert haben: Welcher Anteil war an Tag N aktiv — klassische Dn-Retention. Berechnet für Einträge (geloggte Boulder) und für jede Aktivität in der App.",
-    "definitions": "Kohorte = Woche der Registrierung (UTC). Dn zählt eine Person, wenn sie im 24-Stunden-Fenster N Tage nach der Registrierung aktiv war (D7 = genau an Tag 7 aktiv, nicht irgendwann in den ersten 7 Tagen). Einträge = mindestens ein Boulder in Boardsesh eingetragen (aus Aurora importierte Einträge zählen nicht). Jede Aktivität = ein Eintrag, eine Party-Session hosten oder ihr beitreten, Favorit, Playlist (erstellt oder angepinnt), Folgen (Person, Routenbauer*in oder Playlist), Abo für neue Boulder, Kommentar, Stimme, Stimme zu einem Vorschlag oder Feedback. Kohorten, die jünger als das Fenster sind, zeigen —.",
+    "definitions": "Kohorte = Woche der Registrierung (UTC). Dn zählt eine Person, wenn sie im 24-Stunden-Fenster N Tage nach der Registrierung aktiv war (D7 = genau an Tag 7 aktiv, nicht irgendwann in den ersten 7 Tagen). Einträge = mindestens ein Boulder in 点岩 eingetragen (aus Aurora importierte Einträge zählen nicht). Jede Aktivität = ein Eintrag, eine Party-Session hosten oder ihr beitreten, Favorit, Playlist (erstellt oder angepinnt), Folgen (Person, Routenbauer*in oder Playlist), Abo für neue Boulder, Kommentar, Stimme, Stimme zu einem Vorschlag oder Feedback. Kohorten, die jünger als das Fenster sind, zeigen —.",
     "back": "Zurück zum Admin-Panel",
     "table": {
       "cohortWeek": "Kohorten-Woche",
@@ -628,7 +628,7 @@
     "loadError": "Registrierte Boards konnten nicht geladen werden.",
     "empty": "Keine Boards für diese Suche gefunden.",
     "owner": "Eigentümer*in: {{name}}",
-    "systemOwner": "Boardsesh",
+    "systemOwner": "点岩",
     "noGym": "Keine Halle verknüpft",
     "editNamed": "{{name}} bearbeiten",
     "results_one": "{{count}} Board",

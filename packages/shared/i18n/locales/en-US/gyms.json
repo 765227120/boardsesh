@@ -18,7 +18,7 @@
     }
   },
   "breadcrumb": {
-    "home": "Boardsesh",
+    "home": "点岩",
     "gyms": "Gyms"
   },
   "directory": {
@@ -30,21 +30,21 @@
     },
     "kilter": {
       "h1": "Gyms with a Kilter board",
-      "lead_one": "{{formattedCount}} gym on Boardsesh has a Kilter board on the wall. The listing shows the angle it is set at, so you can tell whether it matches the project you are on.",
-      "lead_other": "{{formattedCount}} gyms on Boardsesh have a Kilter board on the wall. Every listing shows the angle it is set at, so you can tell which one matches the project you are on.",
-      "detail": "Climbers list these gyms themselves, and Boardsesh is not affiliated with the people who make the boards. Run one of these walls? Claim the listing and keep the details straight."
+      "lead_one": "{{formattedCount}} gym on 点岩 has a Kilter board on the wall. The listing shows the angle it is set at, so you can tell whether it matches the project you are on.",
+      "lead_other": "{{formattedCount}} gyms on 点岩 have a Kilter board on the wall. Every listing shows the angle it is set at, so you can tell which one matches the project you are on.",
+      "detail": "Climbers list these gyms themselves, and 点岩 is not affiliated with the people who make the boards. Run one of these walls? Claim the listing and keep the details straight."
     },
     "moonboard": {
       "h1": "Gyms with a MoonBoard",
-      "lead_one": "{{formattedCount}} gym on Boardsesh has a MoonBoard on the wall. The listing shows the angle it is set at, so you can tell whether it matches the project you are on.",
-      "lead_other": "{{formattedCount}} gyms on Boardsesh have a MoonBoard on the wall. Every listing shows the angle it is set at, so you can tell which one matches the project you are on.",
-      "detail": "Climbers list these gyms themselves, and Boardsesh is not affiliated with the people who make the boards. Run one of these walls? Claim the listing and keep the details straight."
+      "lead_one": "{{formattedCount}} gym on 点岩 has a MoonBoard on the wall. The listing shows the angle it is set at, so you can tell whether it matches the project you are on.",
+      "lead_other": "{{formattedCount}} gyms on 点岩 have a MoonBoard on the wall. Every listing shows the angle it is set at, so you can tell which one matches the project you are on.",
+      "detail": "Climbers list these gyms themselves, and 点岩 is not affiliated with the people who make the boards. Run one of these walls? Claim the listing and keep the details straight."
     },
     "tension": {
       "h1": "Gyms with a Tension board",
-      "lead_one": "{{formattedCount}} gym on Boardsesh has a Tension board on the wall. The listing shows the angle it is set at, so you can tell whether it matches the project you are on.",
-      "lead_other": "{{formattedCount}} gyms on Boardsesh have a Tension board on the wall. Every listing shows the angle it is set at, so you can tell which one matches the project you are on.",
-      "detail": "Climbers list these gyms themselves, and Boardsesh is not affiliated with the people who make the boards. Run one of these walls? Claim the listing and keep the details straight."
+      "lead_one": "{{formattedCount}} gym on 点岩 has a Tension board on the wall. The listing shows the angle it is set at, so you can tell whether it matches the project you are on.",
+      "lead_other": "{{formattedCount}} gyms on 点岩 have a Tension board on the wall. Every listing shows the angle it is set at, so you can tell which one matches the project you are on.",
+      "detail": "Climbers list these gyms themselves, and 点岩 is not affiliated with the people who make the boards. Run one of these walls? Claim the listing and keep the details straight."
     },
     "source": "Listings come from public board-location data and climbers."
   },
@@ -87,7 +87,7 @@
     "title": "We can't reach the gym list right now",
     "body": "Something on our end is down. Give it a minute and reload, or head to a gym page you already know.",
     "retry": "Reload the list",
-    "home": "Back to Boardsesh"
+    "home": "Back to 点岩"
   },
   "card": {
     "claimed": "Run by the gym",
@@ -145,7 +145,7 @@
   },
   "links": {
     "heading": "More ways to browse",
-    "all": "Every gym on Boardsesh",
+    "all": "Every gym on 点岩",
     "kilter": "Gyms with a Kilter board",
     "moonboard": "Gyms with a MoonBoard",
     "tension": "Gyms with a Tension board"
@@ -170,7 +170,7 @@
   "create": {
     "action": "Create gym",
     "title": "Add your gym",
-    "description": "Put your gym on the map, then link the boards already listed on Boardsesh.",
+    "description": "Put your gym on the map, then link the boards already listed on 点岩.",
     "details": "Gym details",
     "boards": "Existing boards",
     "continue": "Save and choose boards",

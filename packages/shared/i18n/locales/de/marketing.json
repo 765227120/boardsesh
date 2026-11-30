@@ -12,11 +12,11 @@
     },
     "support": {
       "title": "Spenden und die Server am Laufen halten",
-      "description": "Boardsesh ist kostenlos und Open Source. Hilf mit bei den Rechnungen für Hosting, Datenbank und Infrastruktur, die es am Laufen halten."
+      "description": "点岩 ist kostenlos und Open Source. Hilf mit bei den Rechnungen für Hosting, Datenbank und Infrastruktur, die es am Laufen halten."
     },
     "help": {
-      "title": "Boardsesh Hilfe",
-      "description": "Kurze Guides für die Boardsesh-App, wie du dein Kilter- oder Tension-Routenbuch mitnimmst, und wo du fragen kannst."
+      "title": "点岩 Hilfe",
+      "description": "Kurze Guides für die 点岩-App, wie du dein Kilter- oder Tension-Routenbuch mitnimmst, und wo du fragen kannst."
     },
     "docs": {
       "title": "Referenz der öffentlichen Boulder-API",
@@ -24,11 +24,11 @@
     },
     "legal": {
       "title": "Rechtliches & Richtlinie zum geistigen Eigentum",
-      "description": "Rechtliches und Richtlinie zum geistigen Eigentum von Boardsesh, inklusive unserer Haltung zu Boulderdaten, Interoperabilität und Markennutzung."
+      "description": "Rechtliches und Richtlinie zum geistigen Eigentum von 点岩, inklusive unserer Haltung zu Boulderdaten, Interoperabilität und Markennutzung."
     },
     "privacy": {
       "title": "Datenschutzerklärung",
-      "description": "Datenschutzerklärung von Boardsesh - wie wir mit deinen Daten umgehen."
+      "description": "Datenschutzerklärung von 点岩 - wie wir mit deinen Daten umgehen."
     },
     "helpSessions": {
       "title": "Eine Live-Session mit deiner Crew starten oder beitreten",
@@ -36,19 +36,19 @@
     },
     "helpFindingClimbs": {
       "title": "Boulder finden, gedrückt halten für Aktionen, Playlists bauen",
-      "description": "Filtere Kilter-, Tension- und MoonBoard-Boulder nach Grad, Griff, Bereich und Routenbauer*in, wisch durch eine Liste, halt einen Boulder für sein Menü gedrückt und bau Playlists in der Boardsesh-App."
+      "description": "Filtere Kilter-, Tension- und MoonBoard-Boulder nach Grad, Griff, Bereich und Routenbauer*in, wisch durch eine Liste, halt einen Boulder für sein Menü gedrückt und bau Playlists in der 点岩-App."
     },
     "helpLogbook": {
       "title": "Begehungen eintragen, ändern und löschen und Beta-Videos anhängen",
-      "description": "Trag in der Boardsesh-App eine Begehung ein, ändere oder lösche sie später, übernimm dein Kilter- oder Tension-Routenbuch und häng ein Instagram- oder TikTok-Beta-Video an einen Boulder."
+      "description": "Trag in der 点岩-App eine Begehung ein, ändere oder lösche sie später, übernimm dein Kilter- oder Tension-Routenbuch und häng ein Instagram- oder TikTok-Beta-Video an einen Boulder."
     },
     "helpBoardAndBluetooth": {
       "title": "Bring einen Boulder an dein Board: Bluetooth und Board steuern",
-      "description": "Verbinde Boardsesh mit einem Kilter, Tension oder MoonBoard, lern, was Board steuern heißt, wisch den Wand-Button, damit Boulder leuchten, und reparier ein Board, das sich nicht verbindet."
+      "description": "Verbinde 点岩 mit einem Kilter, Tension oder MoonBoard, lern, was Board steuern heißt, wisch den Wand-Button, damit Boulder leuchten, und reparier ein Board, das sich nicht verbindet."
     },
     "helpSprayWalls": {
       "title": "So fotografierst und richtest du deine Spraywall ein",
-      "description": "Fotografier deine Spraywall frontal und hochkant, füg sie zu Boardsesh hinzu, korrigier die gefundenen Griffe und bearbeite sie später oder nach einem Zurücksetzen."
+      "description": "Fotografier deine Spraywall frontal und hochkant, füg sie zu 点岩 hinzu, korrigier die gefundenen Griffe und bearbeite sie später oder nach einem Zurücksetzen."
     }
   },
   "home": {
@@ -56,17 +56,17 @@
       "title": "Wechsle das Board, nicht die App",
       "eyebrow": "Kostenlos. Funktioniert mit Boards wie Kilter, Tension und MoonBoard.",
       "subtitle": "Wähle einen Boulder, beleuchte ihn am Board und teile eine Warteschlange mit deiner Crew.",
-      "compareApps": "Vergleiche Boardsesh mit der App deines Boards\u00a0(Englisch)",
+      "compareApps": "Vergleiche 点岩 mit der App deines Boards\u00a0(Englisch)",
       "ctaInstallIos": "Laden im App Store",
       "ctaInstallAndroid": "Jetzt bei Google Play",
       "ctaUpdate": "App aktualisieren",
       "qrTitle": "Scanne den Code, um die App auf dein Handy zu holen",
       "qrBody": "Kostenlos für iPhone und Android.",
-      "qrImageLabel": "QR-Code, der Boardsesh auf deinem Handy öffnet",
-      "proof": "In den letzten 30 Tagen haben rund {{formattedClimbers}} Kletternde mit Boardsesh {{formattedClimbs}} Mal einen Boulder am Board beleuchtet.",
-      "tensionShotAlt": "Ein Boulder an einem Tension Board in Boardsesh",
-      "moonboardShotAlt": "Ein Boulder an einem MoonBoard in Boardsesh",
-      "playShotAlt": "Ein geöffneter Boulder in Boardsesh mit beleuchteten Griffen am Board"
+      "qrImageLabel": "QR-Code, der 点岩 auf deinem Handy öffnet",
+      "proof": "In den letzten 30 Tagen haben rund {{formattedClimbers}} Kletternde mit 点岩 {{formattedClimbs}} Mal einen Boulder am Board beleuchtet.",
+      "tensionShotAlt": "Ein Boulder an einem Tension Board in 点岩",
+      "moonboardShotAlt": "Ein Boulder an einem MoonBoard in 点岩",
+      "playShotAlt": "Ein geöffneter Boulder in 点岩 mit beleuchteten Griffen am Board"
     },
     "cards": {},
     "gymCard": {
@@ -117,7 +117,7 @@
       "queue": {
         "title": "Deine Crew. Eine Live-Warteschlange.",
         "body": "Fügt gemeinsam Boulder hinzu. Alle bleiben synchron.",
-        "shotAlt": "Die gemeinsame Boardsesh-Warteschlange mit den nächsten Bouldern deiner Crew"
+        "shotAlt": "Die gemeinsame 点岩-Warteschlange mit den nächsten Bouldern deiner Crew"
       },
       "wall": {
         "title": "Sieh, was gerade leuchtet.",
@@ -127,19 +127,19 @@
       "profile": {
         "title": "Alle deine Boards. Ein Profil.",
         "body": "Sieh Begehungen und Fortschritte an jedem Board.",
-        "shotAlt": "Deine Begehungen und Fortschritte an allen Boards im Boardsesh-Profil"
+        "shotAlt": "Deine Begehungen und Fortschritte an allen Boards im 点岩-Profil"
       },
       "spray": {}
     },
     "support": {
       "eyebrow": "Kostenlos, und das bleibt so",
-      "title": "Boardsesh läuft, weil Kletterer*innen beisteuern",
+      "title": "点岩 läuft, weil Kletterer*innen beisteuern",
       "chipIn": "Mithelfen",
       "source": "Code ansehen",
       "otherWays": "Kein Geld übrig?"
     },
     "supportBanner": {
-      "text": "Boardsesh bleibt kostenlos und werbefrei, weil Kletterer*innen beisteuern. Jeder Beitrag hilft, einmalig oder monatlich.",
+      "text": "点岩 bleibt kostenlos und werbefrei, weil Kletterer*innen beisteuern. Jeder Beitrag hilft, einmalig oder monatlich.",
       "cta": "Unterstütz uns",
       "close": "Schließen"
     }
@@ -175,12 +175,12 @@
     "story": {
       "title": "Warum es das gibt",
       "p1": "Jedes Board bringt seine eigene App mit, seinen eigenen Login und sein eigenes Logbuch. Du kletterst ein Kilter in deiner Halle und im Urlaub ein MoonBoard — und hast zwei Verläufe, die nie zusammenfinden.",
-      "p2": "Als die alte Kilter-App im März 2026 ausfiel, verloren manche den Zugriff auf ihre Historie. Dein Boardsesh-Logbuch kannst du schon heute herunterladen: Einstellungen → Konto → Kletterdaten exportieren und ein Board wählen. Der Code ist unter Apache 2.0 öffentlich.",
+      "p2": "Als die alte Kilter-App im März 2026 ausfiel, verloren manche den Zugriff auf ihre Historie. Dein 点岩-Logbuch kannst du schon heute herunterladen: Einstellungen → Konto → Kletterdaten exportieren und ein Board wählen. Der Code ist unter Apache 2.0 öffentlich.",
       "link": "Was passiert ist — und wie du deine Daten rausbekommst"
     },
     "who": {
       "title": "Wer daran baut",
-      "body": "Boardsesh wird von Marco de Jongh betrieben, einem Board-Kletterer in Sydney, Australien. Andere Kletterer*innen tragen Code, Übersetzungen und Fehlermeldungen bei. Du erreichst ihn unter support@boardsesh.com.",
+      "body": "点岩 wird von Marco de Jongh betrieben, einem Board-Kletterer in Sydney, Australien. Andere Kletterer*innen tragen Code, Übersetzungen und Fehlermeldungen bei. Du erreichst ihn unter support@boardsesh.com.",
       "cta": "Schau, wer beigetragen hat"
     },
     "next": {
@@ -190,18 +190,18 @@
     },
     "profile": {
       "title": "Alle deine Boards. Ein Profil.",
-      "shotAlt": "Deine Begehungen und Fortschritte an allen Boards im Boardsesh-Profil"
+      "shotAlt": "Deine Begehungen und Fortschritte an allen Boards im 点岩-Profil"
     }
   },
   "support": {
     "hero": {
-      "title": "Halt Boardsesh am Laufen",
+      "title": "Halt 点岩 am Laufen",
       "ctaMonthly": "Unterstütze uns"
     },
     "promise": "Alle bekommen dieselbe App, ob sie beitragen oder nicht. Keine Werbung in der App.",
     "why": {
       "title": "Warum es diese Seite gibt",
-      "p1": "Boardsesh zu betreiben kostet Hosting, Datenbank und Entwicklungszeit.",
+      "p1": "点岩 zu betreiben kostet Hosting, Datenbank und Entwicklungszeit.",
       "p2": "Der Code ist unter Apache 2.0 öffentlich, du kannst deine eigene Kopie betreiben. Wenn du etwas übrig hast, hilft dein Beitrag bei der weiteren Arbeit."
     },
     "rails": {
@@ -209,7 +209,7 @@
     },
     "sponsors": {
       "title": "GitHub Sponsors",
-      "body": "Unterstütz Boardsesh monatlich. Am einfachsten, wenn du schon einen GitHub-Account hast.",
+      "body": "Unterstütz 点岩 monatlich. Am einfachsten, wenn du schon einen GitHub-Account hast.",
       "cta": "Auf GitHub sponsern"
     },
     "oneTime": {
@@ -225,7 +225,7 @@
       "aud": "AUD",
       "usd": "USD",
       "perMonth": "{{amount}}/Monat",
-      "monthlyBody": "Monatliche Unterstützung bezahlt die Zeit, die es braucht, Boardsesh zu bauen. Zahl per Karte, Apple Pay oder Google Pay direkt im Browser. Ohne Account.",
+      "monthlyBody": "Monatliche Unterstützung bezahlt die Zeit, die es braucht, 点岩 zu bauen. Zahl per Karte, Apple Pay oder Google Pay direkt im Browser. Ohne Account.",
       "publicName": "Wenn du beim Bezahlen einen Namen angibst, kann er öffentlich erscheinen, wenn wir uns bei Unterstützer*innen bedanken. Lass das Feld leer, um anonym zu geben.",
       "manage": "Du unterstützt schon monatlich? In Stripe ändern oder beenden →"
     },
@@ -255,16 +255,16 @@
     },
     "honesty": {
       "title": "Das Kleingedruckte",
-      "p1": "Spenden sind nicht steuerlich absetzbar. Boardsesh ist keine gemeinnützige Organisation.",
+      "p1": "Spenden sind nicht steuerlich absetzbar. 点岩 ist keine gemeinnützige Organisation.",
       "p2": "Beiträge bezahlen Server und Entwicklungszeit. Sie schalten nichts Zusätzliches in der App frei."
     },
     "thanks": {
       "title": "Danke",
-      "body": "An alle, die Boardsesh schon unterstützen, Fehler melden, Code schicken oder einen Screen übersetzen: danke. Ihr haltet das Ding in Bewegung."
+      "body": "An alle, die 点岩 schon unterstützen, Fehler melden, Code schicken oder einen Screen übersetzen: danke. Ihr haltet das Ding in Bewegung."
     },
     "thanksState": {
       "title": "Danke",
-      "body": "Deine Unterstützung ist angekommen. Sie fließt direkt in Boardsesh."
+      "body": "Deine Unterstützung ist angekommen. Sie fließt direkt in 点岩."
     },
     "aboutLink": "Mehr über das Projekt →",
     "docsLink": "Lies den Code auf GitHub",
@@ -275,7 +275,7 @@
   "legal": {
     "intro": {
       "title": "Rechtliches & Richtlinie zum geistigen Eigentum",
-      "p1": "Boardsesh ist eine kostenlose, quelloffene App aus der Community, mit der du Boulder findest und kompatible Boards wie Kilter, Tension und MoonBoard nutzt.",
+      "p1": "点岩 ist eine kostenlose, quelloffene App aus der Community, mit der du Boulder findest und kompatible Boards wie Kilter, Tension und MoonBoard nutzt.",
       "p2": "Wir finden: Kletternde sollten frei entscheiden dürfen, wie sie mit Hardware umgehen, die sie gekauft haben, und Daten, die die Community erzeugt hat, sollten der Community zugänglich bleiben."
     },
     "climbData": {
@@ -322,11 +322,11 @@
     },
     "hostedService": {
       "title": "Gehosteter Dienst und API-Zugang",
-      "p1": "Der Code von Boardsesh ist Open Source unter der Apache-2.0-Lizenz. Diese Lizenz gilt für den Code. Sie gilt nicht für den gehosteten Dienst: die Konten, die Boulder-Datenbank, die Logbuch-Synchronisierung und die Echtzeit-Server, mit denen sich die Boardsesh-Apps und die Website verbinden. Die betreiben und bezahlen wir.",
+      "p1": "Der Code von 点岩 ist Open Source unter der Apache-2.0-Lizenz. Diese Lizenz gilt für den Code. Sie gilt nicht für den gehosteten Dienst: die Konten, die Boulder-Datenbank, die Logbuch-Synchronisierung und die Echtzeit-Server, mit denen sich die 点岩-Apps und die Website verbinden. Die betreiben und bezahlen wir.",
       "p2Start": "Die öffentliche API, die auf der",
       "p2Link": "API-Dokumentationsseite",
       "p2End": "beschrieben ist, ist für Integrationen gedacht: Tools, die Boulderdaten lesen oder für angemeldete Kletterer*innen über deren eigenes Konto handeln, innerhalb der Ratenlimits, die der Dienst anwendet.",
-      "p3": "Der gehostete Dienst ist kein Backend für andere Apps. Eine öffentlich verbreitete App oder ein Fork, deren Konten, Klettern, Board-Steuerung oder Sessions auf den Servern von Boardsesh laufen, braucht unsere schriftliche Erlaubnis, und die erteilen wir derzeit nicht. Das Boardsesh-Konto von Kletterer*innen mit ihrer Erlaubnis mit deiner App zu verbinden, ist etwas anderes: Über die OAuth-API, innerhalb der Scopes aus der Entwicklerdoku und unter den Nutzungsbedingungen für Entwickler*innen, die du bei der Registrierung der App akzeptierst, ist das eine Integration und braucht keine weitere Erlaubnis von uns. Wenn du Boardsesh forkst, betreibe auch dein eigenes Backend. Der Code ist genau dafür da. Das Entwicklungs-Setup in CONTRIBUTING.md ist heute der Einstieg; eine offizielle Self-Hosting-Doku kommt noch.",
+      "p3": "Der gehostete Dienst ist kein Backend für andere Apps. Eine öffentlich verbreitete App oder ein Fork, deren Konten, Klettern, Board-Steuerung oder Sessions auf den Servern von 点岩 laufen, braucht unsere schriftliche Erlaubnis, und die erteilen wir derzeit nicht. Das 点岩-Konto von Kletterer*innen mit ihrer Erlaubnis mit deiner App zu verbinden, ist etwas anderes: Über die OAuth-API, innerhalb der Scopes aus der Entwicklerdoku und unter den Nutzungsbedingungen für Entwickler*innen, die du bei der Registrierung der App akzeptierst, ist das eine Integration und braucht keine weitere Erlaubnis von uns. Wenn du 点岩 forkst, betreibe auch dein eigenes Backend. Der Code ist genau dafür da. Das Entwicklungs-Setup in CONTRIBUTING.md ist heute der Einstieg; eine offizielle Self-Hosting-Doku kommt noch.",
       "p4Start": "Du musst auch nicht mit einer leeren Datenbank anfangen. Die",
       "p4Link": "nächtlichen Board-Snapshots",
       "p4End": "sind öffentliche SQLite-Dateien der Boulder-Kataloge, für uns günstig auszuliefern, und du darfst sie gern nutzen. Wir sprechen auch gern darüber, Daten ohne Personenbezug wie Boulder und Grade mit einem anderen Dienst zu synchronisieren.",
@@ -619,7 +619,7 @@
         },
         "spray": {
           "title": "Spraywalls",
-          "body": "Fotografier deine Spraywall und korrigier die Griffe, die Boardsesh findet."
+          "body": "Fotografier deine Spraywall und korrigier die Griffe, die 点岩 findet."
         },
         "read": "Zur Anleitung"
       },
@@ -632,7 +632,7 @@
         "title": "Warum zeigt die Kilter-App mehr Boulder?",
         "lead": "Beide Apps haben dieselben Boulder und zählen sie unterschiedlich.",
         "boardseshCount": "18.000",
-        "boardseshLabel": "Ungefähr so viele in Boardsesh auf einer 8x12 Kilter Homewall. Jeder Boulder zählt einmal.",
+        "boardseshLabel": "Ungefähr so viele in 点岩 auf einer 8x12 Kilter Homewall. Jeder Boulder zählt einmal.",
         "kilterCount": "36.000",
         "kilterLabel": "Ungefähr so viele in der Kilter-App, dasselbe Board. Sie zählt einen Boulder offenbar einmal pro Winkel, in dem er geklettert wurde."
       },
@@ -695,15 +695,15 @@
         "step2": "Tipp unter Board-Konten auf Verknüpfen bei der Tension-Karte oder auf Bei Kilter anmelden bei der Kilter-Karte.",
         "step3": "Gib für Kilter deine Anmeldedaten unter Verbundene Apps ein. Gib für Tension deinen Tension-Benutzernamen und dein Passwort ein.",
         "p1": "Du hast die alte Kilter-App genutzt? Die Karte Kilter (Aurora) nimmt einen JSON-Export an.",
-        "p2": "Nach dem Verknüpfen prüft Boardsesh im Hintergrund auf neue Begehungen. Die Wartezeit variiert. Importe laufen nur zu Boardsesh; deine Einträge hier gehen nicht zurück an deren Apps.",
+        "p2": "Nach dem Verknüpfen prüft 点岩 im Hintergrund auf neue Begehungen. Die Wartezeit variiert. Importe laufen nur zu 点岩; deine Einträge hier gehen nicht zurück an deren Apps.",
         "link": "Routenbuch mitnehmen",
-        "credentials": "Gib für Kilter deine Anmeldedaten unter Verbundene Apps ein. Boardsesh tauscht sie gegen ein verschlüsseltes Anmeldetoken und speichert dein Kilter-Passwort nicht. Für Tension und andere Aurora-Board-Konten speichern wir Benutzernamen und Passwort verschlüsselt, um neue Begehungen abzurufen. Trennen entfernt die gespeicherten Zugangsdaten und stoppt künftige Importe."
+        "credentials": "Gib für Kilter deine Anmeldedaten unter Verbundene Apps ein. 点岩 tauscht sie gegen ein verschlüsseltes Anmeldetoken und speichert dein Kilter-Passwort nicht. Für Tension und andere Aurora-Board-Konten speichern wir Benutzernamen und Passwort verschlüsselt, um neue Begehungen abzurufen. Trennen entfernt die gespeicherten Zugangsdaten und stoppt künftige Importe."
       },
       "beta": {
         "title": "Ein Beta-Video anhängen",
-        "lead": "Boardsesh verknüpft Instagram-Reels und TikToks mit Bouldern.",
-        "step1": "Tipp bei deinem Reel oder TikTok auf Teilen und wähl Boardsesh. In Instagram kann es sich unter Mehr verstecken.",
-        "step2": "Boardsesh öffnet Häng deine Beta an, mit deinen eingetragenen Bouldern unter dem Beitrag.",
+        "lead": "点岩 verknüpft Instagram-Reels und TikToks mit Bouldern.",
+        "step1": "Tipp bei deinem Reel oder TikTok auf Teilen und wähl 点岩. In Instagram kann es sich unter Mehr verstecken.",
+        "step2": "点岩 öffnet Häng deine Beta an, mit deinen eingetragenen Bouldern unter dem Beitrag.",
         "step3": "Tipp auf den Boulder, den das Video zeigt.",
         "callout": "Es gibt keinen Bestätigungsschritt und keine Möglichkeit, ein Video zu entfernen, also prüf zuerst den Boulder-Namen.",
         "p1": "Der Boulder muss als Begehung oder Versuch in deinem Routenbuch stehen. Nur öffentliche Instagram- und TikTok-Links funktionieren.",
@@ -779,8 +779,8 @@
       },
       "watch": {
         "title": "Sieh dir die Anleitung an",
-        "lead": "Boardsesh findet die Griffe auf deinem Foto, und ein gutes Foto heißt weniger zu korrigieren.",
-        "videoAlt": "Eine Spraywall hinzufügen und ihre Griffe in der Boardsesh-App bearbeiten"
+        "lead": "点岩 findet die Griffe auf deinem Foto, und ein gutes Foto heißt weniger zu korrigieren.",
+        "videoAlt": "Eine Spraywall hinzufügen und ihre Griffe in der 点岩-App bearbeiten"
       },
       "photo": {
         "title": "Das Foto machen",
@@ -795,17 +795,17 @@
       },
       "add": {
         "title": "Die Spraywall hinzufügen",
-        "lead": "Mach ein Foto, lass Boardsesh nach Griffen suchen und gib ihr dann einen Namen.",
+        "lead": "Mach ein Foto, lass 点岩 nach Griffen suchen und gib ihr dann einen Namen.",
         "step1": "Öffne Boards und tipp auf Spraywall.",
         "step2": "Mach oder wähl ein Foto. Mit Zuschneiden oder drehen bringst du die Ränder in Form.",
         "step3": "Setz die vier Ecken, um weitere Hintergründe freizuschalten, oder überspring es, um das Foto zu behalten.",
-        "step4": "Lass Boardsesh das Foto scannen und prüf dann die Griffringe.",
+        "step4": "Lass 点岩 das Foto scannen und prüf dann die Griffringe.",
         "step5": "Wisch, um einen Hintergrund und die Art der Griffbeleuchtung zu wählen. Ohne gesetzte Ecken ist Foto der einzige Hintergrund.",
         "p1": "Gib der Spraywall zuletzt einen Namen, stell ihren Winkel ein und veröffentliche sie. Der Winkel ist nach dem Veröffentlichen fest."
       },
       "fix": {
         "title": "Griffe vor dem Veröffentlichen korrigieren",
-        "lead": "Boardsesh zeigt die gefundenen Griffe als Ringe. Prüf sie, bevor jemand klettert.",
+        "lead": "点岩 zeigt die gefundenen Griffe als Ringe. Prüf sie, bevor jemand klettert.",
         "select": "Auswählen: Tipp auf einen Griff, um ihn zu verschieben, zu skalieren oder auszuschalten.",
         "add": "Hinzufügen: Markier einen übersehenen Griff mit Zeichnen oder Ecken.",
         "trace": "Umranden: Zeichne die Kontur des gewählten Griffs in einer Schleife neu.",
@@ -832,7 +832,7 @@
         "title": "Griffe später bearbeiten",
         "lead": "Du kannst Griffe jederzeit hinzufügen oder korrigieren. Neue Griffe lassen bestehende Boulder unverändert.",
         "p1": "Tipp beim Setzen eines Boulders unter der Spraywall auf Griffe hinzufügen. Ergänze die fehlenden Griffe und tipp auf Veröffentlichen und zurück. Name, Beschreibung und ausgewählte Griffe deines Boulders bleiben erhalten. Du kannst Griffe bearbeiten auch über den Namen der Spraywall oben im Tab Boulder öffnen.",
-        "p2": "Entfernen deine Änderungen einen Griff, den veröffentlichte Boulder nutzen, bittet Boardsesh dich um Bestätigung. Griffe behalten bricht ab. Trotzdem entfernen veröffentlicht.",
+        "p2": "Entfernen deine Änderungen einen Griff, den veröffentlichte Boulder nutzen, bittet 点岩 dich um Bestätigung. Griffe behalten bricht ab. Trotzdem entfernen veröffentlicht.",
         "p3": "Diese Boulder bleiben mit einer Warnung über einen fehlenden Griff erhalten, ebenso ihre eingetragenen Begehungen. Verschieben, Skalieren, Umformen oder Verbinden eines Griffs hat denselben Effekt.",
         "p4": "Tipp bei einem betroffenen Boulder auf Remixen, um eine aktualisierte Kopie zu setzen. Das repariert das Original nicht.",
         "p5": "Haben sich die Griffe über die ganze Spraywall geändert, tipp im selben Sheet auf Spraywall zurücksetzen und fang mit einem neuen Foto an. Das Veröffentlichen archiviert die alte Spraywall mit ihren Bouldern.",
@@ -862,7 +862,7 @@
   },
   "docs": {
     "headerTitle": "Referenz der öffentlichen Boulder-API",
-    "headerSubtitle": "Lies Boulderdaten ohne Boardsesh-Konto. Apps, die sich mit einem persönlichen Logbuch verbinden, verwenden die separate Entwickler-API.",
+    "headerSubtitle": "Lies Boulderdaten ohne 点岩-Konto. Apps, die sich mit einem persönlichen Logbuch verbinden, verwenden die separate Entwickler-API.",
     "tabs": {
       "overview": "Übersicht",
       "rest": "Öffentliche REST-Referenz",
@@ -880,7 +880,7 @@
     },
     "internal": {
       "title": "Internes Protokoll · Referenz für Beiträge",
-      "body": "GraphQL und Sitzungsprotokolle betreiben die Boardsesh-Apps. Das sind interne Schnittstellen, keine unterstützte API für das Backend einer anderen App. Forks betreiben ihren eigenen Dienst. Siehe die Referenz und die Regeln zum gehosteten Dienst.",
+      "body": "GraphQL und Sitzungsprotokolle betreiben die 点岩-Apps. Das sind interne Schnittstellen, keine unterstützte API für das Backend einer anderen App. Forks betreiben ihren eigenen Dienst. Siehe die Referenz und die Regeln zum gehosteten Dienst.",
       "link": "Lies die interne Protokollreferenz"
     },
     "policyLink": "Lies die Regeln zum gehosteten Dienst",
@@ -889,8 +889,8 @@
   "privacy": {
     "title": "Datenschutzerklärung",
     "lastUpdated": "Zuletzt aktualisiert: 18. November 2026",
-    "intro1": "Boardsesh ist eine quelloffene App, die Kletter-Trainingsboards (Kilter, Tension, MoonBoard) über Bluetooth steuert. Diese Erklärung sagt dir, welche Daten wir erheben, wozu, und was wir damit machen.",
-    "intro2ProductAnalytics": "Kurz gesagt: Wir erheben nur, was die App zum Laufen braucht. Wir verkaufen deine Daten nicht, in Boardsesh gibt es keine Werbung, und wir geben nichts an Datenhändler weiter. Wir werben für Boardsesh auf Reddit und Instagram, und auf unserer Website umfassen Analysen die Messung dieser Anzeigen mit Meta und Reddit, wie unten beschrieben.",
+    "intro1": "点岩 ist eine quelloffene App, die Kletter-Trainingsboards (Kilter, Tension, MoonBoard) über Bluetooth steuert. Diese Erklärung sagt dir, welche Daten wir erheben, wozu, und was wir damit machen.",
+    "intro2ProductAnalytics": "Kurz gesagt: Wir erheben nur, was die App zum Laufen braucht. Wir verkaufen deine Daten nicht, in 点岩 gibt es keine Werbung, und wir geben nichts an Datenhändler weiter. Wir werben für 点岩 auf Reddit und Instagram, und auf unserer Website umfassen Analysen die Messung dieser Anzeigen mit Meta und Reddit, wie unten beschrieben.",
     "collect": {
       "title": "Was wir erheben",
       "accountLabel": "Kontodaten.",
@@ -900,15 +900,15 @@
       "locationLabel": "Standort.",
       "locationBody": "Wenn du die Standortfreigabe erteilst, nutzen wir deinen ungefähren Standort, damit du Sitzungen in der Nähe findest. Wir verfolgen deinen Standort nicht im Hintergrund und speichern keinen Standortverlauf.",
       "productAnalyticsLabel": "Produktanalyse.",
-      "productAnalyticsBody": "Wir nutzen PostHog für Funktionsnutzung, Seitenaufrufe, Leistung und optionale Sitzungsaufzeichnungen in der App. In der EU, im EWR, im Vereinigten Königreich, in der Schweiz, in Gibraltar, auf Jersey, Guernsey und der Isle of Man, in China, Südkorea, Andorra, Monaco, San Marino, Vatikanstadt, auf den Färöern und in Québec sowie immer dann, wenn wir nicht erkennen, wo du bist, fragen wir zuerst, und PostHog läuft nur, wenn du Nutzungsanalysen erlaubst. Anderswo sind Nutzungsanalysen standardmäßig eingeschaltet, auf Grundlage unseres berechtigten Interesses, Boardsesh zu verbessern, und du kannst sie jederzeit in den Einstellungen oder über Datenschutzwahl ausschalten; sendet dein Browser ein Global-Privacy-Control-Signal, werten wir das als Nein. Wir entscheiden das anhand des Landes und in Kanada der Provinz, die Cloudflare für deine Verbindung meldet, und speichern diese Angaben nicht. Analysen angemeldeter Nutzer*innen können mit ihrem Boardsesh-Konto verknüpft sein. Die Installationszuordnung braucht überall deine eigene Erlaubnis; die Voreinstellung schaltet sie nicht ein. Mit deiner Erlaubnis kann die Installationszuordnung auf Android den Play-Store-Installationsverweis und Kampagneninformationen enthalten, und auf iOS nutzen wir Apple AdServices über unseren eigenen Server, um zu messen, welche Apple-Ads-Kampagnen zu Registrierungen und Kletteraktivität führen. Wir teilen geprüfte Kampagnenkennungen und den Downloadstatus mit PostHog, niemals das Zuordnungstoken. Wir verwenden diese Daten nicht, um dir Werbung anzuzeigen.",
+      "productAnalyticsBody": "Wir nutzen PostHog für Funktionsnutzung, Seitenaufrufe, Leistung und optionale Sitzungsaufzeichnungen in der App. In der EU, im EWR, im Vereinigten Königreich, in der Schweiz, in Gibraltar, auf Jersey, Guernsey und der Isle of Man, in China, Südkorea, Andorra, Monaco, San Marino, Vatikanstadt, auf den Färöern und in Québec sowie immer dann, wenn wir nicht erkennen, wo du bist, fragen wir zuerst, und PostHog läuft nur, wenn du Nutzungsanalysen erlaubst. Anderswo sind Nutzungsanalysen standardmäßig eingeschaltet, auf Grundlage unseres berechtigten Interesses, 点岩 zu verbessern, und du kannst sie jederzeit in den Einstellungen oder über Datenschutzwahl ausschalten; sendet dein Browser ein Global-Privacy-Control-Signal, werten wir das als Nein. Wir entscheiden das anhand des Landes und in Kanada der Provinz, die Cloudflare für deine Verbindung meldet, und speichern diese Angaben nicht. Analysen angemeldeter Nutzer*innen können mit ihrem 点岩-Konto verknüpft sein. Die Installationszuordnung braucht überall deine eigene Erlaubnis; die Voreinstellung schaltet sie nicht ein. Mit deiner Erlaubnis kann die Installationszuordnung auf Android den Play-Store-Installationsverweis und Kampagneninformationen enthalten, und auf iOS nutzen wir Apple AdServices über unseren eigenen Server, um zu messen, welche Apple-Ads-Kampagnen zu Registrierungen und Kletteraktivität führen. Wir teilen geprüfte Kampagnenkennungen und den Downloadstatus mit PostHog, niemals das Zuordnungstoken. Wir verwenden diese Daten nicht, um dir Werbung anzuzeigen.",
       "adMeasurementLabel": "Werbemessung auf unserer Website.",
-      "adMeasurementBody": "Wir werben für Boardsesh auf Reddit und Instagram. Wenn Analysen auf unserer Website aktiv sind, laden wir das Meta-Pixel und das Reddit-Pixel, damit Meta und Reddit uns sagen, welche Anzeigen Besuche und Fingertipps auf App-Store-Buttons bringen. Sie erhalten die Seiten, die du auf boardsesh.com besuchst, dein Tippen auf unsere App-Store-Buttons (welcher Store und wo der Button war) und was ihre Pixel aus deinem Browser lesen: deine IP-Adresse, Browserangaben und ihre eigenen Cookies. Wir schicken ihnen nie deine E-Mail-Adresse, dein Konto oder andere Kontaktdaten. In den Regionen, in denen wir zuerst fragen, braucht das ein „Erlauben“, das du gegeben hast, nachdem unser Banner Meta und Reddit nennt. Anderswo folgt es der Analyse-Voreinstellung und stoppt, sobald du in den Datenschutzoptionen Nein sagst oder dein Browser ein Global-Privacy-Control-Signal sendet. Es läuft nie in der App, auf Kiosk-Anzeigen, in eingebetteten Widgets oder auf Anmeldeseiten.",
+      "adMeasurementBody": "Wir werben für 点岩 auf Reddit und Instagram. Wenn Analysen auf unserer Website aktiv sind, laden wir das Meta-Pixel und das Reddit-Pixel, damit Meta und Reddit uns sagen, welche Anzeigen Besuche und Fingertipps auf App-Store-Buttons bringen. Sie erhalten die Seiten, die du auf boardsesh.com besuchst, dein Tippen auf unsere App-Store-Buttons (welcher Store und wo der Button war) und was ihre Pixel aus deinem Browser lesen: deine IP-Adresse, Browserangaben und ihre eigenen Cookies. Wir schicken ihnen nie deine E-Mail-Adresse, dein Konto oder andere Kontaktdaten. In den Regionen, in denen wir zuerst fragen, braucht das ein „Erlauben“, das du gegeben hast, nachdem unser Banner Meta und Reddit nennt. Anderswo folgt es der Analyse-Voreinstellung und stoppt, sobald du in den Datenschutzoptionen Nein sagst oder dein Browser ein Global-Privacy-Control-Signal sendet. Es läuft nie in der App, auf Kiosk-Anzeigen, in eingebetteten Widgets oder auf Anmeldeseiten.",
       "serviceStatsLabel": "Eigene Dienststatistiken.",
       "serviceStatsBody": "Wir speichern den Aktivitätstag und die Plattform angemeldeter Konten in unserer eigenen Datenbank, unabhängig von der Analysewahl, auf Grundlage berechtigter Interessen zur Auswertung der Dienstnutzung. Die Einträge bleiben 13 Monate gespeichert. Nur zusammengefasste tägliche, wöchentliche und monatliche Zahlen werden an PostHog gesendet. Abgemeldete Besucher*innen werden in diesen kontobasierten Aktivitätszahlen nicht erfasst."
     },
     "bluetooth": {
       "title": "Bluetooth",
-      "body": "Boardsesh verbindet sich per Bluetooth Low Energy (BLE) mit dem LED-Controller deines Kletterboards. Die Bluetooth-Verbindung dient ausschließlich dazu, Befehle zum Beleuchten von Griffen ans Board zu schicken. Über Bluetooth werden keine personenbezogenen Daten übertragen. Über die einfache Geräteerkennung beim Koppeln hinaus liest die App keine Daten vom Board."
+      "body": "点岩 verbindet sich per Bluetooth Low Energy (BLE) mit dem LED-Controller deines Kletterboards. Die Bluetooth-Verbindung dient ausschließlich dazu, Befehle zum Beleuchten von Griffen ans Board zu schicken. Über Bluetooth werden keine personenbezogenen Daten übertragen. Über die einfache Geräteerkennung beim Koppeln hinaus liest die App keine Daten vom Board."
     },
     "location": {
       "title": "Standortdaten",
@@ -918,17 +918,17 @@
     "sprayPhotos": {
       "title": "Spraywall-Fotos",
       "body1": "Wenn du eine Spraywall anlegst, speichern wir ihr Foto und die Griffe, die du markierst. Wer das Foto sehen kann, richtet sich nach der Sichtbarkeit der Spraywall: privat, nur mit Link oder öffentlich. Mitglieder einer Halle sehen außerdem die Spraywalls, die zu dieser Halle gehören.",
-      "body2": "Jede Spraywall hat einen Schalter „Hilf beim Training der Grifferkennung“. Solange er an ist, nutzen wir das Foto der Spraywall und die Griffe, die du markierst, um die Grifferkennung zu trainieren, also den Teil der App, der Griffe auf dem Foto einer neuen Spraywall findet. Ein*e Boardsesh-Admin prüft sie vorher darauf, ob sie sich zum Lernen eignen. Das gilt bei jeder Sichtbarkeit, auch für private Spraywalls. Die Kopie, die wir zum Training nutzen, liegt in einem privaten Speicher und wird nie außerhalb von Boardsesh weitergegeben oder veröffentlicht.",
+      "body2": "Jede Spraywall hat einen Schalter „Hilf beim Training der Grifferkennung“. Solange er an ist, nutzen wir das Foto der Spraywall und die Griffe, die du markierst, um die Grifferkennung zu trainieren, also den Teil der App, der Griffe auf dem Foto einer neuen Spraywall findet. Ein*e 点岩-Admin prüft sie vorher darauf, ob sie sich zum Lernen eignen. Das gilt bei jeder Sichtbarkeit, auch für private Spraywalls. Die Kopie, die wir zum Training nutzen, liegt in einem privaten Speicher und wird nie außerhalb von 点岩 weitergegeben oder veröffentlicht.",
       "body3": "Der Schalter ist an, wenn du eine Spraywall anlegst, und du kannst ihn dabei oder später beim Bearbeiten der Spraywall ändern. Spraywalls, die es schon vor dem Schalter gab oder die mit einer App-Version ohne den Schalter angelegt wurden, starten mit ausgeschaltetem Schalter. Wir trainieren mit einer Spraywall, deren Schalter an ist, auf Grundlage berechtigter Interessen, um die Grifferkennung zu verbessern; ihn auszuschalten ist dein Widerspruch und wirkt wie unten beschrieben.",
       "body4": "Wenn du ihn ausschaltest, die Spraywall löschst oder dein Konto löschst, nehmen wir die Spraywall innerhalb von 24 Stunden aus den gespeicherten Trainingsdaten. Eine Kopie, die schon für ein Training heruntergeladen wurde, kann noch bis zu 7 Tage genutzt werden und wird beim nächsten Abruf der Trainingsdaten gelöscht. Modelle, die wir schon trainiert haben, behalten, was sie gelernt haben, speichern aber keine Kopie deines Fotos.",
-      "body5": "Wird eine Spraywall gemeldet, kann ein*e Boardsesh-Admin ihr Foto sehen, um die Meldung zu prüfen, egal wie der Schalter steht. Wenn du eine Spraywall löschst, löschen wir ihr Foto nach 30 Tagen. Wenn du dein Konto löschst, werden die Fotos deiner Spraywalls mit gelöscht; für die Trainingskopie gelten die Fristen oben. Wenn du eine Spraywall zurücksetzt, bleibt die alte samt Foto als archivierte Spraywall erhalten, bis du sie auch löschst. Schaltest du den Schalter an einer der beiden aus, gilt das für beide."
+      "body5": "Wird eine Spraywall gemeldet, kann ein*e 点岩-Admin ihr Foto sehen, um die Meldung zu prüfen, egal wie der Schalter steht. Wenn du eine Spraywall löschst, löschen wir ihr Foto nach 30 Tagen. Wenn du dein Konto löschst, werden die Fotos deiner Spraywalls mit gelöscht; für die Trainingskopie gelten die Fristen oben. Wenn du eine Spraywall zurücksetzt, bleibt die alte samt Foto als archivierte Spraywall erhalten, bis du sie auch löschst. Schaltest du den Schalter an einer der beiden aus, gilt das für beide."
     },
     "connectedApps": {
       "title": "Apps, die du verbindest",
-      "intro": "Du kannst eine andere App mit deinem Boardsesh-Konto verbinden, zum Beispiel einen Trainingsplaner. Bevor etwas geteilt wird, zeigt dir Boardsesh die App, wer sie macht, einen Link zu ihrer Datenschutzerklärung und was sie sehen möchte. Geteilt wird erst, wenn du „Erlauben“ wählst.",
+      "intro": "Du kannst eine andere App mit deinem 点岩-Konto verbinden, zum Beispiel einen Trainingsplaner. Bevor etwas geteilt wird, zeigt dir 点岩 die App, wer sie macht, einen Link zu ihrer Datenschutzerklärung und was sie sehen möchte. Geteilt wird erst, wenn du „Erlauben“ wählst.",
       "whatItGets": "Je nachdem, was du erlaubst, sieht die App deinen Anzeigenamen und dein Profilbild sowie jeden Eintrag in deinem Routenbuch, auch Einträge, die du auf „Nur ich“ gestellt hast. Zu jedem Eintrag gehört der Boulder, auf den er sich bezieht: sein Name, sein Grad und sein Layout. Das gilt auch für einen Boulder, den jemand anderes geschraubt hat und der noch ein Entwurf oder nicht gelistet ist, denn der Eintrag gehört zu deinem Routenbuch. Bei der Spraywall einer anderen Person, die nicht öffentlich ist, bekommt die App deinen Eintrag, aber weder den Namen des Boulders noch den der Spraywall.",
       "afterSharing": "Sobald die App deine Daten hat, gilt für das, was sie damit macht, ihre eigene Datenschutzerklärung.",
-      "disconnect": "Du kannst eine App jederzeit in deinen Boardsesh-Einstellungen trennen. Jede Änderung deines Passworts, auch das Zurücksetzen oder das erste Festlegen eines Passworts, trennt alle Apps. Danach kann die App nichts Neues mehr lesen. Was sie schon kopiert hat, löscht weder das Trennen noch das Löschen deines Boardsesh-Kontos: Bitte die App, es zu löschen."
+      "disconnect": "Du kannst eine App jederzeit in deinen 点岩-Einstellungen trennen. Jede Änderung deines Passworts, auch das Zurücksetzen oder das erste Festlegen eines Passworts, trennt alle Apps. Danach kann die App nichts Neues mehr lesen. Was sie schon kopiert hat, löscht weder das Trennen noch das Löschen deines 点岩-Kontos: Bitte die App, es zu löschen."
     },
     "thirdParty": {
       "title": "Dienste von Drittanbietern",
@@ -948,23 +948,23 @@
       "sentryLink": "die Datenschutzerklärung von Sentry",
       "expoLabel": "Expo EAS Observe.",
       "expoLink": "die Dokumentation von Expo Observe",
-      "hostingBody": "Railway hostet Anwendung und Datenbank. Cloudflare liefert Inhalte aus, hostet die Browser-App und speichert Medien. Diese Anbieter verarbeiten die Anfragen, die für Boardsesh erforderlich sind. Siehe ",
-      "sentryBody": "Wir nutzen Sentry zur Fehlerüberwachung auf Grundlage berechtigter Interessen, damit Boardsesh funktioniert. Die standardmäßige Erfassung personenbezogener Informationen ist ausgeschaltet; Fehlerberichte werden begrenzt und sensible Felder entfernt. Der Dienst bleibt aktiv, wenn du Analysen ablehnst. Siehe ",
-      "expoBody": "Wir nutzen Expo Observe für Leistungsmessungen, Geräte- und App-Versionsinformationen sowie Fehlerdiagnosen auf unserem eigenen Server, auf Grundlage berechtigter Interessen, damit Boardsesh funktioniert. Diagnosen bleiben aktiviert, wenn du Analysen ablehnst. Installations- und Sitzungskennungen des SDK dienen der Prüfung von Updates; wir weisen Observe keine Boardsesh-Kontoidentität zu. Siehe ",
+      "hostingBody": "Railway hostet Anwendung und Datenbank. Cloudflare liefert Inhalte aus, hostet die Browser-App und speichert Medien. Diese Anbieter verarbeiten die Anfragen, die für 点岩 erforderlich sind. Siehe ",
+      "sentryBody": "Wir nutzen Sentry zur Fehlerüberwachung auf Grundlage berechtigter Interessen, damit 点岩 funktioniert. Die standardmäßige Erfassung personenbezogener Informationen ist ausgeschaltet; Fehlerberichte werden begrenzt und sensible Felder entfernt. Der Dienst bleibt aktiv, wenn du Analysen ablehnst. Siehe ",
+      "expoBody": "Wir nutzen Expo Observe für Leistungsmessungen, Geräte- und App-Versionsinformationen sowie Fehlerdiagnosen auf unserem eigenen Server, auf Grundlage berechtigter Interessen, damit 点岩 funktioniert. Diagnosen bleiben aktiviert, wenn du Analysen ablehnst. Installations- und Sitzungskennungen des SDK dienen der Prüfung von Updates; wir weisen Observe keine 点岩-Kontoidentität zu. Siehe ",
       "stripeLabel": "Stripe.",
-      "stripeBody": "Wenn du über unsere Unterstützungsseite gibst, wickelt Stripe die Zahlung ab. Stripe erhält deine Karten- oder Wallet-Daten, deine E-Mail-Adresse, dein Rechnungsland und jeden Namen und jede Adresse, die du beim Bezahlen angibst. Boardsesh sieht nie deine vollständige Kartennummer. Wir sehen deine E-Mail, den angegebenen Namen, den Betrag, dein Rechnungsland (plus Postleitzahl oder Adresse, wenn der Bezahlvorgang danach fragt), die Kartenmarke, ihre letzten 4 Ziffern und das Ablaufdatum sowie ein kurzes Kürzel der Seite, von der du kamst. Wir nutzen das, um die von dir gewünschte Zahlung auszuführen, Belege zu schicken und Fragen zu beantworten, und bewahren es auf, weil das Steuerrecht Zahlungsbelege verlangt. Rechtsgrundlage sind die Ausführung der von dir gewünschten Zahlung und unsere gesetzliche Aufbewahrungspflicht. Einen angegebenen Namen nennen wir eventuell, wenn wir uns bei Unterstützer*innen bedanken; lass das Feld leer, um anonym zu bleiben. Siehe ",
+      "stripeBody": "Wenn du über unsere Unterstützungsseite gibst, wickelt Stripe die Zahlung ab. Stripe erhält deine Karten- oder Wallet-Daten, deine E-Mail-Adresse, dein Rechnungsland und jeden Namen und jede Adresse, die du beim Bezahlen angibst. 点岩 sieht nie deine vollständige Kartennummer. Wir sehen deine E-Mail, den angegebenen Namen, den Betrag, dein Rechnungsland (plus Postleitzahl oder Adresse, wenn der Bezahlvorgang danach fragt), die Kartenmarke, ihre letzten 4 Ziffern und das Ablaufdatum sowie ein kurzes Kürzel der Seite, von der du kamst. Wir nutzen das, um die von dir gewünschte Zahlung auszuführen, Belege zu schicken und Fragen zu beantworten, und bewahren es auf, weil das Steuerrecht Zahlungsbelege verlangt. Rechtsgrundlage sind die Ausführung der von dir gewünschten Zahlung und unsere gesetzliche Aufbewahrungspflicht. Einen angegebenen Namen nennen wir eventuell, wenn wir uns bei Unterstützer*innen bedanken; lass das Feld leer, um anonym zu bleiben. Siehe ",
       "stripeLink": "Datenschutzerklärung von Stripe"
     },
     "sharing": {
       "title": "Datenweitergabe",
-      "body1ProductAnalytics": "Wir verkaufen deine Daten nicht, zeigen in Boardsesh keine Werbung und teilen keine Informationen mit Datenhändlern. Die oben genannten Anbieter verarbeiten Daten für Hosting, Speicherung, Zahlungen, Dienstzuverlässigkeit und optionale Analysen, die auf unserer Website die Werbemessung mit Meta und Reddit umfassen. Die Synchronisierung mit Aurora Climbing läuft, wenn du sie aktivierst.",
-      "body2": "Andere Boardsesh-Nutzer*innen sehen deinen Benutzernamen, dein Profil und deine eingetragenen Boulder, wenn du bei sozialen Funktionen wie Sitzungen mitmachst. Das ist in der App sichtbar und gehört dazu.",
+      "body1ProductAnalytics": "Wir verkaufen deine Daten nicht, zeigen in 点岩 keine Werbung und teilen keine Informationen mit Datenhändlern. Die oben genannten Anbieter verarbeiten Daten für Hosting, Speicherung, Zahlungen, Dienstzuverlässigkeit und optionale Analysen, die auf unserer Website die Werbemessung mit Meta und Reddit umfassen. Die Synchronisierung mit Aurora Climbing läuft, wenn du sie aktivierst.",
+      "body2": "Andere 点岩-Nutzer*innen sehen deinen Benutzernamen, dein Profil und deine eingetragenen Boulder, wenn du bei sozialen Funktionen wie Sitzungen mitmachst. Das ist in der App sichtbar und gehört dazu.",
       "body3SprayPhotos": "Wir geben Spraywall-Fotos und die Griffe, die du markierst, an niemanden zum Trainieren weiter. Das einzige Modell, das damit trainiert wird, ist unsere eigene Grifferkennung. Andere sehen das Foto einer Spraywall so, wie ihre Sichtbarkeit es erlaubt, und Mitglieder einer Halle sehen die Spraywalls dieser Halle, auch die privaten. Das Foto einer öffentlichen Spraywall steht im offenen Web."
     },
     "retention": {
       "title": "Speicherdauer",
-      "body": "Wir behalten deine Kontodaten und deine Kletterhistorie, solange dein Konto aktiv ist. Wenn du Boardsesh nicht mehr nutzt, bleiben deine Daten, bis du dein Konto löschst.",
-      "donations": "Wenn du gespendet hast, bleiben Zahlungsbelege beim Zahlungsanbieter und in unserer Buchhaltung so lange, wie das Steuerrecht es verlangt. Sie sind von deinem Boardsesh-Konto getrennt. Fragen dazu? Schreib uns."
+      "body": "Wir behalten deine Kontodaten und deine Kletterhistorie, solange dein Konto aktiv ist. Wenn du 点岩 nicht mehr nutzt, bleiben deine Daten, bis du dein Konto löschst.",
+      "donations": "Wenn du gespendet hast, bleiben Zahlungsbelege beim Zahlungsanbieter und in unserer Buchhaltung so lange, wie das Steuerrecht es verlangt. Sie sind von deinem 点岩-Konto getrennt. Fragen dazu? Schreib uns."
     },
     "deletion": {
       "title": "Konto löschen",
@@ -979,7 +979,7 @@
     },
     "children": {
       "title": "Kinder",
-      "body": "Boardsesh richtet sich nicht an Kinder unter 13 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern unter 13. Wenn du glaubst, dass ein Kind unter 13 ein Konto angelegt hat, schreib uns — wir löschen es."
+      "body": "点岩 richtet sich nicht an Kinder unter 13 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern unter 13. Wenn du glaubst, dass ein Kind unter 13 ein Konto angelegt hat, schreib uns — wir löschen es."
     },
     "changes": {
       "title": "Änderungen an dieser Erklärung",
@@ -990,7 +990,7 @@
       "body1Start": "Fragen zu dieser Erklärung oder zu deinen Daten? Schreib uns an ",
       "body1Email": "support@boardsesh.com",
       "body1End": ".",
-      "body2Start": "Boardsesh ist Open Source. Im Quellcode auf ",
+      "body2Start": "点岩 ist Open Source. Im Quellcode auf ",
       "body2Link": "GitHub",
       "body2End": " siehst du genau, welche Daten die App erhebt und wie sie verarbeitet werden."
     },
@@ -1000,11 +1000,11 @@
       "adCookiesBody": "Solange die Werbemessung aktiv ist, setzt das Meta-Pixel _fbp (und _fbc, wenn du über eine Meta-Anzeige kommst) und das Reddit-Pixel _rdt_uuid (und _rdt_cid, wenn du über eine Reddit-Anzeige kommst), jeweils für bis zu 90 Tage. Ein Nein in den Datenschutzoptionen stoppt beide Pixel sofort und löscht diese Cookies.",
       "changeBody": "Ändere deine Antwort über Datenschutzwahl im Website-Fußbereich oder Nutzungsanalysen unter Einstellungen → Privatsphäre. Wir speichern deine Wahl auf dem Gerät und bei angemeldeten Konten auch im Konto. Wo Nutzungsanalysen standardmäßig eingeschaltet sind, bleibt diese Voreinstellung auf dem Gerät und wird nie als Zustimmung in deinem Konto gespeichert. Eine Ablehnung im Konto überschreibt Gerätefreigaben; eine Kontofreigabe gilt für Geräte ohne Antwort. Der Entscheidungsverlauf bleibt als Zustimmungsnachweis bis zur Kontolöschung gespeichert. Anonyme, kurzlebige Ereignisse zum Zustand von Updates und Hallenanzeigen bleiben zur Dienstzuverlässigkeit aktiv."
     },
-    "operator": "Boardsesh wird von Marco de Jongh betrieben, der für die in dieser Erklärung beschriebenen Daten verantwortlich ist. Fragen zu deinen Daten gehen an support@boardsesh.com.",
+    "operator": "点岩 wird von Marco de Jongh betrieben, der für die in dieser Erklärung beschriebenen Daten verantwortlich ist. Fragen zu deinen Daten gehen an support@boardsesh.com.",
     "boardAccounts": {
       "title": "Verknüpfte Board-Konten",
-      "sync": "Nach dem Verknüpfen prüft Boardsesh im Hintergrund auf neue Begehungen. Die Wartezeit variiert. Importe laufen nur zu Boardsesh; deine Einträge hier gehen nicht zurück an deren Apps. Trenne das Konto unter Einstellungen → Verbundene Apps, um künftige Importe zu stoppen.",
-      "credentials": "Für Kilter speichert Boardsesh ein verschlüsseltes Anmeldetoken, nicht dein Kilter-Passwort. Für Tension und andere Aurora-Board-Konten (Decoy, Touchstone, Grasshopper und So iLL) speichern wir Benutzernamen und Passwort verschlüsselt, um neue Begehungen abzurufen. Diese Zugangsdaten dienen nur der von dir gewünschten Verbindung. Beim Trennen werden sie entfernt, bereits importierte Boulder bleiben erhalten.",
+      "sync": "Nach dem Verknüpfen prüft 点岩 im Hintergrund auf neue Begehungen. Die Wartezeit variiert. Importe laufen nur zu 点岩; deine Einträge hier gehen nicht zurück an deren Apps. Trenne das Konto unter Einstellungen → Verbundene Apps, um künftige Importe zu stoppen.",
+      "credentials": "Für Kilter speichert 点岩 ein verschlüsseltes Anmeldetoken, nicht dein Kilter-Passwort. Für Tension und andere Aurora-Board-Konten (Decoy, Touchstone, Grasshopper und So iLL) speichern wir Benutzernamen und Passwort verschlüsselt, um neue Begehungen abzurufen. Diese Zugangsdaten dienen nur der von dir gewünschten Verbindung. Beim Trennen werden sie entfernt, bereits importierte Boulder bleiben erhalten.",
       "legalBasis": "Wir verarbeiten diese Zugangsdaten, um die von dir gewünschte Kontoverbindung bereitzustellen. Rechtsgrundlage ist die Erfüllung dieses Dienstes. Nach dem Trennen können wir auch den Widerruf des Kilter-Tokens anfordern; die lokale Löschung hängt nicht von Kilters Antwort ab."
     }
   },
@@ -1015,7 +1015,7 @@
   },
   "funding": {
     "title": "Wer dafür bezahlt",
-    "body": "Boardsesh ist kostenlos. Jede Funktion, für alle. Wer etwas übrig hat, trägt bei und bezahlt damit Server und Entwicklungszeit. Eine Spende schaltet nichts Zusätzliches in der App frei."
+    "body": "点岩 ist kostenlos. Jede Funktion, für alle. Wer etwas übrig hat, trägt bei und bezahlt damit Server und Entwicklungszeit. Eine Spende schaltet nichts Zusätzliches in der App frei."
   },
   "trust": {
     "title": "Was Kletterer*innen zuerst fragen",
@@ -1024,30 +1024,30 @@
     "privacy": "Lies die Datenschutzerklärung",
     "questions": {
       "operator": {
-        "question": "Wer betreibt Boardsesh?",
-        "answer": "Marco de Jongh, ein Board-Kletterer in Sydney, Australien, betreibt Boardsesh mit Beiträgen anderer Kletterer*innen. Kontakt: support@boardsesh.com."
+        "question": "Wer betreibt 点岩?",
+        "answer": "Marco de Jongh, ein Board-Kletterer in Sydney, Australien, betreibt 点岩 mit Beiträgen anderer Kletterer*innen. Kontakt: support@boardsesh.com."
       },
       "funding": {
         "question": "Wie kann es kostenlos sein?"
       },
       "compatibility": {
         "question": "Kann ich es mit Kilter, Tension oder MoonBoard nutzen?",
-        "answer": "Boardsesh ist unabhängige Software für kompatible Boards. Aurora Climbing, Kilter und Moon Climbing haben es weder entwickelt noch empfohlen. Die rechtlichen Hinweise erklären Kompatibilität und Regeln des gehosteten Dienstes."
+        "answer": "点岩 ist unabhängige Software für kompatible Boards. Aurora Climbing, Kilter und Moon Climbing haben es weder entwickelt noch empfohlen. Die rechtlichen Hinweise erklären Kompatibilität und Regeln des gehosteten Dienstes."
       },
       "import": {
         "question": "Kann ich meine Kilter- oder Tension-Historie mitnehmen?",
-        "answer": "Ja. Verknüpfe dein Konto unter Einstellungen → Verbundene Apps. Importe laufen nur zu Boardsesh; deine Einträge hier gehen nicht zurück. Der Leitfaden erklärt auch alte Aurora-Exporte."
+        "answer": "Ja. Verknüpfe dein Konto unter Einstellungen → Verbundene Apps. Importe laufen nur zu 点岩; deine Einträge hier gehen nicht zurück. Der Leitfaden erklärt auch alte Aurora-Exporte."
       },
       "password": {
         "question": "Was passiert mit meinem Board-Passwort?",
-        "answer": "Gib für Kilter deine Anmeldedaten unter Verbundene Apps ein. Boardsesh tauscht sie gegen ein verschlüsseltes Token und speichert dein Kilter-Passwort nicht. Für Tension und andere Aurora-Board-Konten werden Benutzername und Passwort zum Abruf deiner Historie verschlüsselt gespeichert. Trennen entfernt diese Zugangsdaten und stoppt künftige Importe."
+        "answer": "Gib für Kilter deine Anmeldedaten unter Verbundene Apps ein. 点岩 tauscht sie gegen ein verschlüsseltes Token und speichert dein Kilter-Passwort nicht. Für Tension und andere Aurora-Board-Konten werden Benutzername und Passwort zum Abruf deiner Historie verschlüsselt gespeichert. Trennen entfernt diese Zugangsdaten und stoppt künftige Importe."
       },
       "shutdown": {
-        "question": "Was passiert, wenn Boardsesh aufhört?",
-        "answer": "Du kannst dein Logbuch schon heute Board für Board unter Einstellungen → Konto → Kletterdaten exportieren herunterladen. Der Code und die nächtlichen Boulder-Kataloge sind öffentlich, sodass du außerhalb von Boardsesh eine Kopie behalten kannst."
+        "question": "Was passiert, wenn 点岩 aufhört?",
+        "answer": "Du kannst dein Logbuch schon heute Board für Board unter Einstellungen → Konto → Kletterdaten exportieren herunterladen. Der Code und die nächtlichen Boulder-Kataloge sind öffentlich, sodass du außerhalb von 点岩 eine Kopie behalten kannst."
       },
       "tracking": {
-        "question": "Verfolgt Boardsesh mich?",
+        "question": "Verfolgt 点岩 mich?",
         "answer": "Datenschutzauswahl auf der Website und Analytics unter Einstellungen → Datenschutz steuern optionale Produktanalysen. Grundlegende Fehler- und Leistungsdiagnosen halten den Dienst am Laufen. Die Datenschutzerklärung beschreibt die einzelnen Anbieter."
       },
       "sprayPrivacy": {

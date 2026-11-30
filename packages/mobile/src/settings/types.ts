@@ -371,7 +371,7 @@ export type AppSettings = {
    */
   playlistSortsV1: { entries: StoredListSort[] } | null;
   /**
-   * "Show support asks" in Settings › General. Off hides the Support Boardsesh
+   * "Show support asks" in Settings › General. Off hides the Support 点岩
    * row in Account and the monthly card on Home. Only offered where those can
    * show at all (`useDonationLinksAllowed`). Per device; survives sign-out.
    */

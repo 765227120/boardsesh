@@ -12,11 +12,11 @@
     },
     "support": {
       "title": "Donate to keep the servers running",
-      "description": "Boardsesh is free and open source. Chip in for the hosting, database, and infrastructure bills that keep it running."
+      "description": "点岩 is free and open source. Chip in for the hosting, database, and infrastructure bills that keep it running."
     },
     "help": {
-      "title": "Boardsesh help",
-      "description": "Short guides for the Boardsesh app, how to bring your Kilter or Tension logbook across, and where to ask a question."
+      "title": "点岩 help",
+      "description": "Short guides for the 点岩 app, how to bring your Kilter or Tension logbook across, and where to ask a question."
     },
     "docs": {
       "title": "Public climb API reference",
@@ -24,11 +24,11 @@
     },
     "legal": {
       "title": "Legal & Intellectual Property Policy",
-      "description": "Legal and intellectual property policy for Boardsesh, including our position on climb data, interoperability, and trademark usage."
+      "description": "Legal and intellectual property policy for 点岩, including our position on climb data, interoperability, and trademark usage."
     },
     "privacy": {
       "title": "Privacy Policy",
-      "description": "Boardsesh privacy policy - how we handle your data."
+      "description": "点岩 privacy policy - how we handle your data."
     },
     "helpSessions": {
       "title": "Start or join a live session with your crew",
@@ -36,19 +36,19 @@
     },
     "helpFindingClimbs": {
       "title": "Find climbs, press and hold for actions, make playlists",
-      "description": "Filter Kilter, Tension and MoonBoard climbs by grade, hold, region and setter, swipe through a list, press and hold a climb for its menu, and build playlists in the Boardsesh app."
+      "description": "Filter Kilter, Tension and MoonBoard climbs by grade, hold, region and setter, swipe through a list, press and hold a climb for its menu, and build playlists in the 点岩 app."
     },
     "helpLogbook": {
       "title": "Log, edit and delete sends, and attach beta videos",
-      "description": "Log a send or attempt in the Boardsesh app, edit it later, bring your Kilter or Tension logbook across, and attach a beta video to a climb."
+      "description": "Log a send or attempt in the 点岩 app, edit it later, bring your Kilter or Tension logbook across, and attach a beta video to a climb."
     },
     "helpBoardAndBluetooth": {
       "title": "Put a climb on your board: Bluetooth and driving the wall",
-      "description": "Connect Boardsesh to a Kilter, Tension or MoonBoard, learn what driving the wall means, swipe the wall button to keep climbs lighting, and fix a board that won't connect."
+      "description": "Connect 点岩 to a Kilter, Tension or MoonBoard, learn what driving the wall means, swipe the wall button to keep climbs lighting, and fix a board that won't connect."
     },
     "helpSprayWalls": {
       "title": "How to photograph and set up your spray wall",
-      "description": "Shoot your spray wall square on and in portrait, add it to Boardsesh, fix the holds it finds, and edit them later or after a reset."
+      "description": "Shoot your spray wall square on and in portrait, add it to 点岩, fix the holds it finds, and edit them later or after a reset."
     }
   },
   "home": {
@@ -56,17 +56,17 @@
       "title": "Switch boards, not apps",
       "eyebrow": "Free to use. Works with boards including Kilter, Tension and MoonBoard.",
       "subtitle": "Pick a climb, light it on the wall and share one queue with your crew.",
-      "compareApps": "Compare Boardsesh with your board's app",
+      "compareApps": "Compare 点岩 with your board's app",
       "ctaInstallIos": "Download on the App Store",
       "ctaInstallAndroid": "Get it on Google Play",
       "ctaUpdate": "Update the app",
       "qrTitle": "Scan to get the app on your phone",
       "qrBody": "Free on iPhone and Android.",
-      "qrImageLabel": "QR code that opens Boardsesh on your phone",
-      "proof": "In the last 30 days, about {{formattedClimbers}} climbers used Boardsesh to light a climb on their board {{formattedClimbs}} times.",
-      "tensionShotAlt": "A climb on a Tension board in Boardsesh",
-      "moonboardShotAlt": "A climb on a MoonBoard in Boardsesh",
-      "playShotAlt": "A climb open in Boardsesh with its holds lit on the board"
+      "qrImageLabel": "QR code that opens 点岩 on your phone",
+      "proof": "In the last 30 days, about {{formattedClimbers}} climbers used 点岩 to light a climb on their board {{formattedClimbs}} times.",
+      "tensionShotAlt": "A climb on a Tension board in 点岩",
+      "moonboardShotAlt": "A climb on a MoonBoard in 点岩",
+      "playShotAlt": "A climb open in 点岩 with its holds lit on the board"
     },
     "cards": {},
     "gymCard": {
@@ -117,7 +117,7 @@
       "queue": {
         "title": "Your crew. One live queue.",
         "body": "Add climbs together. Everyone stays in sync.",
-        "shotAlt": "The shared Boardsesh queue with the crew’s next climbs"
+        "shotAlt": "The shared 点岩 queue with the crew’s next climbs"
       },
       "wall": {
         "title": "See what’s on the wall.",
@@ -127,19 +127,19 @@
       "profile": {
         "title": "All your boards. One profile.",
         "body": "See your sends and progress across every board.",
-        "shotAlt": "Your sends and progress across boards in the Boardsesh profile"
+        "shotAlt": "Your sends and progress across boards in the 点岩 profile"
       },
       "spray": {}
     },
     "support": {
       "eyebrow": "Free, and staying that way",
-      "title": "Boardsesh runs on climbers chipping in",
+      "title": "点岩 runs on climbers chipping in",
       "chipIn": "Chip in",
       "source": "Read the source",
       "otherWays": "Not got money spare?"
     },
     "supportBanner": {
-      "text": "Boardsesh stays free and ad free thanks to the climbers that chip in. All contributions help, either once off or monthly.",
+      "text": "点岩 stays free and ad free thanks to the climbers that chip in. All contributions help, either once off or monthly.",
       "cta": "Support us",
       "close": "Close"
     }
@@ -175,12 +175,12 @@
     "story": {
       "title": "Why this exists",
       "p1": "Every board comes with its own app, its own login and its own logbook. Climb a Kilter at your gym and a MoonBoard on holiday and you have two histories that never meet.",
-      "p2": "When the old Kilter app stopped working in March 2026, some climbers lost access to their history. Boardsesh makes your logbook downloadable today: open Settings → Account → Export climbing data and choose a board. The code is public under Apache 2.0.",
+      "p2": "When the old Kilter app stopped working in March 2026, some climbers lost access to their history. 点岩 makes your logbook downloadable today: open Settings → Account → Export climbing data and choose a board. The code is public under Apache 2.0.",
       "link": "What happened, and how to get your data out"
     },
     "who": {
       "title": "Who builds it",
-      "body": "Boardsesh is run by Marco de Jongh, a board climber based in Sydney, Australia, with code, translations and bug reports from other climbers. Reach him at support@boardsesh.com.",
+      "body": "点岩 is run by Marco de Jongh, a board climber based in Sydney, Australia, with code, translations and bug reports from other climbers. Reach him at support@boardsesh.com.",
       "cta": "See who has committed"
     },
     "next": {
@@ -190,18 +190,18 @@
     },
     "profile": {
       "title": "All your boards. One profile.",
-      "shotAlt": "Your sends and progress across boards in the Boardsesh profile"
+      "shotAlt": "Your sends and progress across boards in the 点岩 profile"
     }
   },
   "support": {
     "hero": {
-      "title": "Keep Boardsesh running",
+      "title": "Keep 点岩 running",
       "ctaMonthly": "Support us"
     },
     "promise": "Every climber gets the same app, whether they chip in or not. No ads in the app.",
     "why": {
       "title": "Why this page exists",
-      "p1": "Keeping Boardsesh running means paying for hosting, the database and the time spent building it.",
+      "p1": "Keeping 点岩 running means paying for hosting, the database and the time spent building it.",
       "p2": "The code is public under the Apache 2.0 licence, so you can run your own copy. If you can spare it, chipping in helps keep the work going."
     },
     "rails": {
@@ -209,7 +209,7 @@
     },
     "sponsors": {
       "title": "GitHub Sponsors",
-      "body": "Back Boardsesh every month. Easiest if you already have a GitHub account.",
+      "body": "Back 点岩 every month. Easiest if you already have a GitHub account.",
       "cta": "Sponsor on GitHub"
     },
     "oneTime": {
@@ -225,7 +225,7 @@
       "aud": "AUD",
       "usd": "USD",
       "perMonth": "{{amount}}/month",
-      "monthlyBody": "Monthly support pays for the time it takes to build Boardsesh. Pay by card, Apple Pay or Google Pay in your browser. No account needed.",
+      "monthlyBody": "Monthly support pays for the time it takes to build 点岩. Pay by card, Apple Pay or Google Pay in your browser. No account needed.",
       "publicName": "If you give a name at checkout, it may be shown publicly when we thank supporters. Leave it blank to give anonymously.",
       "manage": "Already giving monthly? Change or stop it in Stripe →"
     },
@@ -255,16 +255,16 @@
     },
     "honesty": {
       "title": "The small print",
-      "p1": "Donations are not tax-deductible. Boardsesh is not a charity.",
+      "p1": "Donations are not tax-deductible. 点岩 is not a charity.",
       "p2": "Support pays for servers and development time. It buys nothing extra in the app."
     },
     "thanks": {
       "title": "Thanks",
-      "body": "To everyone already sponsoring Boardsesh, reporting bugs, sending patches, or translating a screen: thank you. You keep this thing moving."
+      "body": "To everyone already sponsoring 点岩, reporting bugs, sending patches, or translating a screen: thank you. You keep this thing moving."
     },
     "thanksState": {
       "title": "Thank you",
-      "body": "Your support went through. It goes straight into building Boardsesh."
+      "body": "Your support went through. It goes straight into building 点岩."
     },
     "aboutLink": "Read more about the project →",
     "docsLink": "Read the source on GitHub",
@@ -275,7 +275,7 @@
   "legal": {
     "intro": {
       "title": "Legal & Intellectual Property Policy",
-      "p1": "Boardsesh is a free, open-source, community-built app for browsing climbs and using compatible climbing boards, including Kilter, Tension and MoonBoard.",
+      "p1": "点岩 is a free, open-source, community-built app for browsing climbs and using compatible climbing boards, including Kilter, Tension and MoonBoard.",
       "p2": "We believe climbers should have the freedom to choose how they interact with hardware they've purchased, and that community-created data should remain accessible to the community."
     },
     "climbData": {
@@ -322,11 +322,11 @@
     },
     "hostedService": {
       "title": "Hosted service and API access",
-      "p1": "Boardsesh's code is open source under the Apache 2.0 licence. That licence covers the code. It does not cover the hosted service: the accounts, climb database, logbook sync and real-time servers that the Boardsesh apps and website connect to. We run and pay for those.",
+      "p1": "点岩's code is open source under the Apache 2.0 licence. That licence covers the code. It does not cover the hosted service: the accounts, climb database, logbook sync and real-time servers that the 点岩 apps and website connect to. We run and pay for those.",
       "p2Start": "The public API documented on the",
       "p2Link": "API docs page",
       "p2End": "is for integrations: tools that read climb data, or act on behalf of a signed-in climber from their own account, within the rate limits the service applies.",
-      "p3": "The hosted service is not a backend for other apps. A publicly distributed app or fork whose accounts, climbing, board control or sessions run on Boardsesh's servers needs our written permission, and we do not currently grant it. Connecting a climber's Boardsesh account to your app with their permission is different: done through the OAuth API, within the scopes in the developer docs and under the developer terms you accept when you register the app, it is an integration and needs no further permission from us. If you fork Boardsesh, run your own backend too. The code is there for exactly that. The development setup in CONTRIBUTING.md is the starting point today; official self-hosting docs are still to come.",
+      "p3": "The hosted service is not a backend for other apps. A publicly distributed app or fork whose accounts, climbing, board control or sessions run on 点岩's servers needs our written permission, and we do not currently grant it. Connecting a climber's 点岩 account to your app with their permission is different: done through the OAuth API, within the scopes in the developer docs and under the developer terms you accept when you register the app, it is an integration and needs no further permission from us. If you fork 点岩, run your own backend too. The code is there for exactly that. The development setup in CONTRIBUTING.md is the starting point today; official self-hosting docs are still to come.",
       "p4Start": "You do not have to start from an empty database either. The",
       "p4Link": "nightly board snapshots",
       "p4End": "are public SQLite files of the climb catalogs, cheap for us to serve, and you are welcome to use them. We are also happy to talk about syncing non-user data such as climbs and grades to an alternative service.",
@@ -619,7 +619,7 @@
         },
         "spray": {
           "title": "Spray walls",
-          "body": "Photograph your spray wall and fix the holds Boardsesh finds."
+          "body": "Photograph your spray wall and fix the holds 点岩 finds."
         },
         "read": "Read the guide"
       },
@@ -632,7 +632,7 @@
         "title": "Why does Kilter's app show more climbs?",
         "lead": "Both apps have the same climbs and count them differently.",
         "boardseshCount": "18,000",
-        "boardseshLabel": "About this many in Boardsesh on an 8x12 Kilter home wall. Each climb counted once.",
+        "boardseshLabel": "About this many in 点岩 on an 8x12 Kilter home wall. Each climb counted once.",
         "kilterCount": "36,000",
         "kilterLabel": "About this many in Kilter's app, same wall. It appears to count a climb once per angle it has been climbed at."
       },
@@ -695,15 +695,15 @@
         "step2": "Under Board accounts, tap Link on the Tension card or Sign in to Kilter on the Kilter card.",
         "step3": "For Kilter, enter your login in Connected apps. For Tension, enter your Tension username and password.",
         "p1": "Used the old Kilter app? The Kilter (Aurora) card takes a JSON export.",
-        "p2": "After you link your account, Boardsesh checks for new sends in the background. Timing varies. Imports run one way into Boardsesh; nothing you log here goes back to their apps.",
+        "p2": "After you link your account, 点岩 checks for new sends in the background. Timing varies. Imports run one way into 点岩; nothing you log here goes back to their apps.",
         "link": "Bring your logbook",
-        "credentials": "For Kilter, enter your login in Connected apps. Boardsesh exchanges it for an encrypted sign-in token and does not save your Kilter password. For Tension and other Aurora board accounts, we save your username and password encrypted to fetch new sends. Unlink removes the saved credential and stops future imports."
+        "credentials": "For Kilter, enter your login in Connected apps. 点岩 exchanges it for an encrypted sign-in token and does not save your Kilter password. For Tension and other Aurora board accounts, we save your username and password encrypted to fetch new sends. Unlink removes the saved credential and stops future imports."
       },
       "beta": {
         "title": "Attach a beta video",
-        "lead": "Boardsesh links Instagram reels and TikToks to climbs.",
-        "step1": "On your reel or TikTok, tap Share and pick Boardsesh. In Instagram it can hide under More.",
-        "step2": "Boardsesh opens Attach your beta, with your logged climbs below the post.",
+        "lead": "点岩 links Instagram reels and TikToks to climbs.",
+        "step1": "On your reel or TikTok, tap Share and pick 点岩. In Instagram it can hide under More.",
+        "step2": "点岩 opens Attach your beta, with your logged climbs below the post.",
         "step3": "Tap the climb the video shows.",
         "callout": "There is no confirm step and no way to remove a video, so check the climb name first.",
         "p1": "The climb must be in your logbook as a send or an attempt. Only public Instagram and TikTok links work.",
@@ -779,8 +779,8 @@
       },
       "watch": {
         "title": "Watch the walkthrough",
-        "lead": "Boardsesh finds the holds in your photo, so a good shot means fewer to fix.",
-        "videoAlt": "Adding a spray wall and editing its holds in the Boardsesh app"
+        "lead": "点岩 finds the holds in your photo, so a good shot means fewer to fix.",
+        "videoAlt": "Adding a spray wall and editing its holds in the 点岩 app"
       },
       "photo": {
         "title": "Taking the photo",
@@ -795,17 +795,17 @@
       },
       "add": {
         "title": "Add the spray wall",
-        "lead": "Take a photo, let Boardsesh scan for holds, then name it.",
+        "lead": "Take a photo, let 点岩 scan for holds, then name it.",
         "step1": "Open Boards and tap Spraywall.",
         "step2": "Take or choose a photo. Use Crop or rotate to tidy its edges.",
         "step3": "Pin the four corners to unlock other backgrounds, or skip to keep the photo.",
-        "step4": "Let Boardsesh scan the photo, then review the hold rings.",
+        "step4": "Let 点岩 scan the photo, then review the hold rings.",
         "step5": "Swipe to pick a background and how holds light up. Without corner pins, Photo is the only background.",
         "p1": "Last, name the spray wall and set its angle, then publish. The angle is fixed once you publish."
       },
       "fix": {
         "title": "Fix holds before you publish",
-        "lead": "Boardsesh shows the holds it found as rings. Check them before anyone climbs.",
+        "lead": "点岩 shows the holds it found as rings. Check them before anyone climbs.",
         "select": "Select: tap a hold to move, resize or switch it off.",
         "add": "Add: mark a missed hold with Draw or Corners.",
         "trace": "Trace: redraw the selected hold's outline in one loop.",
@@ -832,7 +832,7 @@
         "title": "Edit holds later",
         "lead": "You can add or fix holds any time. Adding holds leaves existing climbs unchanged.",
         "p1": "While setting a climb, tap Add holds below the spray wall. Add the missing holds, then tap Publish and return. Your climb’s name, description and selected holds stay put. You can also open Edit holds from the spray wall name at the top of the Climbs tab.",
-        "p2": "If your edits remove a hold that published climbs use, Boardsesh asks you to confirm. Keep holds cancels. Remove anyway publishes.",
+        "p2": "If your edits remove a hold that published climbs use, 点岩 asks you to confirm. Keep holds cancels. Remove anyway publishes.",
         "p3": "Those climbs stay, with a missing-hold warning, and so do their logged ascents. Moving, resizing, reshaping or joining a hold does the same.",
         "p4": "Tap Remix on an affected climb to set an updated copy. It does not repair the original.",
         "p5": "If the holds changed across the spray wall, tap Reset this spray wall in the same sheet and start from a new photo. Publishing archives the old spray wall with its climbs.",
@@ -862,7 +862,7 @@
   },
   "docs": {
     "headerTitle": "Public climb API reference",
-    "headerSubtitle": "Read climb data without a Boardsesh account. Apps connecting to a climber’s logbook use the separate developer API.",
+    "headerSubtitle": "Read climb data without a 点岩 account. Apps connecting to a climber’s logbook use the separate developer API.",
     "tabs": {
       "overview": "Overview",
       "rest": "Public REST reference",
@@ -880,7 +880,7 @@
     },
     "internal": {
       "title": "Internal protocol · Contributor reference",
-      "body": "GraphQL and session protocols power the Boardsesh apps. They are internal interfaces, not a supported API for another app’s backend. Forks run their own service. See the contributor reference and hosted-service policy.",
+      "body": "GraphQL and session protocols power the 点岩 apps. They are internal interfaces, not a supported API for another app’s backend. Forks run their own service. See the contributor reference and hosted-service policy.",
       "link": "Read the internal protocol reference"
     },
     "policyLink": "Read the hosted-service policy",
@@ -889,8 +889,8 @@
   "privacy": {
     "title": "Privacy Policy",
     "lastUpdated": "Last updated: November 18, 2026",
-    "intro1": "Boardsesh is an open-source app for controlling climbing training boards (Kilter, Tension, MoonBoard) over Bluetooth. This policy explains what data we collect, why, and what we do with it.",
-    "intro2ProductAnalytics": "The short version: we collect only what we need to make the app work. We do not sell your data, there are no ads in Boardsesh, and we do not share data with data brokers. We do advertise Boardsesh on Reddit and Instagram, and on our website analytics includes measuring those ads with Meta and Reddit, as described below.",
+    "intro1": "点岩 is an open-source app for controlling climbing training boards (Kilter, Tension, MoonBoard) over Bluetooth. This policy explains what data we collect, why, and what we do with it.",
+    "intro2ProductAnalytics": "The short version: we collect only what we need to make the app work. We do not sell your data, there are no ads in 点岩, and we do not share data with data brokers. We do advertise 点岩 on Reddit and Instagram, and on our website analytics includes measuring those ads with Meta and Reddit, as described below.",
     "collect": {
       "title": "What we collect",
       "accountLabel": "Account information.",
@@ -900,15 +900,15 @@
       "locationLabel": "Location.",
       "locationBody": "If you grant location permission, we use your approximate location to help you discover nearby sessions. We do not track your location in the background or store location history.",
       "productAnalyticsLabel": "Product analytics.",
-      "productAnalyticsBody": "We use PostHog for feature usage, page views, performance and optional session replay in the app. In the EU, the EEA, the UK, Switzerland, Gibraltar, Jersey, Guernsey, the Isle of Man, China, South Korea, Andorra, Monaco, San Marino, Vatican City, the Faroe Islands and Quebec, and whenever we cannot tell where you are, we ask first and PostHog runs only after you allow analytics. Elsewhere analytics is on by default, under our legitimate interest in improving Boardsesh, and you can turn it off anytime in Settings or Privacy choices; if your browser sends a Global Privacy Control signal, we treat it as a no. We decide this from the country and, in Canada, province Cloudflare reports for your connection, which we do not store. Signed-in analytics can be linked to your Boardsesh account. Install attribution needs your own Allow everywhere; the default does not turn it on. With your Allow, Android install attribution may include the Play Store install referrer and campaign information, and on iOS we use Apple AdServices through our own backend to measure which Apple Ads campaigns lead to signups and climbing activity. We share validated campaign identifiers and download status with PostHog, never the attribution token. We do not use these data to show you ads.",
+      "productAnalyticsBody": "We use PostHog for feature usage, page views, performance and optional session replay in the app. In the EU, the EEA, the UK, Switzerland, Gibraltar, Jersey, Guernsey, the Isle of Man, China, South Korea, Andorra, Monaco, San Marino, Vatican City, the Faroe Islands and Quebec, and whenever we cannot tell where you are, we ask first and PostHog runs only after you allow analytics. Elsewhere analytics is on by default, under our legitimate interest in improving 点岩, and you can turn it off anytime in Settings or Privacy choices; if your browser sends a Global Privacy Control signal, we treat it as a no. We decide this from the country and, in Canada, province Cloudflare reports for your connection, which we do not store. Signed-in analytics can be linked to your 点岩 account. Install attribution needs your own Allow everywhere; the default does not turn it on. With your Allow, Android install attribution may include the Play Store install referrer and campaign information, and on iOS we use Apple AdServices through our own backend to measure which Apple Ads campaigns lead to signups and climbing activity. We share validated campaign identifiers and download status with PostHog, never the attribution token. We do not use these data to show you ads.",
       "adMeasurementLabel": "Ad measurement on our website.",
-      "adMeasurementBody": "We advertise Boardsesh on Reddit and Instagram. When analytics is on for our website, we load the Meta Pixel and the Reddit Pixel so Meta and Reddit can tell us which ads bring visitors and app store taps. They receive the pages you visit on boardsesh.com, your taps on our app store buttons (which store, and where the button was) and what their pixels read from your browser: your IP address, browser details and their own cookies. We never send them your email, your account or any other contact details. In the regions where we ask first, this needs an Allow given after our banner started naming Meta and Reddit. Elsewhere it follows the analytics default and stops when you say no in Privacy choices or your browser sends a Global Privacy Control signal. It never runs in the app, on kiosk displays, in embedded widgets or on sign-in pages.",
+      "adMeasurementBody": "We advertise 点岩 on Reddit and Instagram. When analytics is on for our website, we load the Meta Pixel and the Reddit Pixel so Meta and Reddit can tell us which ads bring visitors and app store taps. They receive the pages you visit on boardsesh.com, your taps on our app store buttons (which store, and where the button was) and what their pixels read from your browser: your IP address, browser details and their own cookies. We never send them your email, your account or any other contact details. In the regions where we ask first, this needs an Allow given after our banner started naming Meta and Reddit. Elsewhere it follows the analytics default and stops when you say no in Privacy choices or your browser sends a Global Privacy Control signal. It never runs in the app, on kiosk displays, in embedded widgets or on sign-in pages.",
       "serviceStatsLabel": "First-party service statistics.",
       "serviceStatsBody": "We record a signed-in account’s active day and platform in our own database, regardless of analytics consent, under legitimate interest to understand service use. These rows are kept for 13 months. Only aggregate daily, weekly and monthly counts are sent to PostHog. Signed-out visitors are not included in these account-based active-user counts."
     },
     "bluetooth": {
       "title": "Bluetooth",
-      "body": "Boardsesh uses Bluetooth Low Energy (BLE) to connect to your climbing board's LED controller. The Bluetooth connection is used exclusively to send hold lighting commands to the board. No personal data is transmitted over Bluetooth. The app does not read data from the board beyond basic device identification during pairing."
+      "body": "点岩 uses Bluetooth Low Energy (BLE) to connect to your climbing board's LED controller. The Bluetooth connection is used exclusively to send hold lighting commands to the board. No personal data is transmitted over Bluetooth. The app does not read data from the board beyond basic device identification during pairing."
     },
     "location": {
       "title": "Location data",
@@ -918,17 +918,17 @@
     "sprayPhotos": {
       "title": "Spray wall photos",
       "body1": "When you add a spray wall, we keep its photo and the holds you mark. Who can see the photo follows the spray wall's visibility setting: private, link-only or public. Members of a gym can also see the spray walls attached to that gym.",
-      "body2": "Each spray wall has a “Help train hold finding” switch. While it is on, we use the spray wall's photo and the holds you mark to train the hold finder, the part of the app that spots holds in a new spray wall photo. A Boardsesh admin checks them first to make sure they are good to learn from. That applies at every visibility, private spray walls included. The copy we use for training is kept in private storage and is never shared or published outside Boardsesh.",
+      "body2": "Each spray wall has a “Help train hold finding” switch. While it is on, we use the spray wall's photo and the holds you mark to train the hold finder, the part of the app that spots holds in a new spray wall photo. A 点岩 admin checks them first to make sure they are good to learn from. That applies at every visibility, private spray walls included. The copy we use for training is kept in private storage and is never shared or published outside 点岩.",
       "body3": "The switch is on when you add a spray wall, and you can change it then or any time later under Edit board. spray walls added before the switch existed, or with a version of the app that does not show it, start with it off. We train on a spray wall whose switch is on under legitimate interest to improve hold finding; switching it off is how you object, and it takes effect as described below.",
       "body4": "Switching it off, deleting the spray wall, or deleting your account takes the spray wall out of our stored training set within 24 hours. A copy already downloaded for a training run can be used for up to 7 more days, and is deleted the next time we fetch the set. Models we already trained keep what they learned, but they hold no copy of your photo.",
-      "body5": "If a spray wall is reported, a Boardsesh admin can see its photo to review the report, whatever the switch says. When you delete a spray wall, we delete its photo after 30 days. When you delete your account, your spray wall photos are deleted with it; a training copy leaves on the timing above. Resetting a spray wall keeps the old one, photo included, as an archived spray wall until you delete it too. Turning the switch off on either spray wall covers both."
+      "body5": "If a spray wall is reported, a 点岩 admin can see its photo to review the report, whatever the switch says. When you delete a spray wall, we delete its photo after 30 days. When you delete your account, your spray wall photos are deleted with it; a training copy leaves on the timing above. Resetting a spray wall keeps the old one, photo included, as an archived spray wall until you delete it too. Turning the switch off on either spray wall covers both."
     },
     "connectedApps": {
       "title": "Apps you connect",
-      "intro": "You can connect another app to your Boardsesh account, such as a training planner. Before anything is shared, Boardsesh shows you the app, who makes it, a link to its privacy policy and what it asks to see. Nothing is shared until you choose Allow.",
+      "intro": "You can connect another app to your 点岩 account, such as a training planner. Before anything is shared, 点岩 shows you the app, who makes it, a link to its privacy policy and what it asks to see. Nothing is shared until you choose Allow.",
       "whatItGets": "Depending on what you allow, the app can see your display name and profile photo, and every tick in your logbook, including ticks you keep to “Only me”. Each tick comes with the climb it is on: its name, grade, board and layout. That includes a climb someone else set that is still a draft or unlisted, because the tick is part of your logbook. On someone else’s spray wall that isn’t public, the app gets your tick but not the climb’s name or the spray wall’s name.",
       "afterSharing": "Once the app has your data, the app’s own privacy policy covers what it does with it.",
-      "disconnect": "You can disconnect an app at any time in your Boardsesh settings. Any change to your password, including resetting it or setting one for the first time, disconnects every app. After that the app can’t read anything new. Disconnecting, or deleting your Boardsesh account, does not delete what the app already copied: ask the app to delete it."
+      "disconnect": "You can disconnect an app at any time in your 点岩 settings. Any change to your password, including resetting it or setting one for the first time, disconnects every app. After that the app can’t read anything new. Disconnecting, or deleting your 点岩 account, does not delete what the app already copied: ask the app to delete it."
     },
     "thirdParty": {
       "title": "Third-party services",
@@ -948,23 +948,23 @@
       "sentryLink": "Sentry’s privacy policy",
       "expoLabel": "Expo EAS Observe.",
       "expoLink": "Expo Observe documentation",
-      "hostingBody": "We use Railway for application and database hosting, and Cloudflare for content delivery, browser-app hosting and media storage. These providers process requests needed to deliver Boardsesh. See ",
-      "sentryBody": "We use Sentry for error monitoring under legitimate interest to keep Boardsesh working. Default personal-information collection is disabled; error reports are limited and sensitive fields are removed. This service remains on when analytics is declined. See ",
-      "expoBody": "We use Expo Observe for performance timings, device/build information and error diagnostics on our own server, under legitimate interest to keep Boardsesh working. Diagnostics remain on when analytics is declined. SDK installation and session identifiers support update health; we assign no Boardsesh account identity to Observe. See ",
+      "hostingBody": "We use Railway for application and database hosting, and Cloudflare for content delivery, browser-app hosting and media storage. These providers process requests needed to deliver 点岩. See ",
+      "sentryBody": "We use Sentry for error monitoring under legitimate interest to keep 点岩 working. Default personal-information collection is disabled; error reports are limited and sensitive fields are removed. This service remains on when analytics is declined. See ",
+      "expoBody": "We use Expo Observe for performance timings, device/build information and error diagnostics on our own server, under legitimate interest to keep 点岩 working. Diagnostics remain on when analytics is declined. SDK installation and session identifiers support update health; we assign no 点岩 account identity to Observe. See ",
       "stripeLabel": "Stripe.",
-      "stripeBody": "If you give through our support page, Stripe handles the payment. Stripe receives your card or wallet details, your email address, your billing country and any name or address you enter at checkout. Boardsesh never sees your full card number. We see your email, any name you enter, the amount, your billing country (plus postcode or address when checkout asks for one), your card brand, its last 4 digits and expiry, and a short tag for the page you came from. We use this to carry out the payment you asked for, send receipts and answer questions, and we keep it because tax law requires payment records. The legal basis is performing the payment you asked for and our legal duty to keep those records. A name you enter may be shown when we thank supporters; leave it blank to stay anonymous. See ",
+      "stripeBody": "If you give through our support page, Stripe handles the payment. Stripe receives your card or wallet details, your email address, your billing country and any name or address you enter at checkout. 点岩 never sees your full card number. We see your email, any name you enter, the amount, your billing country (plus postcode or address when checkout asks for one), your card brand, its last 4 digits and expiry, and a short tag for the page you came from. We use this to carry out the payment you asked for, send receipts and answer questions, and we keep it because tax law requires payment records. The legal basis is performing the payment you asked for and our legal duty to keep those records. A name you enter may be shown when we thank supporters; leave it blank to stay anonymous. See ",
       "stripeLink": "Stripe's privacy policy"
     },
     "sharing": {
       "title": "Data sharing",
-      "body1ProductAnalytics": "We do not sell your data, show ads in Boardsesh or share information with data brokers. The providers described above process data for hosting, storage, payments, service reliability and optional analytics, which on our website includes ad measurement with Meta and Reddit. Aurora Climbing synchronization runs when you enable it.",
-      "body2": "Other Boardsesh users can see your username, profile, and logged climbs if you participate in social features like sessions. This is visible in the app and is part of how the product works.",
+      "body1ProductAnalytics": "We do not sell your data, show ads in 点岩 or share information with data brokers. The providers described above process data for hosting, storage, payments, service reliability and optional analytics, which on our website includes ad measurement with Meta and Reddit. Aurora Climbing synchronization runs when you enable it.",
+      "body2": "Other 点岩 users can see your username, profile, and logged climbs if you participate in social features like sessions. This is visible in the app and is part of how the product works.",
       "body3SprayPhotos": "We do not give spray wall photos or the holds you mark to anyone else to train on. The only model trained on them is our own hold finder. Other people see a spray wall's photo as its visibility setting allows, and members of a gym see the spray walls attached to that gym, private ones included. A public spray wall's photo is on the open web."
     },
     "retention": {
       "title": "Data retention",
-      "body": "We keep your account data and climb history for as long as your account is active. If you stop using Boardsesh, your data stays until you delete your account.",
-      "donations": "If you have donated, payment records remain with the payment provider and in our accounts for as long as tax law requires. They are separate from your Boardsesh account. Questions about a donation record? Email us."
+      "body": "We keep your account data and climb history for as long as your account is active. If you stop using 点岩, your data stays until you delete your account.",
+      "donations": "If you have donated, payment records remain with the payment provider and in our accounts for as long as tax law requires. They are separate from your 点岩 account. Questions about a donation record? Email us."
     },
     "deletion": {
       "title": "Account deletion",
@@ -979,7 +979,7 @@
     },
     "children": {
       "title": "Children",
-      "body": "Boardsesh is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has created an account, contact us and we will delete it."
+      "body": "点岩 is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has created an account, contact us and we will delete it."
     },
     "changes": {
       "title": "Changes to this policy",
@@ -990,7 +990,7 @@
       "body1Start": "Questions about this policy or your data? Email us at ",
       "body1Email": "support@boardsesh.com",
       "body1End": ".",
-      "body2Start": "Boardsesh is open source. You can see exactly what data the app collects and how it is processed by reading the source code on ",
+      "body2Start": "点岩 is open source. You can see exactly what data the app collects and how it is processed by reading the source code on ",
       "body2Link": "GitHub",
       "body2End": "."
     },
@@ -1000,11 +1000,11 @@
       "adCookiesBody": "While ad measurement is on, the Meta Pixel sets _fbp (and _fbc after you arrive from a Meta ad) and the Reddit Pixel sets _rdt_uuid (and _rdt_cid after you arrive from a Reddit ad), each for up to 90 days. Saying no in Privacy choices stops both pixels straight away and deletes these cookies.",
       "changeBody": "Use Privacy choices in the website footer or Analytics in Settings → Privacy to change your answer. We save your decision on the device and, when signed in, on your account. Where analytics is on by default, that default stays on the device and is never saved to your account as consent. An account denial overrides device grants; an account grant fills devices that have not answered. We retain decision history as evidence of consent until account deletion. Anonymous, short-lived update-health and kiosk events remain enabled for service reliability."
     },
-    "operator": "Boardsesh is run by Marco de Jongh, who is responsible for the data described in this policy. Contact support@boardsesh.com about your data.",
+    "operator": "点岩 is run by Marco de Jongh, who is responsible for the data described in this policy. Contact support@boardsesh.com about your data.",
     "boardAccounts": {
       "title": "Linked board accounts",
-      "sync": "After you link your account, Boardsesh checks for new sends in the background. Timing varies. Imports run one way into Boardsesh; nothing you log here goes back to their apps. Unlink the account in Settings → Connected apps to stop future imports.",
-      "credentials": "For Kilter, Boardsesh saves an encrypted sign-in token, not your Kilter password. For Tension and other Aurora board accounts (Decoy, Touchstone, Grasshopper and So iLL), we save your username and password encrypted so we can fetch new sends. We use these credentials only for the account connection you request. Unlink removes the saved credential; it does not remove climbs already imported.",
+      "sync": "After you link your account, 点岩 checks for new sends in the background. Timing varies. Imports run one way into 点岩; nothing you log here goes back to their apps. Unlink the account in Settings → Connected apps to stop future imports.",
+      "credentials": "For Kilter, 点岩 saves an encrypted sign-in token, not your Kilter password. For Tension and other Aurora board accounts (Decoy, Touchstone, Grasshopper and So iLL), we save your username and password encrypted so we can fetch new sends. We use these credentials only for the account connection you request. Unlink removes the saved credential; it does not remove climbs already imported.",
       "legalBasis": "We process these credentials to provide the account connection you ask for. The legal basis is performing that service. Kilter token revocation may also be requested after unlinking; local removal does not depend on Kilter replying."
     }
   },
@@ -1015,7 +1015,7 @@
   },
   "funding": {
     "title": "Who pays for it",
-    "body": "Boardsesh is free. Every feature, for everyone. Climbers who can spare it chip in, and that pays for the servers and the hours it takes to build. Giving buys nothing extra in the app."
+    "body": "点岩 is free. Every feature, for everyone. Climbers who can spare it chip in, and that pays for the servers and the hours it takes to build. Giving buys nothing extra in the app."
   },
   "trust": {
     "title": "Questions climbers ask first",
@@ -1024,30 +1024,30 @@
     "privacy": "Read the privacy policy",
     "questions": {
       "operator": {
-        "question": "Who runs Boardsesh?",
-        "answer": "Marco de Jongh, a board climber based in Sydney, Australia, runs Boardsesh with contributions from other climbers. Contact support@boardsesh.com."
+        "question": "Who runs 点岩?",
+        "answer": "Marco de Jongh, a board climber based in Sydney, Australia, runs 点岩 with contributions from other climbers. Contact support@boardsesh.com."
       },
       "funding": {
         "question": "How is it free?"
       },
       "compatibility": {
         "question": "Can I use it with my Kilter, Tension or MoonBoard?",
-        "answer": "Boardsesh is independent software for compatible boards. It is not made or endorsed by Aurora Climbing, Kilter or Moon Climbing. Our legal policy explains the compatibility and hosted-service rules."
+        "answer": "点岩 is independent software for compatible boards. It is not made or endorsed by Aurora Climbing, Kilter or Moon Climbing. Our legal policy explains the compatibility and hosted-service rules."
       },
       "import": {
         "question": "Can I bring my Kilter or Tension history?",
-        "answer": "Yes. Link your account in Settings → Connected apps. Imports run one way into Boardsesh; nothing you log here goes back. The logbook guide also covers old Aurora exports."
+        "answer": "Yes. Link your account in Settings → Connected apps. Imports run one way into 点岩; nothing you log here goes back. The logbook guide also covers old Aurora exports."
       },
       "password": {
         "question": "What happens to my board password?",
-        "answer": "For Kilter, enter your login in Connected apps. Boardsesh exchanges it for an encrypted token and does not save your Kilter password. For Tension and other Aurora board accounts, your username and password are saved encrypted to fetch your history. Unlink removes the saved credential and stops future imports."
+        "answer": "For Kilter, enter your login in Connected apps. 点岩 exchanges it for an encrypted token and does not save your Kilter password. For Tension and other Aurora board accounts, your username and password are saved encrypted to fetch your history. Unlink removes the saved credential and stops future imports."
       },
       "shutdown": {
-        "question": "What if Boardsesh shuts down?",
-        "answer": "You can download your logbook now, one board at a time, from Settings → Account → Export climbing data. The code and nightly climb-catalog downloads are public, so you can keep a copy outside Boardsesh."
+        "question": "What if 点岩 shuts down?",
+        "answer": "You can download your logbook now, one board at a time, from Settings → Account → Export climbing data. The code and nightly climb-catalog downloads are public, so you can keep a copy outside 点岩."
       },
       "tracking": {
-        "question": "Does Boardsesh track me?",
+        "question": "Does 点岩 track me?",
         "answer": "Privacy choices on the website and Analytics in Settings → Privacy control optional product analytics. Basic crash and performance diagnostics keep the service working. The privacy policy explains what each provider receives."
       },
       "sprayPrivacy": {

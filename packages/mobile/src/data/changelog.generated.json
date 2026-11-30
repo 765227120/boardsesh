@@ -34,7 +34,7 @@
     {
       "prNumber": 8173,
       "category": "new",
-      "title": "Boardsesh no longer asks for your location just because you opened a screen. Say \"Not now\" once and it stays quiet for two weeks, and you can still turn it on any time.",
+      "title": "点岩 no longer asks for your location just because you opened a screen. Say \"Not now\" once and it stays quiet for two weeks, and you can still turn it on any time.",
       "mergedAt": "2026-11-25T12:05:35Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/8173"
     },
@@ -162,7 +162,7 @@
     {
       "prNumber": 8098,
       "category": "new",
-      "title": "See how Boardsesh compares with the Kilter, Aurora, MoonBoard, Woods and spray wall apps, row by row with sources, before your first session.",
+      "title": "See how 点岩 compares with the Kilter, Aurora, MoonBoard, Woods and spray wall apps, row by row with sources, before your first session.",
       "mergedAt": "2026-11-24T17:22:08Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/8098"
     },
@@ -434,7 +434,7 @@
     {
       "prNumber": 7991,
       "category": "new",
-      "title": "Keep track of your bug reports and reply to the Boardsesh crew without leaving the app.",
+      "title": "Keep track of your bug reports and reply to the 点岩 crew without leaving the app.",
       "mergedAt": "2026-11-21T16:18:47Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7991"
     },
@@ -534,7 +534,7 @@
     {
       "prNumber": 7931,
       "category": "fixed",
-      "title": "Install Boardsesh on more Android devices.",
+      "title": "Install 点岩 on more Android devices.",
       "mergedAt": "2026-11-20T12:20:15Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7931"
     },
@@ -597,7 +597,7 @@
     {
       "prNumber": 7902,
       "category": "fixed",
-      "title": "Use Boardsesh in Simplified Chinese, with Chinese App Store and Google Play listings.",
+      "title": "Use 点岩 in Simplified Chinese, with Chinese App Store and Google Play listings.",
       "mergedAt": "2026-11-19T09:29:41Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7902"
     },
@@ -612,7 +612,7 @@
     {
       "prNumber": 7898,
       "category": "new",
-      "title": "Use Boardsesh in Simplified Chinese.",
+      "title": "Use 点岩 in Simplified Chinese.",
       "mergedAt": "2026-11-19T08:52:57Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7898",
       "body": "A Chinese welcome shows how to help improve climbing terms."
@@ -620,7 +620,7 @@
     {
       "prNumber": 7883,
       "category": "new",
-      "title": "See Boardsesh in action from the homepage. Check your board and bring your logbook before installing.",
+      "title": "See 点岩 in action from the homepage. Check your board and bring your logbook before installing.",
       "mergedAt": "2026-11-19T08:41:52Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7883"
     },
@@ -662,14 +662,14 @@
     {
       "prNumber": 7879,
       "category": "fixed",
-      "title": "See who runs Boardsesh, how it stays free, and what happens when you link a board account.",
+      "title": "See who runs 点岩, how it stays free, and what happens when you link a board account.",
       "mergedAt": "2026-11-19T05:27:30Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7879"
     },
     {
       "prNumber": 7874,
       "category": "improved",
-      "title": "Bring your Kilter or Tension sends to Boardsesh with a guide to linking your account or importing an old Kilter export.",
+      "title": "Bring your Kilter or Tension sends to 点岩 with a guide to linking your account or importing an old Kilter export.",
       "mergedAt": "2026-11-18T22:57:48Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7874"
     },
@@ -690,7 +690,7 @@
     {
       "prNumber": 7836,
       "category": "improved",
-      "title": "See how Climbdex and BoardLib helped get Boardsesh off the ground in Acknowledgements.",
+      "title": "See how Climbdex and BoardLib helped get 点岩 off the ground in Acknowledgements.",
       "mergedAt": "2026-11-18T18:29:02Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7836"
     },
@@ -704,7 +704,7 @@
     {
       "prNumber": 7824,
       "category": "fixed",
-      "title": "Workouts from your training apps fill up more often: when a grade is thin, Boardsesh picks from the grade next to it, and a V4 block uses both of the board's V4 grades.",
+      "title": "Workouts from your training apps fill up more often: when a grade is thin, 点岩 picks from the grade next to it, and a V4 block uses both of the board's V4 grades.",
       "mergedAt": "2026-11-18T15:45:05Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7824",
       "body": "Adding a training app's workout to a session you're already climbing skips climbs already in your queue. If your own workout is waiting for Start, the rest timer waits too."
@@ -754,7 +754,7 @@
     {
       "prNumber": 7823,
       "category": "fixed",
-      "title": "Resume a partner workout after restarting Boardsesh, with your progress and timer intact.",
+      "title": "Resume a partner workout after restarting 点岩, with your progress and timer intact.",
       "mergedAt": "2026-11-18T14:25:17Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7823",
       "body": "Crew workouts keep your private notes and board name to you."
@@ -769,7 +769,7 @@
     {
       "prNumber": 7776,
       "category": "improved",
-      "title": "Open a workout from your connected training app and climb it in Boardsesh.",
+      "title": "Open a workout from your connected training app and climb it in 点岩.",
       "mergedAt": "2026-11-18T08:35:00Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7776",
       "body": "Keep your connected training app up to date with your logbook."
@@ -1194,7 +1194,7 @@
     {
       "prNumber": 7417,
       "category": "new",
-      "title": "Share previews now carry the Boardsesh icon, and links to the site show the logo again",
+      "title": "Share previews now carry the 点岩 icon, and links to the site show the logo again",
       "mergedAt": "2026-11-11T02:51:13Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7417"
     },
@@ -1231,14 +1231,14 @@
     {
       "prNumber": 7381,
       "category": "fixed",
-      "title": "Fewer failed loads in the app when Boardsesh is busy.",
+      "title": "Fewer failed loads in the app when 点岩 is busy.",
       "mergedAt": "2026-11-10T06:59:23Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7381"
     },
     {
       "prNumber": 7383,
       "category": "new",
-      "title": "Links to Boardsesh pages now show a lit board in chat and social previews",
+      "title": "Links to 点岩 pages now show a lit board in chat and social previews",
       "mergedAt": "2026-11-10T06:58:17Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7383"
     },
@@ -1253,7 +1253,7 @@
     {
       "prNumber": 7362,
       "category": "fixed",
-      "title": "Email verification links now bring you back to Boardsesh instead of a dead page.",
+      "title": "Email verification links now bring you back to 点岩 instead of a dead page.",
       "mergedAt": "2026-11-09T17:23:33Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7362"
     },
@@ -1645,7 +1645,7 @@
     {
       "prNumber": 7199,
       "category": "fixed",
-      "title": "Support Boardsesh stays open when you tap it from Account on iPhone.",
+      "title": "Support 点岩 stays open when you tap it from Account on iPhone.",
       "mergedAt": "2026-11-01T18:13:52Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7199"
     },
@@ -1696,7 +1696,7 @@
     {
       "prNumber": 7172,
       "category": "fixed",
-      "title": "On a US iPhone, Acknowledgements now links straight to the Boardsesh support page",
+      "title": "On a US iPhone, Acknowledgements now links straight to the 点岩 support page",
       "mergedAt": "2026-10-31T08:52:23Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7172"
     },
@@ -1724,7 +1724,7 @@
     {
       "prNumber": 7153,
       "category": "fixed",
-      "title": "Opening Boardsesh for the first time from a shared link no longer crashes after the privacy prompt",
+      "title": "Opening 点岩 for the first time from a shared link no longer crashes after the privacy prompt",
       "mergedAt": "2026-10-31T06:32:00Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7153"
     },
@@ -1764,7 +1764,7 @@
       "title": "On Android, the notification's bulb shows \"Connecting…\" while it looks for your board",
       "mergedAt": "2026-10-30T19:47:02Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7099",
-      "body": "With no saved board, the bulb opens Boardsesh so you can pick your board"
+      "body": "With no saved board, the bulb opens 点岩 so you can pick your board"
     },
     {
       "prNumber": 7143,
@@ -1776,7 +1776,7 @@
     {
       "prNumber": 7123,
       "category": "improved",
-      "title": "Rename your gym's boards and correct their settings from gym management. Boardsesh admins can also find registered boards in one searchable list.",
+      "title": "Rename your gym's boards and correct their settings from gym management. 点岩 admins can also find registered boards in one searchable list.",
       "mergedAt": "2026-10-30T19:39:45Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/7123"
     },
@@ -2223,7 +2223,7 @@
     {
       "prNumber": 6973,
       "category": "new",
-      "title": "Find Boardsesh in Italian on the App Store and Google Play.",
+      "title": "Find 点岩 in Italian on the App Store and Google Play.",
       "mergedAt": "2026-10-28T04:55:34Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6973",
       "body": "Open Wall display from the Climbs menu on iPad."
@@ -2238,7 +2238,7 @@
     {
       "prNumber": 6945,
       "category": "fixed",
-      "title": "Android buttons, switches and filter chips now stay Boardsesh violet whatever your wallpaper colour",
+      "title": "Android buttons, switches and filter chips now stay 点岩 violet whatever your wallpaper colour",
       "mergedAt": "2026-10-27T19:07:30Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6945"
     },
@@ -2274,14 +2274,14 @@
     {
       "prNumber": 6970,
       "category": "new",
-      "title": "Add your gym from the directory and link boards already on Boardsesh.",
+      "title": "Add your gym from the directory and link boards already on 点岩.",
       "mergedAt": "2026-10-27T19:02:27Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6970"
     },
     {
       "prNumber": 6971,
       "category": "new",
-      "title": "Boardsesh now speaks Italian: pick Italiano in Settings › General › Language",
+      "title": "点岩 now speaks Italian: pick Italiano in Settings › General › Language",
       "mergedAt": "2026-10-27T10:28:22Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6971",
       "body": "Phones set to Italian open the app in Italian, including the Lock Screen controls"
@@ -2384,7 +2384,7 @@
     {
       "prNumber": 6900,
       "category": "fixed",
-      "title": "Boardsesh fits the iPhone Duo's closed screen: nothing hides behind the side tab bar.",
+      "title": "点岩 fits the iPhone Duo's closed screen: nothing hides behind the side tab bar.",
       "mergedAt": "2026-10-26T14:31:51Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6900"
     },
@@ -2498,7 +2498,7 @@
     {
       "prNumber": 6843,
       "category": "fixed",
-      "title": "Google sign-in on Android now tells you when Boardsesh is slow to answer, instead of blaming your connection.",
+      "title": "Google sign-in on Android now tells you when 点岩 is slow to answer, instead of blaming your connection.",
       "mergedAt": "2026-10-26T04:33:35Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6843"
     },
@@ -2597,7 +2597,7 @@
     {
       "prNumber": 6841,
       "category": "improved",
-      "title": "The Lock Screen card no longer says your session ended when it just lost signal. It keeps your climb and rest clock and asks you to open Boardsesh to refresh",
+      "title": "The Lock Screen card no longer says your session ended when it just lost signal. It keeps your climb and rest clock and asks you to open 点岩 to refresh",
       "mergedAt": "2026-10-26T04:21:51Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6841"
     },
@@ -2677,7 +2677,7 @@
     {
       "prNumber": 6823,
       "category": "new",
-      "title": "Share Boardsesh with your crew: About now has a QR code they can scan to grab the app",
+      "title": "Share 点岩 with your crew: About now has a QR code they can scan to grab the app",
       "mergedAt": "2026-10-25T17:51:29Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6823"
     },
@@ -2755,7 +2755,7 @@
     {
       "prNumber": 6796,
       "category": "fixed",
-      "title": "Climbs in an older saved queue now show their Boardsesh grade and crowd stats in the player, including the header numbers.",
+      "title": "Climbs in an older saved queue now show their 点岩 grade and crowd stats in the player, including the header numbers.",
       "mergedAt": "2026-10-25T14:02:16Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6796"
     },
@@ -2806,7 +2806,7 @@
     {
       "prNumber": 6795,
       "category": "new",
-      "title": "Print a poster for your Spraywall: a QR code climbers scan to open the wall in Boardsesh. Pick a photo poster, a plain one, or a sheet of four cards.",
+      "title": "Print a poster for your Spraywall: a QR code climbers scan to open the wall in 点岩. Pick a photo poster, a plain one, or a sheet of four cards.",
       "mergedAt": "2026-10-25T13:48:07Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6795"
     },
@@ -3017,7 +3017,7 @@
     {
       "prNumber": 6720,
       "category": "fixed",
-      "title": "Workout previews now pick climbs by the grade you see. With Boardsesh grades on, a V5 block shows V5 climbs, not a mix of V4+ and V5.",
+      "title": "Workout previews now pick climbs by the grade you see. With 点岩 grades on, a V5 block shows V5 climbs, not a mix of V4+ and V5.",
       "mergedAt": "2026-10-24T12:28:44Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6720"
     },
@@ -3187,7 +3187,7 @@
     {
       "prNumber": 6577,
       "category": "fixed",
-      "title": "Boardsesh now asks for Bluetooth when you first look for your board, not at launch.",
+      "title": "点岩 now asks for Bluetooth when you first look for your board, not at launch.",
       "mergedAt": "2026-10-22T01:58:52Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6577"
     },
@@ -3356,7 +3356,7 @@
     {
       "prNumber": 6536,
       "category": "new",
-      "title": "Choose whether Boardsesh opens on Climbs or Home: Settings › General › Open the app on.",
+      "title": "Choose whether 点岩 opens on Climbs or Home: Settings › General › Open the app on.",
       "mergedAt": "2026-10-18T07:46:52Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6536"
     },
@@ -3964,7 +3964,7 @@
     {
       "prNumber": 6300,
       "category": "fixed",
-      "title": "Opening Boardsesh no longer throws you into a blank Safari tab",
+      "title": "Opening 点岩 no longer throws you into a blank Safari tab",
       "mergedAt": "2026-10-10T22:29:50Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6300"
     },
@@ -4022,7 +4022,7 @@
     {
       "prNumber": 6292,
       "category": "improved",
-      "title": "Resume offline downloads after Boardsesh reloads.",
+      "title": "Resume offline downloads after 点岩 reloads.",
       "mergedAt": "2026-10-10T04:50:44Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6292"
     },
@@ -4621,7 +4621,7 @@
     {
       "prNumber": 6069,
       "category": "new",
-      "title": "Using Boardsesh in your phone's browser? There's now a link to get the app from the App Store or Google Play.",
+      "title": "Using 点岩 in your phone's browser? There's now a link to get the app from the App Store or Google Play.",
       "mergedAt": "2026-10-05T03:32:17Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/6069"
     },
@@ -4780,7 +4780,7 @@
     {
       "prNumber": 5909,
       "category": "new",
-      "title": "Save your climbing history to Files or share it straight from Boardsesh.",
+      "title": "Save your climbing history to Files or share it straight from 点岩.",
       "mergedAt": "2026-10-04T11:16:46Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5909"
     },
@@ -4850,7 +4850,7 @@
     {
       "prNumber": 5949,
       "category": "fixed",
-      "title": "Open your crew’s spray-wall links straight in Boardsesh on Android.",
+      "title": "Open your crew’s spray-wall links straight in 点岩 on Android.",
       "mergedAt": "2026-10-03T11:12:59Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5949",
       "body": "Add your spray wall without enabling a feature flag."
@@ -4925,7 +4925,7 @@
     {
       "prNumber": 4094,
       "category": "fixed",
-      "title": "Playlist sync now explains when another Boardsesh account owns a circuit and shows how to recover.",
+      "title": "Playlist sync now explains when another 点岩 account owns a circuit and shows how to recover.",
       "mergedAt": "2026-10-03T05:50:08Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4094"
     },
@@ -4989,7 +4989,7 @@
     {
       "prNumber": 5908,
       "category": "new",
-      "title": "See Boardsesh in action at the top of boardsesh.com: a one-minute tour of lighting climbs, sharing a queue and logging sends.",
+      "title": "See 点岩 in action at the top of boardsesh.com: a one-minute tour of lighting climbs, sharing a queue and logging sends.",
       "mergedAt": "2026-09-30T20:54:58Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5908"
     },
@@ -5023,7 +5023,7 @@
       "title": "Download your climbing history from Settings, across every board.",
       "mergedAt": "2026-09-30T06:26:06Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5893",
-      "body": "Keep a Boardsesh archive or download Aurora JSON where available."
+      "body": "Keep a 点岩 archive or download Aurora JSON where available."
     },
     {
       "prNumber": 5872,
@@ -5218,7 +5218,7 @@
     {
       "prNumber": 5782,
       "category": "fixed",
-      "title": "If Boardsesh updates while you have it open in your browser, the page now reloads itself instead of getting stuck on an error.",
+      "title": "If 点岩 updates while you have it open in your browser, the page now reloads itself instead of getting stuck on an error.",
       "mergedAt": "2026-09-25T21:04:09Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5782"
     },
@@ -5247,7 +5247,7 @@
     {
       "prNumber": 5759,
       "category": "fixed",
-      "title": "The grade filter now matches the Boardsesh grades you see on each climb.",
+      "title": "The grade filter now matches the 点岩 grades you see on each climb.",
       "mergedAt": "2026-09-25T09:13:19Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5759"
     },
@@ -5317,7 +5317,7 @@
     {
       "prNumber": 5684,
       "category": "fixed",
-      "title": "Choose whether PR previews open when Boardsesh starts.",
+      "title": "Choose whether PR previews open when 点岩 starts.",
       "mergedAt": "2026-09-22T10:10:53Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5684"
     },
@@ -5367,7 +5367,7 @@
     {
       "prNumber": 5677,
       "category": "new",
-      "title": "New here? Boardsesh now asks where you climb right after sign-up, then takes you to your board's climbs",
+      "title": "New here? 点岩 now asks where you climb right after sign-up, then takes you to your board's climbs",
       "mergedAt": "2026-09-21T22:04:54Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5677",
       "body": "Pick your gym's board nearby or on the map, set up your home wall, or scan for the board in front of you"
@@ -5383,7 +5383,7 @@
     {
       "prNumber": 5676,
       "category": "fixed",
-      "title": "Bluetooth blocked for Boardsesh? The app now says so and takes you straight to Settings.",
+      "title": "Bluetooth blocked for 点岩? The app now says so and takes you straight to Settings.",
       "mergedAt": "2026-09-21T21:10:32Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5676",
       "body": "No boards in the picker? Tap Scan again instead of starting over.\nAndroid now asks about notifications after your board connects, not before you scan."
@@ -5525,7 +5525,7 @@
     {
       "prNumber": 5596,
       "category": "new",
-      "title": "About now tells you why Boardsesh exists, who builds it and where it's going — instead of repeating the front page back at you.",
+      "title": "About now tells you why 点岩 exists, who builds it and where it's going — instead of repeating the front page back at you.",
       "mergedAt": "2026-09-19T13:30:04Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5596"
     },
@@ -5540,7 +5540,7 @@
     {
       "prNumber": 5597,
       "category": "new",
-      "title": "The home page now tells you how many climbers are actually using Boardsesh — how many people lit a climb on a real board in the last month, and how many climbs that was.",
+      "title": "The home page now tells you how many climbers are actually using 点岩 — how many people lit a climb on a real board in the last month, and how many climbs that was.",
       "mergedAt": "2026-09-19T13:29:44Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5597"
     },
@@ -5620,7 +5620,7 @@
     {
       "prNumber": 5572,
       "category": "new",
-      "title": "Find your next board night from the refreshed Boardsesh website.",
+      "title": "Find your next board night from the refreshed 点岩 website.",
       "mergedAt": "2026-09-19T02:34:41Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5572",
       "body": "Browse gyms on a dark map, spot claimed listings, and see the app before installing.\nPreview boards at your gym and open that same board in the app."
@@ -5708,7 +5708,7 @@
     {
       "prNumber": 5523,
       "category": "new",
-      "title": "The Acknowledgements screen now points at boardsesh.com/support if you want to chip in and keep Boardsesh free.",
+      "title": "The Acknowledgements screen now points at boardsesh.com/support if you want to chip in and keep 点岩 free.",
       "mergedAt": "2026-09-17T07:52:20Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5523"
     },
@@ -5722,7 +5722,7 @@
     {
       "prNumber": 5527,
       "category": "new",
-      "title": "Follow setters you love, even without a Boardsesh account.",
+      "title": "Follow setters you love, even without a 点岩 account.",
       "mergedAt": "2026-09-17T07:09:28Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5527",
       "body": "Find their climbs faster and catch their new problems in your Crew feed.\nTap a setter to climb through their newest problems."
@@ -5730,21 +5730,21 @@
     {
       "prNumber": 5521,
       "category": "new",
-      "title": "Chip in for the server bills: a new support page explains what Boardsesh costs to run and how to help, through GitHub Sponsors or a one-off donation.",
+      "title": "Chip in for the server bills: a new support page explains what 点岩 costs to run and how to help, through GitHub Sponsors or a one-off donation.",
       "mergedAt": "2026-09-16T11:40:11Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5521"
     },
     {
       "prNumber": 5506,
       "category": "improved",
-      "title": "The filter sheet and the Help page now explain why Kilter's app shows more climbs than Boardsesh: it counts each climb once per angle.",
+      "title": "The filter sheet and the Help page now explain why Kilter's app shows more climbs than 点岩: it counts each climb once per angle.",
       "mergedAt": "2026-09-16T11:39:30Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5506"
     },
     {
       "prNumber": 5465,
       "category": "fixed",
-      "title": "MoonBoard climbs now get a Boardsesh grade estimate at every angle,",
+      "title": "MoonBoard climbs now get a 点岩 grade estimate at every angle,",
       "mergedAt": "2026-09-16T11:38:52Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5465",
       "body": "including angles beyond the board's usual 25°/40°.\nFiltering by grade range now works at angles nobody's climbed yet, instead\nof coming back empty."
@@ -5811,14 +5811,14 @@
     {
       "prNumber": 5361,
       "category": "fixed",
-      "title": "Boardsesh is far less likely to crash when iOS puts it to sleep or an update restarts it. If your session ever vanished for no reason, usually right after opening the app or with a board connected over Bluetooth, this is the fix.",
+      "title": "点岩 is far less likely to crash when iOS puts it to sleep or an update restarts it. If your session ever vanished for no reason, usually right after opening the app or with a board connected over Bluetooth, this is the fix.",
       "mergedAt": "2026-09-15T14:05:02Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5361"
     },
     {
       "prNumber": 5467,
       "category": "improved",
-      "title": "The browser app opens far faster the first time, and shows the Boardsesh logo while it loads instead of a black screen.",
+      "title": "The browser app opens far faster the first time, and shows the 点岩 logo while it loads instead of a black screen.",
       "mergedAt": "2026-09-15T03:39:49Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5467"
     },
@@ -5856,7 +5856,7 @@
       "title": "Your gym's other boards now sit right in the wall sheet — tap one and your climbs, grades and queue follow you across the room.",
       "mergedAt": "2026-09-14T12:52:26Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5424",
-      "body": "Queue climbs from both boards at once. When the next one is on the other board, Boardsesh offers to move you instead of skipping it.\nTwo boards at one gym no longer show up under the same name.\nFixed: lit holds could be wrong when your queue mixed boards of different sizes.\nOne-off after this update: the first Bluetooth connect to a board goes through the device picker again, then remembers it as usual."
+      "body": "Queue climbs from both boards at once. When the next one is on the other board, 点岩 offers to move you instead of skipping it.\nTwo boards at one gym no longer show up under the same name.\nFixed: lit holds could be wrong when your queue mixed boards of different sizes.\nOne-off after this update: the first Bluetooth connect to a board goes through the device picker again, then remembers it as usual."
     },
     {
       "prNumber": 5422,
@@ -5926,7 +5926,7 @@
     {
       "prNumber": 5386,
       "category": "new",
-      "title": "Run boulders on the minute: time your rest after every send, and let Boardsesh",
+      "title": "Run boulders on the minute: time your rest after every send, and let 点岩",
       "mergedAt": "2026-09-11T09:27:48Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5386",
       "body": "light the next climb when it's up\nPick your own rest length, pause it, or let the beat run on its own clock\nTurn it on from the Record tab, before a session or during one"
@@ -6584,7 +6584,7 @@
       "title": "Fixed a sign-in error that showed \"HTTP 504\" instead of a readable message, and",
       "mergedAt": "2026-09-02T06:10:42Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/5052",
-      "body": "stopped Boardsesh dropping requests mid-flight when the server restarts — so a\nlog-in that lands during a deploy now goes through instead of failing."
+      "body": "stopped 点岩 dropping requests mid-flight when the server restarts — so a\nlog-in that lands during a deploy now goes through instead of failing."
     },
     {
       "prNumber": 5071,
@@ -6686,7 +6686,7 @@
     {
       "prNumber": 4972,
       "category": "new",
-      "title": "Meet Boardsesh Aura, the new board glow: light that behaves like light — neighbouring holds' glows melt together, colours blend cleanly where they meet, and every climb reads at a glance. It's on for everyone; the old flat glow lives on under Board look → Custom → Glow style.",
+      "title": "Meet 点岩 Aura, the new board glow: light that behaves like light — neighbouring holds' glows melt together, colours blend cleanly where they meet, and every climb reads at a glance. It's on for everyone; the old flat glow lives on under Board look → Custom → Glow style.",
       "mergedAt": "2026-08-31T23:01:49Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4972"
     },
@@ -6701,7 +6701,7 @@
     {
       "prNumber": 4960,
       "category": "new",
-      "title": "Pick how your board looks — Boardsesh, Subtle, High contrast, or the classic markers — with a live preview of each on your own wall.",
+      "title": "Pick how your board looks — 点岩, Subtle, High contrast, or the classic markers — with a live preview of each on your own wall.",
       "mergedAt": "2026-08-31T19:49:04Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4960",
       "body": "Lit holds now glow in their own shape by default. Not for you? Switch back to the classic markers any time under More → Board look.\nBoard look now previews every preset on your board, in your own hold colours."
@@ -6745,7 +6745,7 @@
     {
       "prNumber": 4865,
       "category": "new",
-      "title": "Woods boards now show real hold outlines in the Boardsesh board look — every hold glows its actual shape instead of a plain circle.",
+      "title": "Woods boards now show real hold outlines in the 点岩 board look — every hold glows its actual shape instead of a plain circle.",
       "mergedAt": "2026-08-30T05:05:29Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4865"
     },
@@ -6814,7 +6814,7 @@
     {
       "prNumber": 4851,
       "category": "fixed",
-      "title": "The new Boardsesh board look now works in TestFlight on iPhone and iPad.",
+      "title": "The new 点岩 board look now works in TestFlight on iPhone and iPad.",
       "mergedAt": "2026-08-29T06:19:28Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4851",
       "body": "Long dev QA notes no longer block the Board look controls."
@@ -6918,7 +6918,7 @@
       "title": "Re-linking your Kilter account no longer clones every playlist you already had — your existing lists get linked back up instead of sprouting a stale twin at the top of the list.",
       "mergedAt": "2026-08-25T13:40:11Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4746",
-      "body": "Playlists you've edited in Boardsesh keep your version. Kilter's older copy no longer overwrites them."
+      "body": "Playlists you've edited in 点岩 keep your version. Kilter's older copy no longer overwrites them."
     },
     {
       "prNumber": 3306,
@@ -7073,7 +7073,7 @@
     {
       "prNumber": 4620,
       "category": "fixed",
-      "title": "Sharing a reel into Boardsesh shows the wall for every climb again, so you can spot the right send",
+      "title": "Sharing a reel into 点岩 shows the wall for every climb again, so you can spot the right send",
       "mergedAt": "2026-08-20T22:08:40Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4620",
       "body": "instead of reading down a list of names."
@@ -7155,7 +7155,7 @@
     {
       "prNumber": 4264,
       "category": "fixed",
-      "title": "Signing in with Google or Apple on the web now brings you back to Boardsesh instead of dumping you on a dead localhost page.",
+      "title": "Signing in with Google or Apple on the web now brings you back to 点岩 instead of dumping you on a dead localhost page.",
       "mergedAt": "2026-08-19T11:31:30Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4264"
     },
@@ -7298,7 +7298,7 @@
     {
       "prNumber": 4464,
       "category": "new",
-      "title": "Boardsesh pages are easier to find from search — every board setup and public playlist now tells search engines where to look. Gym and setter pages are wired up and land next.",
+      "title": "点岩 pages are easier to find from search — every board setup and public playlist now tells search engines where to look. Gym and setter pages are wired up and land next.",
       "mergedAt": "2026-08-15T06:42:20Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4464"
     },
@@ -7338,7 +7338,7 @@
       "title": "Keep every climber's sends and sessions together when the same wall was registered more than once",
       "mergedAt": "2026-08-15T04:21:37Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3422",
-      "body": "Saved walls now switch to the surviving board automatically after a merge\nWhen a wall is already on Boardsesh, join the existing board or deliberately create a separate one"
+      "body": "Saved walls now switch to the surviving board automatically after a merge\nWhen a wall is already on 点岩, join the existing board or deliberately create a separate one"
     },
     {
       "prNumber": 4455,
@@ -7455,7 +7455,7 @@
     {
       "prNumber": 4402,
       "category": "fixed",
-      "title": "Log a send while your phone's storage is tied up — mid board download, or right after you clear a board out — and it no longer disappears. Boardsesh retries the save, queues it for the next sync if the storage is still busy, and if it truly can't stash it offline it tells you plainly, in your own language, instead of swallowing the send.",
+      "title": "Log a send while your phone's storage is tied up — mid board download, or right after you clear a board out — and it no longer disappears. 点岩 retries the save, queues it for the next sync if the storage is still busy, and if it truly can't stash it offline it tells you plainly, in your own language, instead of swallowing the send.",
       "mergedAt": "2026-08-14T04:59:49Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4402"
     },
@@ -7491,7 +7491,7 @@
     {
       "prNumber": 3823,
       "category": "new",
-      "title": "Paste a Boardsesh climb link into the app and it opens the climb — the long board URLs the web app hands out now work in the app itself, including localized links and boards like a 12x12 Kilter without a kickboard that previously couldn't be linked at all. Deep links to downloaded boards now open offline too, and a link opened with no signal picks itself up when the connection returns. On the web side, sharing, forking, or switching to that 12x12-without-kickboard now keeps you on the right wall instead of its look-alike.",
+      "title": "Paste a 点岩 climb link into the app and it opens the climb — the long board URLs the web app hands out now work in the app itself, including localized links and boards like a 12x12 Kilter without a kickboard that previously couldn't be linked at all. Deep links to downloaded boards now open offline too, and a link opened with no signal picks itself up when the connection returns. On the web side, sharing, forking, or switching to that 12x12-without-kickboard now keeps you on the right wall instead of its look-alike.",
       "mergedAt": "2026-08-13T10:14:52Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3823"
     },
@@ -7542,28 +7542,28 @@
     {
       "prNumber": 4342,
       "category": "new",
-      "title": "Finish a session at a board you haven't downloaded yet and Boardsesh now offers to keep the whole catalog on your phone — one tap, and every climb is there next time the gym wifi isn't.",
+      "title": "Finish a session at a board you haven't downloaded yet and 点岩 now offers to keep the whole catalog on your phone — one tap, and every climb is there next time the gym wifi isn't.",
       "mergedAt": "2026-08-12T12:03:05Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4342"
     },
     {
       "prNumber": 4339,
       "category": "fixed",
-      "title": "A phone that's out of space no longer burns battery re-drawing board art it can't save — Boardsesh backs off, frees what it can, and keeps the wall photo on screen.",
+      "title": "A phone that's out of space no longer burns battery re-drawing board art it can't save — 点岩 backs off, frees what it can, and keeps the wall photo on screen.",
       "mergedAt": "2026-08-12T11:45:14Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4339"
     },
     {
       "prNumber": 4338,
       "category": "fixed",
-      "title": "Board art no longer piles up during a long session — Boardsesh trims it as you browse instead of only at app start. Removing a downloaded board now clears the art it drew for that board, too.",
+      "title": "Board art no longer piles up during a long session — 点岩 trims it as you browse instead of only at app start. Removing a downloaded board now clears the art it drew for that board, too.",
       "mergedAt": "2026-08-12T11:42:30Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4338"
     },
     {
       "prNumber": 4347,
       "category": "improved",
-      "title": "Kilter and Tension downloads finish much faster — Boardsesh grades now arrive with the catalog instead of being fetched a page at a time. Boards you already downloaded pick them up on the next sync too.",
+      "title": "Kilter and Tension downloads finish much faster — 点岩 grades now arrive with the catalog instead of being fetched a page at a time. Boards you already downloaded pick them up on the next sync too.",
       "mergedAt": "2026-08-12T11:40:40Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4347"
     },
@@ -7619,7 +7619,7 @@
     {
       "prNumber": 4334,
       "category": "fixed",
-      "title": "Manage Storage now shows what the board art and photos on your phone actually take up, with a Clear cached images button for when you need the space back. Boardsesh also stops letting downloaded photos pile up without a ceiling, and cleans up board downloads that got interrupted halfway.",
+      "title": "Manage Storage now shows what the board art and photos on your phone actually take up, with a Clear cached images button for when you need the space back. 点岩 also stops letting downloaded photos pile up without a ceiling, and cleans up board downloads that got interrupted halfway.",
       "mergedAt": "2026-08-12T08:08:48Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4334"
     },
@@ -7780,7 +7780,7 @@
     {
       "prNumber": 4156,
       "category": "fixed",
-      "title": "The lightbulb now spins while Boardsesh writes a climb to your wall, so you know your tap landed.",
+      "title": "The lightbulb now spins while 点岩 writes a climb to your wall, so you know your tap landed.",
       "mergedAt": "2026-08-10T20:47:28Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4156"
     },
@@ -7993,7 +7993,7 @@
     {
       "prNumber": 4178,
       "category": "new",
-      "title": "Boardsesh spricht jetzt Deutsch: the App Store and Play listings, the app, and the iOS permission",
+      "title": "点岩 spricht jetzt Deutsch: the App Store and Play listings, the app, and the iOS permission",
       "mergedAt": "2026-08-03T03:15:40Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4178",
       "body": "prompts all read in German now."
@@ -8001,7 +8001,7 @@
     {
       "prNumber": 4177,
       "category": "new",
-      "title": "Boardsesh spricht Deutsch: the whole app is now translated into German.",
+      "title": "点岩 spricht Deutsch: the whole app is now translated into German.",
       "mergedAt": "2026-08-03T01:46:29Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4177"
     },
@@ -8114,7 +8114,7 @@
     {
       "prNumber": 4083,
       "category": "fixed",
-      "title": "Keep climbing from your downloaded boards when you open Boardsesh without a connection.",
+      "title": "Keep climbing from your downloaded boards when you open 点岩 without a connection.",
       "mergedAt": "2026-08-01T00:44:12Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4083"
     },
@@ -8159,7 +8159,7 @@
     {
       "prNumber": 4070,
       "category": "fixed",
-      "title": "Boardsesh no longer creates phantom stat rows for angles nobody's climbed on Kilter — the bogus grade-0 and impossible sub-one-star entries some climbs picked up from empty upstream data stop appearing.",
+      "title": "点岩 no longer creates phantom stat rows for angles nobody's climbed on Kilter — the bogus grade-0 and impossible sub-one-star entries some climbs picked up from empty upstream data stop appearing.",
       "mergedAt": "2026-07-31T23:04:52Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/4070",
       "body": "Closes #3522"
@@ -8354,7 +8354,7 @@
     {
       "prNumber": 3980,
       "category": "fixed",
-      "title": "Boardsesh now tells you why the board picker is empty on Android instead of blaming your board — if Android is hiding Bluetooth results until Location is allowed, you get a one-tap way to fix it.",
+      "title": "点岩 now tells you why the board picker is empty on Android instead of blaming your board — if Android is hiding Bluetooth results until Location is allowed, you get a one-tap way to fix it.",
       "mergedAt": "2026-07-31T01:41:00Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3980"
     },
@@ -8452,7 +8452,7 @@
     {
       "prNumber": 3968,
       "category": "fixed",
-      "title": "Sign in with Apple or Google from Boardsesh in your browser, with failed or cancelled attempts returning you to the app so you can try again.",
+      "title": "Sign in with Apple or Google from 点岩 in your browser, with failed or cancelled attempts returning you to the app so you can try again.",
       "mergedAt": "2026-07-27T11:32:25Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3968"
     },
@@ -8475,7 +8475,7 @@
     {
       "prNumber": 3960,
       "category": "fixed",
-      "title": "Your logbook keeps syncing even when one old ascent is broken beyond repair — Boardsesh sets that one aside and carries on instead of quietly freezing every send, attempt and circuit behind it.",
+      "title": "Your logbook keeps syncing even when one old ascent is broken beyond repair — 点岩 sets that one aside and carries on instead of quietly freezing every send, attempt and circuit behind it.",
       "mergedAt": "2026-07-26T22:57:07Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3960"
     },
@@ -8492,7 +8492,7 @@
       "title": "Your playlists are yours. If someone else connects the same board account, their sync can no longer rename, empty, or delete the circuits you've synced — and if two accounts are already tangled together, neither can overwrite the other.",
       "mergedAt": "2026-07-26T22:55:39Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3931",
-      "body": "When your circuits can't sync because another Boardsesh account is connected to the same board login, the board card says so in your language, instead of leaving you with an empty playlist list. It reads as a heads-up, not a broken account — your sends and ratings are still coming through."
+      "body": "When your circuits can't sync because another 点岩 account is connected to the same board login, the board card says so in your language, instead of leaving you with an empty playlist list. It reads as a heads-up, not a broken account — your sends and ratings are still coming through."
     },
     {
       "prNumber": 3932,
@@ -8787,7 +8787,7 @@
     {
       "prNumber": 3872,
       "category": "fixed",
-      "title": "Logbook sync no longer gets stuck for good when one old attempt has a broken date — Boardsesh skips that one attempt and keeps syncing the rest of your sends.",
+      "title": "Logbook sync no longer gets stuck for good when one old attempt has a broken date — 点岩 skips that one attempt and keeps syncing the rest of your sends.",
       "mergedAt": "2026-07-24T21:56:15Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3872",
       "body": "Fixes #3520"
@@ -8896,7 +8896,7 @@
     {
       "prNumber": 3822,
       "category": "new",
-      "title": "Still on the old Boardsesh app? It now points you straight at the rebuilt one — your logbook, sessions, and crew come with you.",
+      "title": "Still on the old 点岩 app? It now points you straight at the rebuilt one — your logbook, sessions, and crew come with you.",
       "mergedAt": "2026-07-21T07:51:01Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3822"
     },
@@ -8926,7 +8926,7 @@
     {
       "prNumber": 3813,
       "category": "improved",
-      "title": "The app shows the Boardsesh splash right away on the web instead of a blank white screen while it signs you in.",
+      "title": "The app shows the 点岩 splash right away on the web instead of a blank white screen while it signs you in.",
       "mergedAt": "2026-07-20T10:22:58Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3813"
     },
@@ -8976,7 +8976,7 @@
     {
       "prNumber": 3775,
       "category": "new",
-      "title": "Boardsesh now runs in your browser: the same app you use on your phone — queue, play view, board LEDs over Web Bluetooth, offline thumbnails — at boardsesh.com/app, rolling out gradually. If anything feels off, add `?classic=1` to any link to hop back to the classic site.",
+      "title": "点岩 now runs in your browser: the same app you use on your phone — queue, play view, board LEDs over Web Bluetooth, offline thumbnails — at boardsesh.com/app, rolling out gradually. If anything feels off, add `?classic=1` to any link to hop back to the classic site.",
       "mergedAt": "2026-07-19T23:26:37Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3775"
     },
@@ -9020,7 +9020,7 @@
     {
       "prNumber": 3734,
       "category": "new",
-      "title": "Signing in is smoother: your password manager can finally autofill Boardsesh, and login errors show up right in the form instead of a vanishing popup.",
+      "title": "Signing in is smoother: your password manager can finally autofill 点岩, and login errors show up right in the form instead of a vanishing popup.",
       "mergedAt": "2026-07-17T03:34:24Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3734"
     },
@@ -9142,7 +9142,7 @@
     {
       "prNumber": 3701,
       "category": "new",
-      "title": "Adding your gym? We'll show you if it's already on Boardsesh so you can claim it instead of starting from scratch.",
+      "title": "Adding your gym? We'll show you if it's already on 点岩 so you can claim it instead of starting from scratch.",
       "mergedAt": "2026-07-16T22:57:41Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3701",
       "body": "The gym form now has a map — drop a pin or search an address so your crew can find the wall."
@@ -9229,7 +9229,7 @@
     {
       "prNumber": 3711,
       "category": "new",
-      "title": "Refreshed Boardsesh's look on the web to match the app — new icon everywhere: browser tab, home screen install, and the header.",
+      "title": "Refreshed 点岩's look on the web to match the app — new icon everywhere: browser tab, home screen install, and the header.",
       "mergedAt": "2026-07-16T21:14:54Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3711",
       "body": "Claude-Session: https://claude.ai/code/session_018jnud1ULod9FZ2BfTgFiih"
@@ -9339,7 +9339,7 @@
     {
       "prNumber": 3678,
       "category": "new",
-      "title": "Boardsesh on the web gets a fresh look — the same violet **Velvet Send** style as the app, in light and dark.",
+      "title": "点岩 on the web gets a fresh look — the same violet **Velvet Send** style as the app, in light and dark.",
       "mergedAt": "2026-07-16T10:43:30Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3678",
       "body": "Keyboard climbers get visible focus rings everywhere.\nYour profile card's grade spread shows as a colourful donut instead of a flat bar."
@@ -9391,7 +9391,7 @@
     {
       "prNumber": 3656,
       "category": "new",
-      "title": "Your gym's wall screen can now show a scannable code on every board — climbers scan it to get Boardsesh, and their sends light up the screen.",
+      "title": "Your gym's wall screen can now show a scannable code on every board — climbers scan it to get 点岩, and their sends light up the screen.",
       "mergedAt": "2026-07-16T06:29:17Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3656"
     },
@@ -9414,7 +9414,7 @@
     {
       "prNumber": 3636,
       "category": "new",
-      "title": "Gyms can now embed a live board view and a gym leaderboard straight into their own website — paste one iframe snippet and visitors see what's lit on the wall and who's been sending, powered by Boardsesh.",
+      "title": "Gyms can now embed a live board view and a gym leaderboard straight into their own website — paste one iframe snippet and visitors see what's lit on the wall and who's been sending, powered by 点岩.",
       "mergedAt": "2026-07-16T05:38:44Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3636"
     },
@@ -9500,7 +9500,7 @@
     {
       "prNumber": 3592,
       "category": "new",
-      "title": "See how hard a climb looks from its holds — every Boardsesh grade now shows a second estimate computed purely from a climb's hold layout, right next to the community grade, so you can compare the two.",
+      "title": "See how hard a climb looks from its holds — every 点岩 grade now shows a second estimate computed purely from a climb's hold layout, right next to the community grade, so you can compare the two.",
       "mergedAt": "2026-07-09T14:00:48Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3592"
     },
@@ -9542,17 +9542,17 @@
     {
       "prNumber": 3571,
       "category": "improved",
-      "title": "Import your MoonBoard CSV logbook into Boardsesh from connected apps, with sends, flashes, attempts, projects, and fails matched at 40 degrees.",
+      "title": "Import your MoonBoard CSV logbook into 点岩 from connected apps, with sends, flashes, attempts, projects, and fails matched at 40 degrees.",
       "mergedAt": "2026-07-09T00:18:03Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3571"
     },
     {
       "prNumber": 3565,
       "category": "new",
-      "title": "Turn on \"Show Boardsesh grades\" in Settings to see every climb on one cross-board grade, built from real sends across every board.",
+      "title": "Turn on \"Show 点岩 grades\" in Settings to see every climb on one cross-board grade, built from real sends across every board.",
       "mergedAt": "2026-07-09T00:15:35Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3565",
-      "body": "The Boardsesh grade section in the play drawer now shows the grade at a glance when collapsed, how confident it is, and how it shifts by wall angle.\nLogged a send without grading it? We'll show the Boardsesh grade — your own grade always stays put when you set one."
+      "body": "The 点岩 grade section in the play drawer now shows the grade at a glance when collapsed, how confident it is, and how it shifts by wall angle.\nLogged a send without grading it? We'll show the 点岩 grade — your own grade always stays put when you set one."
     },
     {
       "prNumber": 3570,
@@ -9574,12 +9574,12 @@
       "title": "Your Kilter logbook syncs again — connections that quietly stopped updating now recover on their own, and when something breaks it's recorded instead of pretending everything's fine",
       "mergedAt": "2026-07-08T10:49:45Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3557",
-      "body": "Linking a board account that's already connected to another Boardsesh member now warns you clearly instead of silently sending your ticks to their logbook\nOld Kilter connections from before the new sign-in now say \"reconnect to sync\" instead of a confusing network error"
+      "body": "Linking a board account that's already connected to another 点岩 member now warns you clearly instead of silently sending your ticks to their logbook\nOld Kilter connections from before the new sign-in now say \"reconnect to sync\" instead of a confusing network error"
     },
     {
       "prNumber": 3556,
       "category": "new",
-      "title": "Your star ratings finally move the needle — rate a climb in Boardsesh and the stars everyone sees shift with it",
+      "title": "Your star ratings finally move the needle — rate a climb in 点岩 and the stars everyone sees shift with it",
       "mergedAt": "2026-07-08T10:28:12Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3556",
       "body": "Climbs nobody rated before show stars as soon as someone in your crew rates them\nTicks synced from Kilter now show the stars you gave the climb over there"
@@ -9590,7 +9590,7 @@
       "title": "Your logbook stops double-counting: if you linked a Kilter or Aurora account, the same send used to show up twice — sometimes hours off. Every send now lands on one tick at the real moment you climbed it",
       "mergedAt": "2026-07-08T09:43:23Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3555",
-      "body": "Sends you delete in the Kilter app disappear here too, and they stop being re-pushed\nEdits you make in Boardsesh survive the next sync instead of being stomped"
+      "body": "Sends you delete in the Kilter app disappear here too, and they stop being re-pushed\nEdits you make in 点岩 survive the next sync instead of being stomped"
     },
     {
       "prNumber": 3553,
@@ -9598,7 +9598,7 @@
       "title": "Thousands of climbs that had quietly vanished from search are back — including 837 live Kilter climbs and 9,230 climbs hidden from set-filtered searches",
       "mergedAt": "2026-07-08T09:17:46Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3553",
-      "body": "When a board maker pulls or unpublishes a climb, it now disappears from Boardsesh too\nDuplicate MoonBoard problems and stray import copies are merged into one entry, so ticks and stars land on the real climb"
+      "body": "When a board maker pulls or unpublishes a climb, it now disappears from 点岩 too\nDuplicate MoonBoard problems and stray import copies are merged into one entry, so ticks and stars land on the real climb"
     },
     {
       "prNumber": 3563,
@@ -9613,7 +9613,7 @@
       "title": "Ascent counts are honest again: if you synced your Kilter or Tension logbook, your sends were being counted on top of the numbers already in the board's own history — climbs looked more repeated than they are",
       "mergedAt": "2026-07-07T23:39:14Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3549",
-      "body": "Sends you log in Boardsesh still bump the tally instantly\nFirst-ascent credits on Kilter, Tension, and MoonBoard problems now come from the board itself, not whoever logged them first in Boardsesh"
+      "body": "Sends you log in 点岩 still bump the tally instantly\nFirst-ascent credits on Kilter, Tension, and MoonBoard problems now come from the board itself, not whoever logged them first in 点岩"
     },
     {
       "prNumber": 3547,
@@ -9626,7 +9626,7 @@
     {
       "prNumber": 3548,
       "category": "fixed",
-      "title": "The Boardsesh grade now stays consistent across angles — the same climb can't be graded easier at a steeper angle (fixes inversions like The Enchiridion reading harder at 30° than 35°)",
+      "title": "The 点岩 grade now stays consistent across angles — the same climb can't be graded easier at a steeper angle (fixes inversions like The Enchiridion reading harder at 30° than 35°)",
       "mergedAt": "2026-07-07T21:25:26Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3548"
     },
@@ -9640,10 +9640,10 @@
     {
       "prNumber": 3517,
       "category": "new",
-      "title": "See how hard a climb really is: a new Boardsesh grade in the play drawer, built from every logged send — with a confidence level, and comparable across Kilter and Tension",
+      "title": "See how hard a climb really is: a new 点岩 grade in the play drawer, built from every logged send — with a confidence level, and comparable across Kilter and Tension",
       "mergedAt": "2026-07-07T20:08:13Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3517",
-      "body": "Sandbagged at 25°? The Boardsesh grade accounts for the angle you're actually climbing at\nMoonBoard crew: log your Moon sends on Boardsesh to help unlock standardized Moon grades"
+      "body": "Sandbagged at 25°? The 点岩 grade accounts for the angle you're actually climbing at\nMoonBoard crew: log your Moon sends on 点岩 to help unlock standardized Moon grades"
     },
     {
       "prNumber": 3514,
@@ -9683,7 +9683,7 @@
     {
       "prNumber": 3510,
       "category": "new",
-      "title": "Boardsesh frees up memory as soon as you switch away from the app on Android",
+      "title": "点岩 frees up memory as soon as you switch away from the app on Android",
       "mergedAt": "2026-07-07T09:06:43Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3510"
     },
@@ -9814,7 +9814,7 @@
     {
       "prNumber": 3454,
       "category": "fixed",
-      "title": "Queued climbs from a different board no longer flash your wall dark — Boardsesh skips them, tells you, and lights the next climb that fits your setup",
+      "title": "Queued climbs from a different board no longer flash your wall dark — 点岩 skips them, tells you, and lights the next climb that fits your setup",
       "mergedAt": "2026-07-04T08:47:05Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3454",
       "body": "In a party session, a mate on a different wall can no longer knock your whole crew's queue off the current climb"
@@ -10067,7 +10067,7 @@
     {
       "prNumber": 3333,
       "category": "new",
-      "title": "MoonBoard climbers can now request their data and kick off getting it into Boardsesh",
+      "title": "MoonBoard climbers can now request their data and kick off getting it into 点岩",
       "mergedAt": "2026-06-30T22:37:02Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3333"
     },
@@ -10375,7 +10375,7 @@
     {
       "prNumber": 3170,
       "category": "new",
-      "title": "Connect your Kilter account with your username and password to pull your sends, attempts, ratings, and circuits into Boardsesh.",
+      "title": "Connect your Kilter account with your username and password to pull your sends, attempts, ratings, and circuits into 点岩.",
       "mergedAt": "2026-06-26T22:11:43Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3170",
       "body": "Used the old Kilter app built by Aurora? Import a JSON export or request your data from the new \"Kilter (Aurora)\" card."
@@ -10483,7 +10483,7 @@
     {
       "prNumber": 3151,
       "category": "new",
-      "title": "The full MoonBoard 2024 catalog is now on Boardsesh — every problem shows its style (footless, footless + kickboard, no-kickboard) as a tag.",
+      "title": "The full MoonBoard 2024 catalog is now on 点岩 — every problem shows its style (footless, footless + kickboard, no-kickboard) as a tag.",
       "mergedAt": "2026-06-25T03:19:31Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3151"
     },
@@ -10519,7 +10519,7 @@
     {
       "prNumber": 3117,
       "category": "new",
-      "title": "Bring your Instagram climbing beta into Boardsesh. On your Instagram profile, run the quick scan, paste it into Import Beta, and Boardsesh shows which of your filmed climbs aren't linked yet. Attach the missing ones in a couple of taps and your videos show up as beta on those climbs for the whole crew. Works with Kilter and Tension.",
+      "title": "Bring your Instagram climbing beta into 点岩. On your Instagram profile, run the quick scan, paste it into Import Beta, and 点岩 shows which of your filmed climbs aren't linked yet. Attach the missing ones in a couple of taps and your videos show up as beta on those climbs for the whole crew. Works with Kilter and Tension.",
       "mergedAt": "2026-06-23T15:57:31Z",
       "prUrl": "https://github.com/boardsesh/boardsesh/pull/3117"
     },

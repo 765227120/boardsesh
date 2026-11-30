@@ -2,7 +2,7 @@
   "create": {
     "action": "Créer une salle",
     "title": "Ajoute ta salle",
-    "description": "Ajoute ta salle sur la carte, puis associe les boards déjà présentes sur Boardsesh.",
+    "description": "Ajoute ta salle sur la carte, puis associe les boards déjà présentes sur 点岩.",
     "details": "Informations sur la salle",
     "boards": "Boards existantes",
     "continue": "Enregistrer et choisir les boards",
@@ -41,7 +41,7 @@
     }
   },
   "breadcrumb": {
-    "home": "Boardsesh",
+    "home": "点岩",
     "gyms": "Salles"
   },
   "directory": {
@@ -53,21 +53,21 @@
     },
     "kilter": {
       "h1": "Salles avec une board Kilter",
-      "lead_one": "{{formattedCount}} salle sur Boardsesh a une board Kilter au mur. La fiche indique l'angle auquel elle est réglée, pour voir si elle colle à ton projet.",
-      "lead_other": "{{formattedCount}} salles sur Boardsesh ont une board Kilter au mur. Chaque fiche indique l'angle auquel elle est réglée, pour trouver celle qui colle à ton projet.",
-      "detail": "Ce sont les grimpeurs qui référencent ces salles, et Boardsesh n'est lié à aucun fabricant de boards. Tu gères l'un de ces murs ? Revendique la fiche et garde les infos à jour."
+      "lead_one": "{{formattedCount}} salle sur 点岩 a une board Kilter au mur. La fiche indique l'angle auquel elle est réglée, pour voir si elle colle à ton projet.",
+      "lead_other": "{{formattedCount}} salles sur 点岩 ont une board Kilter au mur. Chaque fiche indique l'angle auquel elle est réglée, pour trouver celle qui colle à ton projet.",
+      "detail": "Ce sont les grimpeurs qui référencent ces salles, et 点岩 n'est lié à aucun fabricant de boards. Tu gères l'un de ces murs ? Revendique la fiche et garde les infos à jour."
     },
     "moonboard": {
       "h1": "Salles avec un MoonBoard",
-      "lead_one": "{{formattedCount}} salle sur Boardsesh a un MoonBoard au mur. La fiche indique l'angle auquel il est réglé, pour voir s'il colle à ton projet.",
-      "lead_other": "{{formattedCount}} salles sur Boardsesh ont un MoonBoard au mur. Chaque fiche indique l'angle auquel il est réglé, pour trouver celle qui colle à ton projet.",
-      "detail": "Ce sont les grimpeurs qui référencent ces salles, et Boardsesh n'est lié à aucun fabricant de boards. Tu gères l'un de ces murs ? Revendique la fiche et garde les infos à jour."
+      "lead_one": "{{formattedCount}} salle sur 点岩 a un MoonBoard au mur. La fiche indique l'angle auquel il est réglé, pour voir s'il colle à ton projet.",
+      "lead_other": "{{formattedCount}} salles sur 点岩 ont un MoonBoard au mur. Chaque fiche indique l'angle auquel il est réglé, pour trouver celle qui colle à ton projet.",
+      "detail": "Ce sont les grimpeurs qui référencent ces salles, et 点岩 n'est lié à aucun fabricant de boards. Tu gères l'un de ces murs ? Revendique la fiche et garde les infos à jour."
     },
     "tension": {
       "h1": "Salles avec une board Tension",
-      "lead_one": "{{formattedCount}} salle sur Boardsesh a une board Tension au mur. La fiche indique l'angle auquel elle est réglée, pour voir si elle colle à ton projet.",
-      "lead_other": "{{formattedCount}} salles sur Boardsesh ont une board Tension au mur. Chaque fiche indique l'angle auquel elle est réglée, pour trouver celle qui colle à ton projet.",
-      "detail": "Ce sont les grimpeurs qui référencent ces salles, et Boardsesh n'est lié à aucun fabricant de boards. Tu gères l'un de ces murs ? Revendique la fiche et garde les infos à jour."
+      "lead_one": "{{formattedCount}} salle sur 点岩 a une board Tension au mur. La fiche indique l'angle auquel elle est réglée, pour voir si elle colle à ton projet.",
+      "lead_other": "{{formattedCount}} salles sur 点岩 ont une board Tension au mur. Chaque fiche indique l'angle auquel elle est réglée, pour trouver celle qui colle à ton projet.",
+      "detail": "Ce sont les grimpeurs qui référencent ces salles, et 点岩 n'est lié à aucun fabricant de boards. Tu gères l'un de ces murs ? Revendique la fiche et garde les infos à jour."
     },
     "source": "Les fiches proviennent de données publiques de localisation des boards et des grimpeurs."
   },
@@ -110,7 +110,7 @@
     "title": "On n'arrive pas à charger la liste des salles pour le moment",
     "body": "Quelque chose cloche de notre côté. Attends une minute et recharge, ou va directement sur la fiche d'une salle que tu connais.",
     "retry": "Recharge la liste",
-    "home": "Retour à Boardsesh"
+    "home": "Retour à 点岩"
   },
   "card": {
     "claimed": "Gérée par la salle",
@@ -168,7 +168,7 @@
   },
   "links": {
     "heading": "D'autres façons de parcourir",
-    "all": "Toutes les salles sur Boardsesh",
+    "all": "Toutes les salles sur 点岩",
     "kilter": "Salles avec une board Kilter",
     "moonboard": "Salles avec un MoonBoard",
     "tension": "Salles avec une board Tension"

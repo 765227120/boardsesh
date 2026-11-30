@@ -10,7 +10,7 @@
     },
     "order": {
       "title": "Progetto di costruzione {{licenceId}}",
-      "description": "Stato e download di un pacchetto di costruzione Boardsesh."
+      "description": "Stato e download di un pacchetto di costruzione 点岩."
     }
   },
   "hero": {
@@ -28,7 +28,7 @@
       "bomLabel": "Distinta di taglio",
       "licenceLabel": "La tua licenza"
     },
-    "trademarkNote": "Boardsesh non è affiliata ad Aurora Climbing, Kilter o ad alcun produttore di pannelli. Questi progetti servono a costruire una parete compatibile con prese e LED acquistati separatamente.",
+    "trademarkNote": "点岩 non è affiliata ad Aurora Climbing, Kilter o ad alcun produttore di pannelli. Questi progetti servono a costruire una parete compatibile con prese e LED acquistati separatamente.",
     "cta": "Configura la tua parete"
   },
   "tiers": {

@@ -2,16 +2,16 @@
   "metadata": {
     "library": {
       "title": "Playlist di blocchi per Kilter, Tension e MoonBoard",
-      "description": "Playlist pubbliche create dai climber, più raccolte che Boardsesh ricostruisce ogni notte. Aprine una nell'app e scalala."
+      "description": "Playlist pubbliche create dai climber, più raccolte che 点岩 ricostruisce ogni notte. Aprine una nell'app e scalala."
     },
     "detail": {
       "fallbackTitle": "Playlist",
-      "fallbackDescription": "Guarda i blocchi di questa playlist su Boardsesh.",
+      "fallbackDescription": "Guarda i blocchi di questa playlist su 点岩.",
       "privateTitle": "Playlist privata",
       "privateDescription": "Questa playlist è privata.",
-      "generatedDescription_one": "{{count}} blocco {{board}} in {{name}}. Apri la playlist in Boardsesh e scalalo.",
-      "generatedDescription_other": "{{count}} blocchi {{board}} in {{name}}. Apri la playlist in Boardsesh e scalali.",
-      "ogAlt": "La playlist {{name}} su Boardsesh",
+      "generatedDescription_one": "{{count}} blocco {{board}} in {{name}}. Apri la playlist in 点岩 e scalalo.",
+      "generatedDescription_other": "{{count}} blocchi {{board}} in {{name}}. Apri la playlist in 点岩 e scalali.",
+      "ogAlt": "La playlist {{name}} su 点岩",
       "ogTitle": "{{name}} · Lista {{board}}",
       "ogTitleWithBand": "{{name}} · Lista {{board}} {{band}}",
       "ogDescriptionRange_one": "{{count}} blocco {{board}} dal {{low}} al {{high}}. Provalo.",
@@ -201,7 +201,7 @@
       "public": "Pubblica",
       "private": "Privata"
     },
-    "shareText": "Guarda questa playlist di blocchi su Boardsesh",
+    "shareText": "Guarda questa playlist di blocchi su 点岩",
     "shareFallbackTitle": "Playlist",
     "shareSuccess": "Link copiato negli appunti!",
     "shareError": "Condivisione non riuscita",

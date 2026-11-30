@@ -421,7 +421,7 @@ async function revokeOwnedNextAuthCookie(
         signal: createTimeoutSignal(15_000),
       });
     } catch (error) {
-      throw new Error('Could not reach Boardsesh to sign out', { cause: error });
+      throw new Error('Could not reach 点岩 to sign out', { cause: error });
     }
     if (!isAuthCredentialGenerationCurrent(isolatedGeneration)) return 'superseded';
     if (response.status === 409) {

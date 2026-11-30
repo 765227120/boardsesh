@@ -1,4 +1,4 @@
-// Pure view-model builders for the play drawer's "Boardsesh grade" section.
+// Pure view-model builders for the play drawer's "点岩 grade" section.
 //
 // The section leads with the CROSS-BOARD CORRECTION: what this board's crowd
 // calls a climb (its community grade at the current angle) versus what it climbs

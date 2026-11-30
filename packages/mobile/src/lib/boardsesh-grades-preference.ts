@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useSyncExternalStore } from 'react';
 import { getPreference, setPreference } from './preference-store';
 
-// Whether to render the data-science "Boardsesh grade" in place of the legacy
+// Whether to render the data-science "点岩 grade" in place of the legacy
 // Aurora-set grade across the app (play drawer, climb lists, logbook). Opt-in:
 // the default is OFF, so grades look unchanged until a climber turns it on
 // from More → Display. Gated behind the `boardsesh-grade` PostHog flag on top

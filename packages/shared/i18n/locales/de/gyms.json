@@ -2,7 +2,7 @@
   "create": {
     "action": "Halle erstellen",
     "title": "Füge deine Halle hinzu",
-    "description": "Trage deine Halle auf der Karte ein und verknüpfe die Boards, die bereits auf Boardsesh stehen.",
+    "description": "Trage deine Halle auf der Karte ein und verknüpfe die Boards, die bereits auf 点岩 stehen.",
     "details": "Angaben zur Halle",
     "boards": "Vorhandene Boards",
     "continue": "Speichern und Boards auswählen",
@@ -41,7 +41,7 @@
     }
   },
   "breadcrumb": {
-    "home": "Boardsesh",
+    "home": "点岩",
     "gyms": "Hallen"
   },
   "directory": {
@@ -53,21 +53,21 @@
     },
     "kilter": {
       "h1": "Hallen mit einem Kilter Board",
-      "lead_one": "{{formattedCount}} Halle auf Boardsesh hat ein Kilter Board an der Wand. Der Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du siehst, ob es zu deinem Projekt passt.",
-      "lead_other": "{{formattedCount}} Hallen auf Boardsesh haben ein Kilter Board an der Wand. Jeder Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du die Halle findest, die zu deinem Projekt passt.",
-      "detail": "Diese Hallen tragen Kletterer*innen selbst ein, und Boardsesh gehört zu keinem Board-Hersteller. Betreibst du eine dieser Wände? Übernimm den Eintrag und halt die Angaben aktuell."
+      "lead_one": "{{formattedCount}} Halle auf 点岩 hat ein Kilter Board an der Wand. Der Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du siehst, ob es zu deinem Projekt passt.",
+      "lead_other": "{{formattedCount}} Hallen auf 点岩 haben ein Kilter Board an der Wand. Jeder Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du die Halle findest, die zu deinem Projekt passt.",
+      "detail": "Diese Hallen tragen Kletterer*innen selbst ein, und 点岩 gehört zu keinem Board-Hersteller. Betreibst du eine dieser Wände? Übernimm den Eintrag und halt die Angaben aktuell."
     },
     "moonboard": {
       "h1": "Hallen mit einem MoonBoard",
-      "lead_one": "{{formattedCount}} Halle auf Boardsesh hat ein MoonBoard an der Wand. Der Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du siehst, ob es zu deinem Projekt passt.",
-      "lead_other": "{{formattedCount}} Hallen auf Boardsesh haben ein MoonBoard an der Wand. Jeder Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du die Halle findest, die zu deinem Projekt passt.",
-      "detail": "Diese Hallen tragen Kletterer*innen selbst ein, und Boardsesh gehört zu keinem Board-Hersteller. Betreibst du eine dieser Wände? Übernimm den Eintrag und halt die Angaben aktuell."
+      "lead_one": "{{formattedCount}} Halle auf 点岩 hat ein MoonBoard an der Wand. Der Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du siehst, ob es zu deinem Projekt passt.",
+      "lead_other": "{{formattedCount}} Hallen auf 点岩 haben ein MoonBoard an der Wand. Jeder Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du die Halle findest, die zu deinem Projekt passt.",
+      "detail": "Diese Hallen tragen Kletterer*innen selbst ein, und 点岩 gehört zu keinem Board-Hersteller. Betreibst du eine dieser Wände? Übernimm den Eintrag und halt die Angaben aktuell."
     },
     "tension": {
       "h1": "Hallen mit einem Tension Board",
-      "lead_one": "{{formattedCount}} Halle auf Boardsesh hat ein Tension Board an der Wand. Der Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du siehst, ob es zu deinem Projekt passt.",
-      "lead_other": "{{formattedCount}} Hallen auf Boardsesh haben ein Tension Board an der Wand. Jeder Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du die Halle findest, die zu deinem Projekt passt.",
-      "detail": "Diese Hallen tragen Kletterer*innen selbst ein, und Boardsesh gehört zu keinem Board-Hersteller. Betreibst du eine dieser Wände? Übernimm den Eintrag und halt die Angaben aktuell."
+      "lead_one": "{{formattedCount}} Halle auf 点岩 hat ein Tension Board an der Wand. Der Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du siehst, ob es zu deinem Projekt passt.",
+      "lead_other": "{{formattedCount}} Hallen auf 点岩 haben ein Tension Board an der Wand. Jeder Eintrag zeigt den Winkel, auf den es eingestellt ist, damit du die Halle findest, die zu deinem Projekt passt.",
+      "detail": "Diese Hallen tragen Kletterer*innen selbst ein, und 点岩 gehört zu keinem Board-Hersteller. Betreibst du eine dieser Wände? Übernimm den Eintrag und halt die Angaben aktuell."
     },
     "source": "Einträge stammen aus öffentlichen Board-Standortdaten und von Kletternden."
   },
@@ -110,7 +110,7 @@
     "title": "Wir kommen gerade nicht an die Hallenliste ran",
     "body": "Bei uns hakt gerade was. Warte kurz und lad neu, oder geh direkt auf die Seite einer Halle, die du schon kennst.",
     "retry": "Liste neu laden",
-    "home": "Zurück zu Boardsesh"
+    "home": "Zurück zu 点岩"
   },
   "card": {
     "claimed": "Von der Halle betreut",
@@ -168,7 +168,7 @@
   },
   "links": {
     "heading": "Weiter stöbern",
-    "all": "Alle Hallen auf Boardsesh",
+    "all": "Alle Hallen auf 点岩",
     "kilter": "Hallen mit einem Kilter Board",
     "moonboard": "Hallen mit einem MoonBoard",
     "tension": "Hallen mit einem Tension Board"

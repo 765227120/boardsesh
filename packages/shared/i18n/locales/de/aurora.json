@@ -6,14 +6,14 @@
     }
   },
   "migration": {
-    "title": "Dein Routenbuch in Boardsesh übernehmen",
+    "title": "Dein Routenbuch in 点岩 übernehmen",
     "lead": "Du kannst deine Begehungen von Kilter und Tension mitnehmen. Wähle den passenden Weg, je nachdem, wo dein Routenbuch gespeichert ist.",
     "account": {
       "title": "Du hast ein Kilter- oder Tension-Konto",
       "step1": "Lade die kostenlose App herunter und melde dich an.",
       "step2": "Tipp auf deinen Avatar, dann auf Einstellungen, dann auf Verbundene Apps.",
       "step3": "Tipp auf Bei Kilter anmelden oder auf Verknüpfen bei der Tension-Karte.",
-      "sync": "Nach dem Verknüpfen prüft Boardsesh im Hintergrund auf neue Begehungen. Die Wartezeit variiert. Importe laufen nur zu Boardsesh; deine Einträge hier gehen nicht zurück an deren Apps.",
+      "sync": "Nach dem Verknüpfen prüft 点岩 im Hintergrund auf neue Begehungen. Die Wartezeit variiert. Importe laufen nur zu 点岩; deine Einträge hier gehen nicht zurück an deren Apps.",
       "signIn": "Anmelden"
     },
     "legacy": {
@@ -21,7 +21,7 @@
       "request": "Fordere deinen Export bei Aurora an",
       "export": "Du bekommst eine Datei mit deinen Begehungen, Versuchen und Zirkeln.",
       "support": "Schreib dem Aurora-Support",
-      "signIn": "Melde dich auf deinem Handy bei Boardsesh an",
+      "signIn": "Melde dich auf deinem Handy bei 点岩 an",
       "upload": "Lade die Datei hoch",
       "uploadInstructions": "Öffne unter Verbundene Apps die Karte Kilter (Aurora) und wähle deine Exportdatei aus."
     },

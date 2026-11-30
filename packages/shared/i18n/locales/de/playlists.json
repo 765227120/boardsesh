@@ -2,16 +2,16 @@
   "metadata": {
     "library": {
       "title": "Kletter-Playlists für Kilter, Tension und MoonBoard",
-      "description": "Öffentliche Playlists von Kletterer*innen, dazu Sets, die Boardsesh jede Nacht neu baut. Öffne sie in der App und kletter sie."
+      "description": "Öffentliche Playlists von Kletterer*innen, dazu Sets, die 点岩 jede Nacht neu baut. Öffne sie in der App und kletter sie."
     },
     "detail": {
       "fallbackTitle": "Playlist",
-      "fallbackDescription": "Sieh dir die Boulder in dieser Playlist auf Boardsesh an.",
+      "fallbackDescription": "Sieh dir die Boulder in dieser Playlist auf 点岩 an.",
       "privateTitle": "Private Playlist",
       "privateDescription": "Diese Playlist ist privat.",
-      "generatedDescription_one": "{{count}} {{board}}-Boulder in {{name}}. Öffne die Playlist in Boardsesh und klettere ihn.",
-      "generatedDescription_other": "{{count}} {{board}}-Boulder in {{name}}. Öffne die Playlist in Boardsesh und klettere sie.",
-      "ogAlt": "Die Playlist {{name}} auf Boardsesh",
+      "generatedDescription_one": "{{count}} {{board}}-Boulder in {{name}}. Öffne die Playlist in 点岩 und klettere ihn.",
+      "generatedDescription_other": "{{count}} {{board}}-Boulder in {{name}}. Öffne die Playlist in 点岩 und klettere sie.",
+      "ogAlt": "Die Playlist {{name}} auf 点岩",
       "ogTitle": "{{name}} · {{board}}-Liste",
       "ogTitleWithBand": "{{name}} · {{band}} {{board}}-Liste",
       "ogDescriptionRange_one": "{{count}} {{board}}-Boulder von {{low}} bis {{high}}. Probier ihn.",
@@ -201,7 +201,7 @@
       "public": "Öffentlich",
       "private": "Privat"
     },
-    "shareText": "Schau dir diese Kletter-Playlist auf Boardsesh an",
+    "shareText": "Schau dir diese Kletter-Playlist auf 点岩 an",
     "shareFallbackTitle": "Playlist",
     "shareSuccess": "Link in die Zwischenablage kopiert!",
     "shareError": "Teilen fehlgeschlagen",

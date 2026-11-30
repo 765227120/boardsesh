@@ -2,18 +2,18 @@
   "metadata": {
     "migration": {
       "title": "导入你的 Kilter 或 Tension 攀爬日志",
-      "description": "关联 Kilter 或 Tension 账号，将完攀记录带到 Boardsesh；也可以导入旧版 Kilter 应用导出的文件。"
+      "description": "关联 Kilter 或 Tension 账号，将完攀记录带到 点岩；也可以导入旧版 Kilter 应用导出的文件。"
     }
   },
   "migration": {
-    "title": "把攀爬日志带到 Boardsesh",
+    "title": "把攀爬日志带到 点岩",
     "lead": "你在 Kilter 和 Tension 的完攀记录可以一起带来。请选择与你的历史记录来源对应的方式。",
     "account": {
       "title": "你有 Kilter 或 Tension 账号",
       "step1": "下载免费应用并登录。",
       "step2": "点击头像，然后打开设置，再进入已关联应用。",
       "step3": "点击“登录 Kilter”，或点击 Tension 卡片上的“关联”。",
-      "sync": "关联账号后，Boardsesh 会在后台检查新的完攀记录，所需时间可能不同。记录仅单向导入 Boardsesh；你在这里记录的内容不会传回它们的应用。",
+      "sync": "关联账号后，点岩 会在后台检查新的完攀记录，所需时间可能不同。记录仅单向导入 点岩；你在这里记录的内容不会传回它们的应用。",
       "signIn": "登录"
     },
     "legacy": {
@@ -21,7 +21,7 @@
       "request": "向 Aurora 申请导出文件",
       "export": "你会收到一份文件，其中包含你的完攀记录、尝试记录和训练线路组。",
       "support": "给 Aurora 客服发邮件",
-      "signIn": "在手机上登录 Boardsesh",
+      "signIn": "在手机上登录 点岩",
       "upload": "上传文件",
       "uploadInstructions": "在已关联应用中，打开 Kilter（Aurora）卡片，选择你的导出文件。"
     },

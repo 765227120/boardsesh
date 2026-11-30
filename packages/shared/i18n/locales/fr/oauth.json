@@ -2,11 +2,11 @@
   "metadata": {
     "signIn": {
       "title": "Connecte-toi pour continuer",
-      "description": "Connecte-toi à Boardsesh, puis choisis ce qu'une app peut voir."
+      "description": "Connecte-toi à 点岩, puis choisis ce qu'une app peut voir."
     },
     "consent": {
       "title": "Connecter une app",
-      "description": "Choisis si une app peut se connecter à ton compte Boardsesh."
+      "description": "Choisis si une app peut se connecter à ton compte 点岩."
     }
   },
   "states": {
@@ -20,13 +20,13 @@
     },
     "unavailable": {
       "title": "Impossible de connecter des apps pour le moment",
-      "body": "Réessaie plus tard. Ton compte Boardsesh n'est pas concerné."
+      "body": "Réessaie plus tard. Ton compte 点岩 n'est pas concerné."
     }
   },
   "signIn": {
     "signedOut": {
       "title": "Connecte-toi pour continuer",
-      "body": "Une app veut se connecter à ton compte Boardsesh. Connecte-toi d'abord. Tu verras à quoi elle peut accéder avant tout partage."
+      "body": "Une app veut se connecter à ton compte 点岩. Connecte-toi d'abord. Tu verras à quoi elle peut accéder avant tout partage."
     },
     "stale": {
       "title": "Reconnecte-toi pour continuer",
@@ -43,8 +43,8 @@
     "errors": {
       "invalidCredentials": "L'e-mail et le mot de passe ne correspondent pas. Réessaie.",
       "unavailable": "La connexion ne fonctionne pas pour le moment. Réessaie dans une minute.",
-      "accountNotLinked": "Ce compte appartient à une autre connexion Boardsesh. Connecte-toi comme lors de ton inscription, ou déconnecte-toi et réessaie.",
-      "linkRefused": "Ce compte n'est pas encore lié à ta connexion Boardsesh. Connecte-toi avec ton mot de passe ou avec le compte que tu utilises d'habitude.",
+      "accountNotLinked": "Ce compte appartient à une autre connexion 点岩. Connecte-toi comme lors de ton inscription, ou déconnecte-toi et réessaie.",
+      "linkRefused": "Ce compte n'est pas encore lié à ta connexion 点岩. Connecte-toi avec ton mot de passe ou avec le compte que tu utilises d'habitude.",
       "generic": "La connexion n'a pas abouti. Réessaie."
     }
   },
@@ -52,7 +52,7 @@
     "loading": "Vérification de ce que demande l'app",
     "sending": "Envoi de ta réponse",
     "unnamedApp": "App sans nom",
-    "title": "Connecter {{app}} à ton compte Boardsesh ?",
+    "title": "Connecter {{app}} à ton compte 点岩 ?",
     "titleReconnect": "Reconnecter {{app}} ?",
     "publisher": "Créée par {{publisher}}",
     "signedInAs": "Compte utilisé : {{account}}.",
@@ -73,11 +73,11 @@
       "gymsRead": "Lire les salles que tu peux gérer, leurs boards, leurs membres et leurs rapports d’activité",
       "gymsWrite": "Modifier tes salles, boards, écrans et discussions selon tes autorisations actuelles",
       "gymsAccessWrite": "Modifier les accès de l’équipe là où ton rôle actuel le permet",
-      "gymsAdminRead": "Examiner les doublons de salles et de boards dans Boardsesh en tant qu’administrateur global",
+      "gymsAdminRead": "Examiner les doublons de salles et de boards dans 点岩 en tant qu’administrateur global",
       "gymsAdminWrite": "Corriger et fusionner les fiches de salles et de boards, y compris rendre leur emplacement public, en tant qu’administrateur global"
     },
     "cannot": "Elle ne peut rien modifier dans ton compte et ne voit jamais ton mot de passe.",
-    "notReviewed": "Boardsesh n'a pas vérifié cette app. Ne connecte que des apps de confiance.",
+    "notReviewed": "点岩 n'a pas vérifié cette app. Ne connecte que des apps de confiance.",
     "redirect": "Après ton choix, tu retournes sur {{host}}.",
     "links": {
       "label": "À propos de {{app}}",
@@ -112,7 +112,7 @@
     },
     "appUnavailable": {
       "title": "Cette app ne peut pas se connecter",
-      "body": "Elle n'est pas disponible sur Boardsesh pour le moment, donc rien n'a été partagé."
+      "body": "Elle n'est pas disponible sur 点岩 pour le moment, donc rien n'a été partagé."
     },
     "signInAgain": {
       "title": "Reconnecte-toi pour continuer",
@@ -120,7 +120,7 @@
       "button": "Se connecter"
     },
     "busy": {
-      "title": "Boardsesh est très sollicité",
+      "title": "点岩 est très sollicité",
       "body": "Rien n'a été partagé. Réessaie dans une minute."
     },
     "failed": {

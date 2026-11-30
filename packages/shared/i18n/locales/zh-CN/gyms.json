@@ -18,7 +18,7 @@
     }
   },
   "breadcrumb": {
-    "home": "Boardsesh",
+    "home": "点岩",
     "gyms": "攀岩馆"
   },
   "directory": {
@@ -30,21 +30,21 @@
     },
     "kilter": {
       "h1": "设有 Kilter 训练板的攀岩馆",
-      "lead_one": "Boardsesh 上有 {{formattedCount}} 家岩馆设有 Kilter 训练板。岩馆资料中标有训练板的角度，方便你判断它是否适合你正在攻克的线路。",
-      "lead_other": "Boardsesh 上有 {{formattedCount}} 家岩馆设有 Kilter 训练板。每家岩馆的资料中都标有训练板的角度，方便你找到适合当前攻克线路的训练板。",
-      "detail": "这些岩馆由攀岩者自行收录，Boardsesh 与训练板制造商没有关联。你负责其中一家岩馆吗？认领该馆的资料，就能及时更新信息。"
+      "lead_one": "点岩 上有 {{formattedCount}} 家岩馆设有 Kilter 训练板。岩馆资料中标有训练板的角度，方便你判断它是否适合你正在攻克的线路。",
+      "lead_other": "点岩 上有 {{formattedCount}} 家岩馆设有 Kilter 训练板。每家岩馆的资料中都标有训练板的角度，方便你找到适合当前攻克线路的训练板。",
+      "detail": "这些岩馆由攀岩者自行收录，点岩 与训练板制造商没有关联。你负责其中一家岩馆吗？认领该馆的资料，就能及时更新信息。"
     },
     "moonboard": {
       "h1": "设有 MoonBoard 的攀岩馆",
-      "lead_one": "Boardsesh 上有 {{formattedCount}} 家岩馆设有 MoonBoard。岩馆资料中标有训练板的角度，方便你判断它是否适合你正在攻克的线路。",
-      "lead_other": "Boardsesh 上有 {{formattedCount}} 家岩馆设有 MoonBoard。每家岩馆的资料中都标有训练板的角度，方便你找到适合当前攻克线路的训练板。",
-      "detail": "这些岩馆由攀岩者自行收录，Boardsesh 与训练板制造商没有关联。你负责其中一家岩馆吗？认领该馆的资料，就能及时更新信息。"
+      "lead_one": "点岩 上有 {{formattedCount}} 家岩馆设有 MoonBoard。岩馆资料中标有训练板的角度，方便你判断它是否适合你正在攻克的线路。",
+      "lead_other": "点岩 上有 {{formattedCount}} 家岩馆设有 MoonBoard。每家岩馆的资料中都标有训练板的角度，方便你找到适合当前攻克线路的训练板。",
+      "detail": "这些岩馆由攀岩者自行收录，点岩 与训练板制造商没有关联。你负责其中一家岩馆吗？认领该馆的资料，就能及时更新信息。"
     },
     "tension": {
       "h1": "设有 Tension 训练板的攀岩馆",
-      "lead_one": "Boardsesh 上有 {{formattedCount}} 家岩馆设有 Tension 训练板。岩馆资料中标有训练板的角度，方便你判断它是否适合你正在攻克的线路。",
-      "lead_other": "Boardsesh 上有 {{formattedCount}} 家岩馆设有 Tension 训练板。每家岩馆的资料中都标有训练板的角度，方便你找到适合当前攻克线路的训练板。",
-      "detail": "这些岩馆由攀岩者自行收录，Boardsesh 与训练板制造商没有关联。你负责其中一家岩馆吗？认领该馆的资料，就能及时更新信息。"
+      "lead_one": "点岩 上有 {{formattedCount}} 家岩馆设有 Tension 训练板。岩馆资料中标有训练板的角度，方便你判断它是否适合你正在攻克的线路。",
+      "lead_other": "点岩 上有 {{formattedCount}} 家岩馆设有 Tension 训练板。每家岩馆的资料中都标有训练板的角度，方便你找到适合当前攻克线路的训练板。",
+      "detail": "这些岩馆由攀岩者自行收录，点岩 与训练板制造商没有关联。你负责其中一家岩馆吗？认领该馆的资料，就能及时更新信息。"
     },
     "source": "岩馆资料来自公开的训练板位置数据和攀岩者提供的信息。"
   },
@@ -87,7 +87,7 @@
     "title": "暂时无法获取岩馆列表",
     "body": "我们这边暂时出了问题。请一分钟后重新加载，或打开你熟悉的岩馆页面。",
     "retry": "重新加载列表",
-    "home": "返回 Boardsesh"
+    "home": "返回 点岩"
   },
   "card": {
     "claimed": "由岩馆运营",
@@ -145,7 +145,7 @@
   },
   "links": {
     "heading": "更多浏览方式",
-    "all": "Boardsesh 上的全部岩馆",
+    "all": "点岩 上的全部岩馆",
     "kilter": "设有 Kilter 训练板的岩馆",
     "moonboard": "设有 MoonBoard 的岩馆",
     "tension": "设有 Tension 训练板的岩馆"
@@ -170,7 +170,7 @@
   "create": {
     "action": "创建岩馆",
     "title": "添加你的岩馆",
-    "description": "将岩馆标在地图上，再关联 Boardsesh 已收录的训练板。",
+    "description": "将岩馆标在地图上，再关联 点岩 已收录的训练板。",
     "details": "岩馆信息",
     "boards": "现有训练板",
     "continue": "保存并选择训练板",

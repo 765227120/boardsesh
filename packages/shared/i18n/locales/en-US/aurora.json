@@ -2,18 +2,18 @@
   "metadata": {
     "migration": {
       "title": "Import your Kilter or Tension logbook",
-      "description": "Link your Kilter or Tension account to bring your sends to Boardsesh, or import an export from the old Kilter app."
+      "description": "Link your Kilter or Tension account to bring your sends to 点岩, or import an export from the old Kilter app."
     }
   },
   "migration": {
-    "title": "Bring your logbook to Boardsesh",
+    "title": "Bring your logbook to 点岩",
     "lead": "Your Kilter and Tension sends can come with you. Pick the route that matches where your history lives.",
     "account": {
       "title": "You have a Kilter or Tension account",
       "step1": "Get the free app and sign in.",
       "step2": "Tap your avatar, then Settings, then Connected apps.",
       "step3": "Tap Sign in to Kilter, or Link on the Tension card.",
-      "sync": "After you link your account, Boardsesh checks for new sends in the background. Timing varies. Imports run one way into Boardsesh; nothing you log here goes back to their apps.",
+      "sync": "After you link your account, 点岩 checks for new sends in the background. Timing varies. Imports run one way into 点岩; nothing you log here goes back to their apps.",
       "signIn": "Sign in"
     },
     "legacy": {
@@ -21,7 +21,7 @@
       "request": "Ask Aurora for your export",
       "export": "You get one file with your ascents, attempts and circuits.",
       "support": "Email Aurora support",
-      "signIn": "Sign in to Boardsesh on your phone",
+      "signIn": "Sign in to 点岩 on your phone",
       "upload": "Upload the file",
       "uploadInstructions": "In Connected apps, open the Kilter (Aurora) card and choose your export."
     },

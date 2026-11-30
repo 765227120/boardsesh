@@ -7,9 +7,9 @@
     "boardType": "Board type",
     "sprayWalls": "Spraywalls",
     "format": "File format",
-    "boardseshFormat": "Boardsesh JSON",
+    "boardseshFormat": "点岩 JSON",
     "auroraFormat": "Aurora JSON",
-    "boardseshDescription": "Your complete Boardsesh climbing archive for this board type, including your logbook, playlists, and authored climbs.",
+    "boardseshDescription": "Your complete 点岩 climbing archive for this board type, including your logbook, playlists, and authored climbs.",
     "auroraDescription": "Aurora-style climbing data for compatible tools or support teams. Downloading this file does not transfer history into an official board app.",
     "signIn": "Sign in to export your climbing data.",
     "notRequested": "No export prepared this week.",
@@ -24,7 +24,7 @@
     "retryAt": "Try again from {{date}}.",
     "download": "Download JSON",
     "cleanupFailed": "Could not remove a temporary export file. Try exporting again.",
-    "sharingUnavailable": "Sharing is unavailable on this device. Open Boardsesh in a browser to download your JSON.",
+    "sharingUnavailable": "Sharing is unavailable on this device. Open 点岩 in a browser to download your JSON.",
     "shareFailed": "Could not share your export. Tap Save or share to try again.",
     "nativeDownloadFailed": "Could not download your export. Check your connection, then tap Save or share to try again.",
     "saveOrShare": "Save or share",
@@ -50,11 +50,11 @@
   "metadata": {
     "settings": {
       "title": "Settings",
-      "description": "Manage your Boardsesh account, profile, and preferences"
+      "description": "Manage your 点岩 account, profile, and preferences"
     },
     "firstPassword": {
       "title": "Add a password",
-      "description": "Add a password to your Boardsesh account"
+      "description": "Add a password to your 点岩 account"
     }
   },
   "title": "Settings",
@@ -88,7 +88,7 @@
   },
   "appHandoff": {
     "title": "The rest lives in the app",
-    "subtitle": "Your profile, connected apps and account deletion all live in the Boardsesh app.",
+    "subtitle": "Your profile, connected apps and account deletion all live in the 点岩 app.",
     "cta": "Open the app"
   },
   "deleteAccount": {
@@ -110,7 +110,7 @@
     "enabledTitle": "Email & Password Login",
     "enabledDescription": "Password login is enabled for {{email}}",
     "title": "Email & Password Login",
-    "description": "Set a password to log in with your email address. This is useful for browsers that don't support Google sign-in (e.g., the Boardsesh iOS app).",
+    "description": "Set a password to log in with your email address. This is useful for browsers that don't support Google sign-in (e.g., the 点岩 iOS app).",
     "linkedProviderInfo_one": "You're currently signed in with {{providers}}. Setting a password will not affect your {{providers}} login.",
     "linkedProviderInfo_other": "You're currently signed in with {{providers}}. Setting a password will not affect your social login.",
     "passwordLabel": "Password",
@@ -200,7 +200,7 @@
       "kilterAuroraTitle": "Kilter (Aurora)",
       "kilterAuroraCopy": "Used the old Kilter app built by Aurora? Import a JSON export, or email Aurora Climbing to request your data.",
       "kilterNewTitle": "Kilter (new)",
-      "kilterNewCopy": "Sign in with your Kilter email and password to pull your sends, attempts, ratings and circuits into Boardsesh.",
+      "kilterNewCopy": "Sign in with your Kilter email and password to pull your sends, attempts, ratings and circuits into 点岩.",
       "kilterSignIn": "Sign in to Kilter",
       "reconnect": "Reconnect",
       "notConnected": "Not connected. Link your {{boardName}} account to bring your sends across, or import from a JSON export file.",
@@ -220,10 +220,10 @@
       "error": "Error",
       "expired": "Expired",
       "syncing": "Syncing",
-      "duplicateAccountCircuits": "Circuits aren't syncing: another Boardsesh account is connected to this board login, so playlist sync is paused for both of you. Your sends and ratings still come through.",
+      "duplicateAccountCircuits": "Circuits aren't syncing: another 点岩 account is connected to this board login, so playlist sync is paused for both of you. Your sends and ratings still come through.",
       "syncingHint": "Syncing, check back in a bit",
-      "foreignAccountCircuits": "Circuits aren't syncing on this account because another Boardsesh account owns the matching playlists. Your sends and ratings still come through. Contact Boardsesh support to resolve playlist ownership.",
-      "ambiguousAccountCircuits": "Circuits aren't syncing because the matching playlists have multiple Boardsesh owners. Your sends and ratings still come through. Contact Boardsesh support to resolve playlist ownership."
+      "foreignAccountCircuits": "Circuits aren't syncing on this account because another 点岩 account owns the matching playlists. Your sends and ratings still come through. Contact 点岩 support to resolve playlist ownership.",
+      "ambiguousAccountCircuits": "Circuits aren't syncing because the matching playlists have multiple 点岩 owners. Your sends and ratings still come through. Contact 点岩 support to resolve playlist ownership."
     },
     "unsynced": {
       "title_one": "{{count}} item pending sync",
@@ -244,7 +244,7 @@
       "submitting": "Linking...",
       "linkError": "Failed to link account",
       "linkSuccess": "{{boardName}} linked. Your sends will appear after syncing.",
-      "accountAlreadyLinked": "Another Boardsesh member already has this account linked. If it's yours, unlink it from their account first, then try again."
+      "accountAlreadyLinked": "Another 点岩 member already has this account linked. If it's yours, unlink it from their account first, then try again."
     },
     "kilterLinkDialog": {
       "title": "Sign in to Kilter",
@@ -349,8 +349,8 @@
         "importingTitle": "Importing MoonBoard data...",
         "completeTitle": "MoonBoard import complete",
         "errorTitle": "MoonBoard import failed",
-        "previewIntro": "Import this MoonBoard export into Boardsesh:",
-        "previewIntroWithUser": "Import MoonBoard data for {{username}} into Boardsesh:",
+        "previewIntro": "Import this MoonBoard export into 点岩:",
+        "previewIntroWithUser": "Import MoonBoard data for {{username}} into 点岩:",
         "rows": "{{count}} CSV rows",
         "sends": "{{count}} sends",
         "flashes": "{{count}} flashes",
@@ -403,7 +403,7 @@
     }
   },
   "feedbackDialog": {
-    "titleRating": "Rate Boardsesh",
+    "titleRating": "Rate 点岩",
     "titleBug": "Report a bug",
     "submitRating": "Send",
     "submitBug": "Send",
@@ -476,11 +476,11 @@
     "scanTipOtherPhoneMoonBoard": "If another phone is connected, disconnect it there first. An older MoonBoard box may need switching off and on before the next phone can connect.",
     "browseForNow": "Browse for now",
     "locationHintTitle": "Android needs Location to see boards",
-    "locationHintBody": "On Android 12 and newer, Bluetooth scan results stay hidden until Location is allowed. Boardsesh doesn't use your location to find boards, and a coming update drops this requirement for good.",
+    "locationHintBody": "On Android 12 and newer, Bluetooth scan results stay hidden until Location is allowed. 点岩 doesn't use your location to find boards, and a coming update drops this requirement for good.",
     "locationHintGrant": "Allow Location",
     "locationHintGranted": "Location allowed. Close this and connect again to see your board.",
     "locationServicesHintTitle": "Location is switched off",
-    "locationServicesHintBody": "On Android 11 and older, Bluetooth scan results stay hidden while Location is off, even with permission granted. Boardsesh doesn't track your location — it just needs the toggle on to see nearby boards.",
+    "locationServicesHintBody": "On Android 11 and older, Bluetooth scan results stay hidden while Location is off, even with permission granted. 点岩 doesn't track your location — it just needs the toggle on to see nearby boards.",
     "locationServicesHintEnable": "Turn on Location",
     "locationServicesHintEnabled": "Location's on. Close this and connect again to see your board.",
     "cancel": "Cancel",
@@ -528,10 +528,10 @@
     "permissionRequired": "Bluetooth permission required",
     "errorPermissionDenied": "Allow Bluetooth permissions to connect a board.",
     "tryAgain": "Try again",
-    "blockedTitle": "Bluetooth is blocked for Boardsesh",
-    "blockedBody": "Allow Bluetooth for Boardsesh in Settings to light climbs on your board.",
-    "blockedBodyNearbyDevices": "Allow Nearby devices for Boardsesh in Settings to light climbs on your board.",
-    "blockedBodyLocation": "Allow Location for Boardsesh in Settings. Android needs it to find your board over Bluetooth.",
+    "blockedTitle": "Bluetooth is blocked for 点岩",
+    "blockedBody": "Allow Bluetooth for 点岩 in Settings to light climbs on your board.",
+    "blockedBodyNearbyDevices": "Allow Nearby devices for 点岩 in Settings to light climbs on your board.",
+    "blockedBodyLocation": "Allow Location for 点岩 in Settings. Android needs it to find your board over Bluetooth.",
     "openSettings": "Open Settings",
     "scanAgain": "Scan again",
     "errorLedMissing": "Could not send to board — LED data missing for this board configuration.",
@@ -564,12 +564,12 @@
     "peerDrivingBoard": "Someone else has the board",
     "browserBlocked": {
       "title": "Bluetooth access is blocked",
-      "message": "Your browser blocked Bluetooth access. Allow Bluetooth for Boardsesh in your browser settings, then try again.\n\nUsing Brave? Enable Web Bluetooth at brave://flags/#brave-web-bluetooth-api, restart Brave, then try again."
+      "message": "Your browser blocked Bluetooth access. Allow Bluetooth for 点岩 in your browser settings, then try again.\n\nUsing Brave? Enable Web Bluetooth at brave://flags/#brave-web-bluetooth-api, restart Brave, then try again."
     },
     "browserUnavailable": "Bluetooth isn't available right now. Make sure this device has Bluetooth, turn it on, then try again.",
     "browserUnsupported": {
       "title": "Bluetooth in your browser",
-      "message": "This browser can’t connect to your board yet. In desktop Firefox, install WebBT and WebBT Server, then reload Boardsesh. Linux support is experimental. You can still browse climbs and grades.",
+      "message": "This browser can’t connect to your board yet. In desktop Firefox, install WebBT and WebBT Server, then reload 点岩. Linux support is experimental. You can still browse climbs and grades.",
       "setup": "WebBT setup"
     }
   },
@@ -579,7 +579,7 @@
       "title": "Apple Health",
       "autoSave": "Save sessions automatically",
       "autoSaveDescription": "Finished sessions are added to Apple Health as climbing workouts with estimated calories.",
-      "permissionDenied": "Health access is off. Allow Boardsesh to write workouts in Settings.",
+      "permissionDenied": "Health access is off. Allow 点岩 to write workouts in Settings.",
       "openSettings": "Open Settings"
     },
     "strava": {
@@ -606,7 +606,7 @@
     },
     "partnerApps": {
       "title": "Apps with access",
-      "empty": "No apps connected yet. Apps you connect to your Boardsesh account show up here.",
+      "empty": "No apps connected yet. Apps you connect to your 点岩 account show up here.",
       "footer": "Disconnecting an app stops its access. What it already copied stays with the app.",
       "gone": "This app isn't connected any more.",
       "loadFailed": "Couldn't load this app. Check your connection and try again.",
@@ -618,8 +618,8 @@
       "lastUsed": "Last used {{time}}",
       "lastUsedRecently": "Used in the last hour",
       "notUsedYet": "Not used yet",
-      "suspended": "Boardsesh paused this app. It cannot access your account right now.",
-      "suspendedShort": "Paused by Boardsesh",
+      "suspended": "点岩 paused this app. It cannot access your account right now.",
+      "suspendedShort": "Paused by 点岩",
       "scopes": {
         "logbookRead": "Sees every tick in your logbook, on every board",
         "logbookOnlyMe": "Including ticks you keep to “Only me”",
@@ -635,7 +635,7 @@
         "gymsWrite": "Update your gyms, boards, TVs and discussions within your current permissions",
         "gymsAccessWrite": "Change staff access where your current role allows it",
         "gymAccess": "Access covers every gym you can manage now and any you manage later. Losing a gym role removes that access.",
-        "gymsAdminRead": "Inspect duplicate gym and board records across Boardsesh as a global admin",
+        "gymsAdminRead": "Inspect duplicate gym and board records across 点岩 as a global admin",
         "gymsAdminWrite": "Correct and merge gym and board records, including making board locations public, as a global admin"
       },
       "disconnect": "Disconnect",
@@ -650,7 +650,7 @@
   },
   "watchPairing": {
     "title": "Pair a Garmin watch",
-    "description": "Start the Boardsesh activity on your Garmin, then type this code to link the watch to your account.",
+    "description": "Start the 点岩 activity on your Garmin, then type this code to link the watch to your account.",
     "generate": "Get a pairing code",
     "regenerate": "New code",
     "codeInstruction": "Enter this code on your watch",
@@ -739,7 +739,7 @@
   },
   "signInMethods": {
     "title": "Sign-in methods",
-    "description": "How you sign in to Boardsesh. A change asks you to confirm it's you, and signs you out on your other devices.",
+    "description": "How you sign in to 点岩. A change asks you to confirm it's you, and signs you out on your other devices.",
     "password": "Password",
     "passwordSet": "Set",
     "passwordNotSet": "Not set",
@@ -771,7 +771,7 @@
       "unavailable": "That didn't go through. Try again in a minute.",
       "reauthentication_required": "That sign-in wasn't recent enough. Confirm it's you again.",
       "last_usable_method": "You can't remove your only way to sign in.",
-      "ownership_conflict": "That account is already connected to another Boardsesh account.",
+      "ownership_conflict": "That account is already connected to another 点岩 account.",
       "too_many_pending": "Too many changes are waiting. Try again in 15 minutes.",
       "provider_unavailable": "That provider isn't available right now.",
       "replayed": "That request was already used. Start again.",
@@ -805,7 +805,7 @@
     "replyPlaceholder": "Add a reply",
     "send": "Send reply",
     "sendError": "Couldn’t send your reply. Try again.",
-    "staff": "Boardsesh",
+    "staff": "点岩",
     "you": "You",
     "readOnly": "Replies will be available once your report has a linked GitHub issue.",
     "github": "Public bug tracker",
@@ -813,7 +813,7 @@
     "statusInProgress": "In progress",
     "statusResolved": "Resolved",
     "statusWontFix": "Closed",
-    "noMessages": "Replies from Boardsesh will appear here.",
+    "noMessages": "Replies from 点岩 will appear here.",
     "publicNotice": "Your reply appears publicly on our GitHub bug tracker. Anyone can read it. You don’t need a GitHub account. Don’t include personal information.",
     "pending": "Waiting to post…",
     "failed": "This reply hasn’t reached the bug tracker yet.",

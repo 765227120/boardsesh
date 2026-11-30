@@ -2,18 +2,18 @@
   "metadata": {
     "migration": {
       "title": "Importa tu logbook de Kilter o Tension",
-      "description": "Vincula tu cuenta de Kilter o Tension para traer tus encadenes a Boardsesh, o importa un archivo de la antigua app de Kilter."
+      "description": "Vincula tu cuenta de Kilter o Tension para traer tus encadenes a 点岩, o importa un archivo de la antigua app de Kilter."
     }
   },
   "migration": {
-    "title": "Trae tu logbook a Boardsesh",
+    "title": "Trae tu logbook a 点岩",
     "lead": "Tus encadenes de Kilter y Tension pueden venir contigo. Elige la opción según dónde esté guardado tu historial.",
     "account": {
       "title": "Tienes una cuenta de Kilter o Tension",
       "step1": "Descarga la app gratis e inicia sesión.",
       "step2": "Toca tu avatar, luego Ajustes y luego Aplicaciones conectadas.",
       "step3": "Toca Iniciar sesión en Kilter o Vincular en la tarjeta de Tension.",
-      "sync": "Tras vincular tu cuenta, Boardsesh busca nuevos encadenes en segundo plano. El tiempo puede variar. Las importaciones van solo hacia Boardsesh; nada de lo que registras aquí vuelve a sus apps.",
+      "sync": "Tras vincular tu cuenta, 点岩 busca nuevos encadenes en segundo plano. El tiempo puede variar. Las importaciones van solo hacia 点岩; nada de lo que registras aquí vuelve a sus apps.",
       "signIn": "Iniciar sesión"
     },
     "legacy": {
@@ -21,7 +21,7 @@
       "request": "Pide a Aurora una copia de tus datos",
       "export": "Recibirás un archivo con tus ascensiones, intentos y circuitos.",
       "support": "Escribe al soporte de Aurora",
-      "signIn": "Inicia sesión en Boardsesh en tu móvil",
+      "signIn": "Inicia sesión en 点岩 en tu móvil",
       "upload": "Sube el archivo",
       "uploadInstructions": "En Aplicaciones conectadas, abre la tarjeta Kilter (Aurora) y selecciona el archivo."
     },

@@ -2,7 +2,7 @@
   "metadata": {
     "licence": {
       "title": "Fertigungslizenz für Baupläne",
-      "description": "Die Lizenz, die zu jedem Bauplan-Paket von Boardsesh gehört: was du fertigen darfst, was du nicht weitergeben darfst und wer für die fertige Wand geradesteht."
+      "description": "Die Lizenz, die zu jedem Bauplan-Paket von 点岩 gehört: was du fertigen darfst, was du nicht weitergeben darfst und wer für die fertige Wand geradesteht."
     }
   },
   "licence": {
@@ -12,13 +12,13 @@
       "body": "Lizenzentwurf, wartet auf die Prüfung durch eine australische Anwältin oder einen Anwalt für gewerblichen Rechtsschutz; verlass dich noch nicht darauf. Der Text ändert sich, bevor die Baupläne verkauft werden."
     },
     "intro": {
-      "title": "Boardsesh Fertigungslizenz für Baupläne",
+      "title": "点岩 Fertigungslizenz für Baupläne",
       "p1": "Das ist die Vereinbarung, die zu jedem Bauplan-Paket gehört. Sie sagt, was du bauen darfst, was du nicht weitergeben darfst und wer das Risiko trägt, sobald die Teile geschnitten sind. Absichtlich in einfacher Sprache."
     },
     "parties": {
       "title": "1. Parteien und Begriffe",
       "boardsesh": {
-        "term": "Boardsesh",
+        "term": "点岩",
         "definition": "Das Projekt, das die Dateien erzeugt, die Lizenz ausstellt und den Lizenzeintrag führt."
       },
       "licensee": {
@@ -27,7 +27,7 @@
       },
       "pack": {
         "term": "Das Paket",
-        "definition": "Der Satz Dateien, den Boardsesh für eine Bestellung erzeugt hat, erkennbar an der Lizenz-ID darin (zum Beispiel BS-CNC-4K7QP2). Jedes Paket wird für seine eigene Bestellung erzeugt; keine zwei sind gleich."
+        "definition": "Der Satz Dateien, den 点岩 für eine Bestellung erzeugt hat, erkennbar an der Lizenz-ID darin (zum Beispiel BS-CNC-4K7QP2). Jedes Paket wird für seine eigene Bestellung erzeugt; keine zwei sind gleich."
       },
       "wall": {
         "term": "Eine Wand",
@@ -36,7 +36,7 @@
     },
     "grant": {
       "title": "2. Was du bekommst",
-      "p1": "Mit einem Paket kaufst du eine Lizenz zum Fertigen. Es überträgt kein Eigentum an den Dateien, an der Geometrie oder an dem Generator, der sie erzeugt hat. Boardsesh behält alle Rechte am Paket.",
+      "p1": "Mit einem Paket kaufst du eine Lizenz zum Fertigen. Es überträgt kein Eigentum an den Dateien, an der Geometrie oder an dem Generator, der sie erzeugt hat. 点岩 behält alle Rechte am Paket.",
       "p2": "Die Lizenz beginnt mit der Auslieferung des Pakets und gilt, solange du dich an die Bedingungen unten hältst. Es gibt nichts zu verlängern."
     },
     "personal": {
@@ -75,18 +75,18 @@
     "compatibility": {
       "title": "7. Kompatibilität",
       "p1": "Die Baupläne sind mit dem Lochbild des Kilter Homewall kompatibel. Das ist eine Kompatibilitätsaussage über Lochpositionen, mehr nicht.",
-      "p2": "Boardsesh steht in keiner Verbindung zu Aurora Climbing oder einem anderen Board-Hersteller und wird von ihnen weder unterstützt noch gesponsert. Produktnamen stehen nur da, um Hardware-Kompatibilität zu beschreiben — siehe unsere <legal>Richtlinie zu Rechtlichem und geistigem Eigentum</legal>.",
+      "p2": "点岩 steht in keiner Verbindung zu Aurora Climbing oder einem anderen Board-Hersteller und wird von ihnen weder unterstützt noch gesponsert. Produktnamen stehen nur da, um Hardware-Kompatibilität zu beschreiben — siehe unsere <legal>Richtlinie zu Rechtlichem und geistigem Eigentum</legal>.",
       "p3": "Griffe, LED-Kits und App-Zugang gehören nicht zum Paket. Die kaufst du beim Hersteller."
     },
     "safety": {
       "title": "8. Sicherheit und Verantwortung",
       "p1": "Für Statik, Befestigung, Material und die örtlichen Bauvorschriften deiner Wand bist du verantwortlich. Eine Kletterwand trägt dynamische Lasten und verletzt Menschen, wenn sie versagt.",
       "p2": "Die Dateien kommen wie sie sind, ohne Zusicherung, dass sie für einen bestimmten Bau taugen. Prüf jedes Maß gegen deine eigenen Platten, deine Maschine und deinen Raum, bevor du schneidest.",
-      "p3": "Boardsesh haftet nicht für Verluste, Schäden oder Verletzungen aus einer Wand, die aus einem Paket gebaut wurde. Nichts hier nimmt dir ein Recht, das dir das australische Verbraucherrecht zwingend gibt."
+      "p3": "点岩 haftet nicht für Verluste, Schäden oder Verletzungen aus einer Wand, die aus einem Paket gebaut wurde. Nichts hier nimmt dir ein Recht, das dir das australische Verbraucherrecht zwingend gibt."
     },
     "refunds": {
       "title": "9. Erstattungen",
-      "body": "Erzeugte Dateien lassen sich nicht zurückliefern, deshalb ist ein Paket nach dem Download nicht erstattungsfähig. Vor dem Download liegt eine Erstattung im Ermessen von Boardsesh — schreib uns, wir kriegen das hin."
+      "body": "Erzeugte Dateien lassen sich nicht zurückliefern, deshalb ist ein Paket nach dem Download nicht erstattungsfähig. Vor dem Download liegt eine Erstattung im Ermessen von 点岩 — schreib uns, wir kriegen das hin."
     },
     "privacy": {
       "title": "10. Datenschutz",

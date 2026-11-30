@@ -2,7 +2,7 @@
   "metadata": {
     "licence": {
       "title": "Licence de fabrication des plans de construction",
-      "description": "La licence fournie avec chaque pack de plans de construction Boardsesh : ce que tu peux fabriquer, ce que tu ne peux pas diffuser et qui répond du mur fini."
+      "description": "La licence fournie avec chaque pack de plans de construction 点岩 : ce que tu peux fabriquer, ce que tu ne peux pas diffuser et qui répond du mur fini."
     }
   },
   "licence": {
@@ -12,13 +12,13 @@
       "body": "Licence provisoire, en attente de relecture par un avocat australien en propriété intellectuelle ; ne t'appuie pas encore dessus. Le texte changera avant la mise en vente des plans de construction."
     },
     "intro": {
-      "title": "Licence de fabrication des plans de construction Boardsesh",
+      "title": "Licence de fabrication des plans de construction 点岩",
       "p1": "Voici l'accord fourni avec chaque pack de plans de construction. Il dit ce que tu peux construire, ce que tu ne peux transmettre à personne et qui porte le risque une fois les pièces découpées. En langage clair, volontairement."
     },
     "parties": {
       "title": "1. Parties et définitions",
       "boardsesh": {
-        "term": "Boardsesh",
+        "term": "点岩",
         "definition": "Le projet qui génère les fichiers, délivre la licence et conserve le registre des licences."
       },
       "licensee": {
@@ -27,7 +27,7 @@
       },
       "pack": {
         "term": "Le pack",
-        "definition": "L'ensemble des fichiers que Boardsesh a générés pour une commande, identifié par l'id de licence inscrit dedans (par exemple BS-CNC-4K7QP2). Chaque pack est généré pour sa propre commande ; il n'y en a pas deux identiques."
+        "definition": "L'ensemble des fichiers que 点岩 a générés pour une commande, identifié par l'id de licence inscrit dedans (par exemple BS-CNC-4K7QP2). Chaque pack est généré pour sa propre commande ; il n'y en a pas deux identiques."
       },
       "wall": {
         "term": "Un mur",
@@ -36,7 +36,7 @@
     },
     "grant": {
       "title": "2. Ce que tu obtiens",
-      "p1": "Acheter un pack achète une licence de fabrication. Cela ne transfère la propriété ni des fichiers, ni de la géométrie, ni du générateur qui les a produits. Boardsesh conserve tous les droits qu'il détient sur le pack.",
+      "p1": "Acheter un pack achète une licence de fabrication. Cela ne transfère la propriété ni des fichiers, ni de la géométrie, ni du générateur qui les a produits. 点岩 conserve tous les droits qu'il détient sur le pack.",
       "p2": "La licence commence à la livraison du pack et dure tant que tu respectes les conditions ci-dessous. Il n'y a rien à renouveler."
     },
     "personal": {
@@ -75,18 +75,18 @@
     "compatibility": {
       "title": "7. Compatibilité",
       "p1": "Les plans de construction sont compatibles avec le plan de perçage du Kilter Homewall. C'est une déclaration de compatibilité sur des positions de trous, rien de plus.",
-      "p2": "Boardsesh n'est ni affilié à, ni approuvé ou sponsorisé par Aurora Climbing ou un quelconque fabricant de boards. Les noms de produits n'apparaissent que pour décrire la compatibilité matérielle — voir notre <legal>politique légale et de propriété intellectuelle</legal>.",
+      "p2": "点岩 n'est ni affilié à, ni approuvé ou sponsorisé par Aurora Climbing ou un quelconque fabricant de boards. Les noms de produits n'apparaissent que pour décrire la compatibilité matérielle — voir notre <legal>politique légale et de propriété intellectuelle</legal>.",
       "p3": "Les prises, les kits LED et l'accès à l'app ne font pas partie du pack. Achète-les chez le fabricant."
     },
     "safety": {
       "title": "8. Sécurité et responsabilité",
       "p1": "Tu réponds du calcul structurel, des fixations, des matériaux et des règles de construction locales pour ton mur. Un mur d'escalade encaisse des charges dynamiques et blesse quand il lâche.",
       "p2": "Les fichiers sont fournis tels quels, sans garantie d'adéquation à une construction. Vérifie chaque cote avec tes propres panneaux, ta machine et ton espace avant de découper.",
-      "p3": "Boardsesh n'est pas responsable des pertes, dommages ou blessures liés à un mur construit à partir d'un pack. Rien ici ne supprime un droit non renonçable que te reconnaît le droit australien de la consommation."
+      "p3": "点岩 n'est pas responsable des pertes, dommages ou blessures liés à un mur construit à partir d'un pack. Rien ici ne supprime un droit non renonçable que te reconnaît le droit australien de la consommation."
     },
     "refunds": {
       "title": "9. Remboursements",
-      "body": "Des fichiers générés ne peuvent pas être « dé-livrés » : un pack n'est donc pas remboursable une fois téléchargé. Avant le téléchargement, les remboursements restent à la discrétion de Boardsesh — écris-nous et on règle ça."
+      "body": "Des fichiers générés ne peuvent pas être « dé-livrés » : un pack n'est donc pas remboursable une fois téléchargé. Avant le téléchargement, les remboursements restent à la discrétion de 点岩 — écris-nous et on règle ça."
     },
     "privacy": {
       "title": "10. Confidentialité",

@@ -2,16 +2,16 @@
   "metadata": {
     "library": {
       "title": "Playlists d'escalade pour Kilter, Tension et MoonBoard",
-      "description": "Des playlists publiques créées par des grimpeurs, plus celles que Boardsesh refait chaque nuit. Ouvre-la dans l'app et grimpe-la."
+      "description": "Des playlists publiques créées par des grimpeurs, plus celles que 点岩 refait chaque nuit. Ouvre-la dans l'app et grimpe-la."
     },
     "detail": {
       "fallbackTitle": "Playlist",
-      "fallbackDescription": "Découvre les blocs de cette playlist sur Boardsesh.",
+      "fallbackDescription": "Découvre les blocs de cette playlist sur 点岩.",
       "privateTitle": "Playlist privée",
       "privateDescription": "Cette playlist est privée.",
-      "generatedDescription_one": "{{count}} bloc {{board}} dans {{name}}. Ouvre la playlist dans Boardsesh et enchaîne-le.",
-      "generatedDescription_other": "{{count}} blocs {{board}} dans {{name}}. Ouvre la playlist dans Boardsesh et enchaîne-les.",
-      "ogAlt": "La playlist {{name}} sur Boardsesh",
+      "generatedDescription_one": "{{count}} bloc {{board}} dans {{name}}. Ouvre la playlist dans 点岩 et enchaîne-le.",
+      "generatedDescription_other": "{{count}} blocs {{board}} dans {{name}}. Ouvre la playlist dans 点岩 et enchaîne-les.",
+      "ogAlt": "La playlist {{name}} sur 点岩",
       "ogTitle": "{{name}} · Liste {{board}}",
       "ogTitleWithBand": "{{name}} · Liste {{board}} {{band}}",
       "ogDescriptionRange_one": "{{count}} bloc {{board}} du {{low}} au {{high}}. Essaie-le.",
@@ -201,7 +201,7 @@
       "public": "Publique",
       "private": "Privée"
     },
-    "shareText": "Jetez un œil à cette playlist d'escalade sur Boardsesh",
+    "shareText": "Jetez un œil à cette playlist d'escalade sur 点岩",
     "shareFallbackTitle": "Playlist",
     "shareSuccess": "Lien copié dans le presse-papiers !",
     "shareError": "Impossible de partager",

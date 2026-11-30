@@ -1,6 +1,6 @@
 /**
  * The two places the app asks for support, past the Acknowledgements link: a
- * "Support Boardsesh" row at the top of Account, and a closable card at the top
+ * "Support 点岩" row at the top of Account, and a closable card at the top
  * of Home in the first week of each month.
  *
  * Both sit behind the same two gates:

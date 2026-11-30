@@ -129,7 +129,7 @@ const MARKER_RENDERER_UNAVAILABLE_MESSAGE =
 // here would pull expo-modules-core into every consumer of this hook. Pinned
 // against the wrapper's own constant by the Boardsesh render suite.
 const BOARDSESH_RENDERER_UNAVAILABLE_MESSAGE =
-  'The Boardsesh render mode requires a rebuilt BoardRenderer native binary';
+  'The 点岩 render mode requires a rebuilt BoardRenderer native binary';
 
 /**
  * Inputs to the native climb renderer. Just the climb identity — no

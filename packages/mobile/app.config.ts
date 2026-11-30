@@ -116,7 +116,7 @@ export function resolveWebHeadOrigin(
   return parsedUrl.origin;
 }
 
-// 点岩构建不接 Boardsesh 的 OTA/EAS 更新,避免被上游版本覆盖。
+// 点岩构建不接上游 Boardsesh 的 OTA/EAS 更新,避免被覆盖。
 const DEFAULT_EAS_PROJECT_ID = '';
 const EAS_PROJECT_ID = process.env.EXPO_PUBLIC_EAS_PROJECT_ID ?? DEFAULT_EAS_PROJECT_ID;
 // expo-observe 启动时强制要求 `extra.eas.projectId`;这里只给观测 SDK 一个
@@ -132,9 +132,9 @@ const OBSERVE_PROJECT_ID = '11111111-1111-4111-8111-111111111111';
 export const OTA_APP_ID = process.env.EXPO_PUBLIC_OTA_APP_ID ?? '007e6fd7-f200-448c-9449-8d48ba5d51fc';
 const IOS_APP_STORE_URL = 'https://apps.apple.com/app/boardsesh/id6761350784';
 const ANDROID_PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.boardsesh.app';
-const HEALTH_UPDATE_USAGE_DESCRIPTION = 'Boardsesh saves your finished climbing sessions to Apple Health as workouts.';
+const HEALTH_UPDATE_USAGE_DESCRIPTION = '点岩 saves your finished climbing sessions to Apple Health as workouts.';
 const HEALTH_SHARE_USAGE_DESCRIPTION =
-  'Boardsesh reads your body weight to estimate calories and your saved Boardsesh workouts to prevent duplicates.';
+  '点岩 reads your body weight to estimate calories and your saved 点岩 workouts to prevent duplicates.';
 
 // Public code-signing certificate for self-hosted OTA. certs/certificate.pem is the
 // V3 app's public cert, exported from the expo-open-ota (control-plane) dashboard —
@@ -147,7 +147,7 @@ const CODE_SIGNING_CERT_PATH = './certs/certificate.pem';
 // `extra.eas.observe.endpointUrl`.
 //
 // A configured updates origin also hosts diagnostics. Every other build uses
-// Boardsesh's own collector, including EAS-hosted updates. Always bake this in:
+// 点岩's own collector, including EAS-hosted updates. Always bake this in:
 // the native SDK can dispatch before JS and otherwise falls back to Expo ingest.
 //
 // The path is `/observe/{APP_ID}`; xprem's ingest router mounts
@@ -317,7 +317,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
   const webPlatform = resolveWebPlatforms(process.env.BOARDSESH_WEB);
   const webHeadOrigin = resolveWebHeadOrigin(process.env.BOARDSESH_WEB, process.env.EXPO_PUBLIC_WEB_URL);
 
-  // The "Boardsesh Dev" variant (set by .github/workflows/android-apk-dev-client.yml
+  // The "点岩 Dev" variant (set by .github/workflows/android-apk-dev-client.yml
   // and `expo prebuild` runs that pass BOARDSESH_APP_VARIANT=dev). It ships under a
   // separate Android package so the dev-client APK installs side-by-side with the
   // production app, shows a distinct name, and wears reddish hue-shifted icons
@@ -351,7 +351,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
     name: appName,
     slug: 'dianyan',
     owner: 'boardsesh',
-    version: '0.1.2',
+    version: '0.1.3',
     scheme: 'com.dianyan.app',
     orientation: 'portrait',
     icon: iconPath,
@@ -437,7 +437,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
       appStoreUrl: IOS_APP_STORE_URL,
       // Required by @bacons/apple-targets to assign the widget extension
       // target's DEVELOPMENT_TEAM build setting. Matches the existing main
-      // target value baked into Boardsesh.xcodeproj/project.pbxproj.
+      // target value baked into 点岩.xcodeproj/project.pbxproj.
       appleTeamId: '9L3HKPZBH3',
       // Universal Links for the multiplayer join flow:
       // https://www.boardsesh.com/join/{sessionId} (and the apex domain, since
@@ -483,15 +483,15 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
         NSHealthUpdateUsageDescription: HEALTH_UPDATE_USAGE_DESCRIPTION,
         NSHealthShareUsageDescription: HEALTH_SHARE_USAGE_DESCRIPTION,
         NSBluetoothAlwaysUsageDescription:
-          'Boardsesh uses Bluetooth to connect to your Kilter Board, Tension Board, or MoonBoard and light up climbing holds. No personal data is sent over Bluetooth.',
+          '点岩 uses Bluetooth to connect to your Kilter Board, Tension Board, or MoonBoard and light up climbing holds. No personal data is sent over Bluetooth.',
         NSBluetoothPeripheralUsageDescription:
-          'Boardsesh uses Bluetooth to connect to your climbing board and control the LED holds.',
+          '点岩 uses Bluetooth to connect to your climbing board and control the LED holds.',
         NSLocalNetworkUsageDescription:
-          'Boardsesh connects to the LED controller on your network to light up the holds on your Spraywall.',
+          '点岩 connects to the LED controller on your network to light up the holds on your Spraywall.',
         NSLocationWhenInUseUsageDescription:
-          'Boardsesh uses your location to show boards and gyms near you, and to put a board you add on the map.',
+          '点岩 uses your location to show boards and gyms near you, and to put a board you add on the map.',
         NSLocationAlwaysAndWhenInUseUsageDescription:
-          'Boardsesh uses your location to show boards and gyms near you, and to put a board you add on the map.',
+          '点岩 uses your location to show boards and gyms near you, and to put a board you add on the map.',
         NSSupportsLiveActivities: true,
         // bluetooth-central: continuous BLE reconnect + write-during-background.
         // remote-notification: lets the backend's 90s APNs heartbeat update
@@ -506,7 +506,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
     },
     android: {
       package: androidPackage,
-      versionCode: 3,
+      versionCode: 4,
       ...(googleServicesFile ? { googleServicesFile } : {}),
       playStoreUrl: ANDROID_PLAY_STORE_URL,
       // App Links for board shares, the multiplayer join flow and retired OTA preview links:
@@ -637,7 +637,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
         'expo-location',
         {
           locationWhenInUsePermission:
-            'Boardsesh uses your location to show boards and gyms near you, and to put a board you add on the map.',
+            '点岩 uses your location to show boards and gyms near you, and to put a board you add on the map.',
         },
       ],
       // Board search map. Location permissions are already handled by
@@ -694,8 +694,8 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
         'expo-image-picker',
         {
           photosPermission:
-            'Boardsesh uses your photo library so you can pick a profile picture, a photo of your wall, or a screenshot to send with feedback.',
-          cameraPermission: 'Boardsesh uses your camera so you can photograph a wall and set climbs on it.',
+            '点岩 uses your photo library so you can pick a profile picture, a photo of your wall, or a screenshot to send with feedback.',
+          cameraPermission: '点岩 uses your camera so you can photograph a wall and set climbs on it.',
         },
       ],
       'react-native-ble-plx',
@@ -725,7 +725,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
           enableBackgroundRecording: false,
         },
       ],
-      // Makes Boardsesh a share target so a beta video link shared from
+      // Makes 点岩 a share target so a beta video link shared from
       // Instagram/TikTok (the OS share sheet) opens the app. iOS gets a no-UI
       // Share Extension that redirects into the host app; Android gets an
       // ACTION_SEND text intent filter. Restricted to links/text only (no
@@ -741,11 +741,11 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
       // OTA). androidIntentFilters only accepts text/* | image/* | video/* | */*.
       //
       // iosShareExtensionName MUST NOT sanitize to the main app target name
-      // 'Boardsesh' (Expo names the main target after `name`, project is
-      // Boardsesh.xcodeproj). expo-share-intent derives the extension's Xcode
+      // '点岩' (Expo names the main target after `name`, project is
+      // 点岩.xcodeproj). expo-share-intent derives the extension's Xcode
       // target name from this value via .replace(/[^a-zA-Z0-9]/g,''), then bails
       // ("already exists … Skipping") if a target with that name exists — so
-      // 'Boardsesh' collided with the main app and the extension was silently
+      // '点岩' collided with the main app and the extension was silently
       // never created (the share option never appeared in any iOS build). The
       // raw value is also the extension's CFBundleDisplayName, i.e. the label in
       // the share sheet's top app-icon row, so keep it short to avoid truncation.
@@ -785,7 +785,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
       // manifest addition.
       './plugins/with-android-install-referrer-queries',
       // Lets release builds reach a WLED controller, which serves plain HTTP on
-      // the climber's own network. Boardsesh's own hosts stay HTTPS-only.
+      // the climber's own network. 点岩's own hosts stay HTTPS-only.
       './plugins/with-android-lan-http',
       // Adds the <service android:foregroundServiceType="connectedDevice"> + the
       // notification-action <receiver> for the background BLE session (the
@@ -811,7 +811,7 @@ export default ({ config, projectRoot }: ConfigContext): ExpoConfig & { newArchE
       // Register this before @bacons/apple-targets so Expo's mod chain runs it
       // after the widget target has been created, while keeping the provider last.
       './plugins/with-boardsesh-widget-build-settings',
-      // Boardsesh is iPhone-only. Keep App Store Connect from validating the
+      // 点岩 is iPhone-only. Keep App Store Connect from validating the
       // generated app target as a "Designed for iPhone/iPad" macOS binary.
       './plugins/with-ios-app-store-build-settings',
       // HIG Color: the brand tint for what the OS draws (alerts, context menus,

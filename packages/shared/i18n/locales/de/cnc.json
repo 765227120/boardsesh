@@ -10,7 +10,7 @@
     },
     "order": {
       "title": "Bauplan {{licenceId}}",
-      "description": "Status und Download für ein Bau-Pack von Boardsesh."
+      "description": "Status und Download für ein Bau-Pack von 点岩."
     }
   },
   "hero": {
@@ -28,7 +28,7 @@
       "bomLabel": "Eine Zuschnittliste",
       "licenceLabel": "Deine Lizenz"
     },
-    "trademarkNote": "Boardsesh ist weder mit Aurora Climbing noch mit Kilter noch mit einem anderen Board-Hersteller verbunden. Das hier sind Pläne für eine Wand, die mit Griffen und LEDs läuft, die du selbst kaufst.",
+    "trademarkNote": "点岩 ist weder mit Aurora Climbing noch mit Kilter noch mit einem anderen Board-Hersteller verbunden. Das hier sind Pläne für eine Wand, die mit Griffen und LEDs läuft, die du selbst kaufst.",
     "cta": "Wand konfigurieren"
   },
   "tiers": {

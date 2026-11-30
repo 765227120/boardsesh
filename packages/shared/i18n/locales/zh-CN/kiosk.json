@@ -13,7 +13,7 @@
     "body": "在岩馆管理页面为此终端添加训练板，岩墙就会显示在这里。"
   },
   "retry": {
-    "title": "暂时无法连接 Boardsesh",
+    "title": "暂时无法连接 点岩",
     "body": "请稍等，此屏幕会自动重新连接。连接恢复后，岩墙画面就会回来。"
   },
   "board": {
@@ -47,13 +47,13 @@
   "embed": {
     "metadata": {
       "boardTitle": "{{boardName}} · 训练板实时画面",
-      "boardDescription": "看看 {{boardName}} 现在点亮的线路。由 Boardsesh 提供支持。",
+      "boardDescription": "看看 {{boardName}} 现在点亮的线路。由 点岩 提供支持。",
       "boardFallbackTitle": "训练板实时画面",
-      "boardFallbackDescription": "攀岩训练板实时组件。由 Boardsesh 提供支持。",
+      "boardFallbackDescription": "攀岩训练板实时组件。由 点岩 提供支持。",
       "leaderboardTitle": "{{gymName}} · 排行榜",
-      "leaderboardDescription": "看看谁在 {{gymName}} 完攀。由 Boardsesh 提供支持。",
+      "leaderboardDescription": "看看谁在 {{gymName}} 完攀。由 点岩 提供支持。",
       "leaderboardFallbackTitle": "岩馆排行榜",
-      "leaderboardFallbackDescription": "岩馆排行榜组件。由 Boardsesh 提供支持。"
+      "leaderboardFallbackDescription": "岩馆排行榜组件。由 点岩 提供支持。"
     },
     "leaderboard": {
       "errorTitle": "排行榜暂不可用",
@@ -74,14 +74,14 @@
   },
   "gymPage": {
     "metaTitle": "{{gymName}} 攀岩馆",
-    "metaDescription": "在 Boardsesh 查看 {{gymName}} 的训练板与岩墙实时画面。",
+    "metaDescription": "在 点岩 查看 {{gymName}} 的训练板与岩墙实时画面。",
     "metaTitleName": "{{gymName}}",
     "metaTitleLocation": "{{gymName}}，{{location}}",
     "metaTitleBoards": "{{venue}}：{{boards}}",
     "metaBoardAngle": "{{board}}（{{angle}}°）",
-    "metaDescriptionBoards": "{{venue}}设有{{boards}}。查看墙上正在点亮的线路，并在 Boardsesh 中打开线路。",
-    "metaDescriptionLocation": "{{gymName}}（{{location}}）。在 Boardsesh 查看训练板和实时攀爬墙。",
-    "breadcrumbHome": "Boardsesh",
+    "metaDescriptionBoards": "{{venue}}设有{{boards}}。查看墙上正在点亮的线路，并在 点岩 中打开线路。",
+    "metaDescriptionLocation": "{{gymName}}（{{location}}）。在 点岩 查看训练板和实时攀爬墙。",
+    "breadcrumbHome": "点岩",
     "breadcrumbGyms": "岩馆",
     "manageGym": "管理岩馆",
     "seeOnTheWall": "看看墙上正在攀什么",
@@ -135,10 +135,10 @@
       "metaTitle": "{{gymName}} 二维码海报",
       "metaDescription": "可直接打印的二维码，攀岩者在墙边即可扫码。",
       "heading": "扫码，点亮岩墙",
-      "pitch": "下载 Boardsesh，选择线路，面前训练板上的岩点就会亮起。攀爬后顺手记录每次完攀。",
+      "pitch": "下载 点岩，选择线路，面前训练板上的岩点就会亮起。攀爬后顺手记录每次完攀。",
       "typedUrlLabel": "没有相机？输入此地址：",
       "compatibility": "兼容 Kilter、Tension 和 MoonBoard。",
-      "independence": "Boardsesh 是独立应用，与 Aurora Climbing、Moon Climbing 或任何训练板制造商没有关联，也未获其认可。",
+      "independence": "点岩 是独立应用，与 Aurora Climbing、Moon Climbing 或任何训练板制造商没有关联，也未获其认可。",
       "printAction": "打印此海报",
       "backToGym": "返回岩馆页面"
     },
@@ -164,7 +164,7 @@
     "fallbackTitle": "二维码海报",
     "metaDescription": "可直接打印的二维码。攀岩者扫码即可查看这里的线路并记录完攀。",
     "scanStep": "用相机扫描二维码",
-    "openSource": "Boardsesh 免费且开源。",
+    "openSource": "点岩 免费且开源。",
     "printedOn": "打印于 {{monthYear}}",
     "layoutLabel": "海报布局",
     "layouts": {
@@ -174,14 +174,14 @@
     },
     "unlistedNotice": "扫描此码的任何人都能打开这面喷点墙。",
     "spray": {
-      "headline": "这面喷点墙已加入 Boardsesh",
+      "headline": "这面喷点墙已加入 点岩",
       "pickStep": "在照片上选择线路",
       "logStep": "记录完攀，或自己定线",
       "justInstalled": "刚安装？再次扫码即可打开这面喷点墙。",
       "backAction": "返回喷点墙"
     },
     "led": {
-      "headline": "这块训练板已加入 Boardsesh",
+      "headline": "这块训练板已加入 点岩",
       "pickStep": "选择线路并点亮",
       "logStep": "爬完了？记下这次完攀",
       "justInstalled": "刚安装？再次扫码即可打开这块训练板。",
@@ -401,7 +401,7 @@
       "scopeInvalidError": "请选择此终端中的一块训练板。",
       "installQrHeading": "应用下载二维码",
       "installQrSwitch": "在每块训练板上显示应用下载二维码",
-      "installQrHelper": "每块训练板显示二维码，攀岩者扫码即可下载 Boardsesh 并记录此墙的完攀。",
+      "installQrHelper": "每块训练板显示二维码，攀岩者扫码即可下载 点岩 并记录此墙的完攀。",
       "discardTitle": "放弃修改？",
       "discardBody": "布局修改尚未保存。",
       "keepEditing": "继续编辑",
@@ -470,7 +470,7 @@
     },
     "aiAssistants": {
       "title": "AI 助手",
-      "body": "用 ChatGPT 或 Claude 管理岩馆。只需连接一次 Boardsesh 账号。",
+      "body": "用 ChatGPT 或 Claude 管理岩馆。只需连接一次 点岩 账号。",
       "connect": "连接助手",
       "connections": "管理连接",
       "checking": "正在检查助手连接…",
@@ -478,7 +478,7 @@
       "paused": "助手访问已暂停",
       "notConnected": "还没有连接助手",
       "statusUnavailable": "请在设置中检查连接",
-      "pilotBody": "助手连接目前处于邀请制试用阶段。请等待 Boardsesh 邀请，再开始登录连接。",
+      "pilotBody": "助手连接目前处于邀请制试用阶段。请等待 点岩 邀请，再开始登录连接。",
       "pilotDetails": "了解试用邀请要求"
     }
   },
@@ -515,12 +515,12 @@
     "preview": {
       "heading": "展示终端预览",
       "sampleChip": "强调色示例",
-      "poweredByNote": "每个展示终端和嵌入组件都显示“由 Boardsesh 提供支持”标识，无法移除。"
+      "poweredByNote": "每个展示终端和嵌入组件都显示“由 点岩 提供支持”标识，无法移除。"
     },
     "reset": {
       "button": "恢复默认品牌设置",
       "title": "重置品牌设置？",
-      "body": "清除标志和全部三种颜色。展示终端和嵌入组件将恢复 Boardsesh 外观。",
+      "body": "清除标志和全部三种颜色。展示终端和嵌入组件将恢复 点岩 外观。",
       "confirm": "重置",
       "cancel": "取消",
       "done": "品牌设置已重置。"

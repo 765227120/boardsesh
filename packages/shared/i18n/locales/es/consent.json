@@ -13,7 +13,7 @@
   "close": "Cerrar",
   "syncError": "Tu elección está guardada aquí. La sincronizaremos con tu cuenta cuando vuelvas a tener conexión.",
   "mobileTitle": "Tu privacidad, tu elección",
-  "mobileBody": "Permite la analítica de producto y la grabación opcional de sesiones para ayudarnos a mejorar Boardsesh. «No, gracias» las mantiene desactivadas. Los diagnósticos básicos de errores y rendimiento siguen activos. Tu elección se aplica donde hayas iniciado sesión. Puedes cambiarla en Ajustes → Privacidad cuando quieras.",
+  "mobileBody": "Permite la analítica de producto y la grabación opcional de sesiones para ayudarnos a mejorar 点岩. «No, gracias» las mantiene desactivadas. Los diagnósticos básicos de errores y rendimiento siguen activos. Tu elección se aplica donde hayas iniciado sesión. Puedes cambiarla en Ajustes → Privacidad cuando quieras.",
   "analyticsLabel": "Compartir analítica",
   "regionDefaultNote": "La analítica está activada por defecto en tu región. Puedes desactivarla aquí cuando quieras.",
   "bannerSummary": "La analítica, la grabación de sesiones y la medición de anuncios con Meta y Reddit solo se activan si aceptas. Los informes de fallos siguen activos. Cámbialo cuando quieras.",

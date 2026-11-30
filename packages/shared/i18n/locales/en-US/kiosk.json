@@ -13,7 +13,7 @@
     "body": "Add a board to this kiosk from your gym's manage page and the wall shows up here."
   },
   "retry": {
-    "title": "Can't reach Boardsesh right now",
+    "title": "Can't reach 点岩 right now",
     "body": "Hang tight — this screen reconnects on its own. The wall comes back the moment we do."
   },
   "board": {
@@ -47,13 +47,13 @@
   "embed": {
     "metadata": {
       "boardTitle": "{{boardName}} — live board view",
-      "boardDescription": "See what's lit on {{boardName}} right now. Powered by Boardsesh.",
+      "boardDescription": "See what's lit on {{boardName}} right now. Powered by 点岩.",
       "boardFallbackTitle": "Live board view",
-      "boardFallbackDescription": "Live climbing board widget. Powered by Boardsesh.",
+      "boardFallbackDescription": "Live climbing board widget. Powered by 点岩.",
       "leaderboardTitle": "{{gymName}} — leaderboard",
-      "leaderboardDescription": "Who's sending at {{gymName}}. Powered by Boardsesh.",
+      "leaderboardDescription": "Who's sending at {{gymName}}. Powered by 点岩.",
       "leaderboardFallbackTitle": "Gym leaderboard",
-      "leaderboardFallbackDescription": "Gym leaderboard widget. Powered by Boardsesh."
+      "leaderboardFallbackDescription": "Gym leaderboard widget. Powered by 点岩."
     },
     "leaderboard": {
       "errorTitle": "Leaderboard unavailable",
@@ -74,14 +74,14 @@
   },
   "gymPage": {
     "metaTitle": "{{gymName}} climbing gym",
-    "metaDescription": "See the boards and live wall at {{gymName}} on Boardsesh.",
+    "metaDescription": "See the boards and live wall at {{gymName}} on 点岩.",
     "metaTitleName": "{{gymName}}",
     "metaTitleLocation": "{{gymName}}, {{location}}",
     "metaTitleBoards": "{{venue}}: {{boards}}",
     "metaBoardAngle": "{{board}} at {{angle}}°",
-    "metaDescriptionBoards": "{{venue}} has {{boards}}. See what is lit on the wall and open the climbs in Boardsesh.",
-    "metaDescriptionLocation": "{{gymName}} ({{location}}). See the boards and live wall on Boardsesh.",
-    "breadcrumbHome": "Boardsesh",
+    "metaDescriptionBoards": "{{venue}} has {{boards}}. See what is lit on the wall and open the climbs in 点岩.",
+    "metaDescriptionLocation": "{{gymName}} ({{location}}). See the boards and live wall on 点岩.",
+    "breadcrumbHome": "点岩",
     "breadcrumbGyms": "Gyms",
     "manageGym": "Manage gym",
     "seeOnTheWall": "See what's on the wall",
@@ -135,10 +135,10 @@
       "metaTitle": "QR poster for {{gymName}}",
       "metaDescription": "A print-ready code climbers can scan at the wall.",
       "heading": "Scan the code, light up the wall",
-      "pitch": "Get Boardsesh, pick a climb, and the holds light up on the board in front of you. Log every send while you're at it.",
+      "pitch": "Get 点岩, pick a climb, and the holds light up on the board in front of you. Log every send while you're at it.",
       "typedUrlLabel": "No camera? Type this in:",
       "compatibility": "Works with Kilter, Tension and MoonBoard.",
-      "independence": "Boardsesh is an independent app. It is not affiliated with or endorsed by Aurora Climbing, Moon Climbing, or any board manufacturer.",
+      "independence": "点岩 is an independent app. It is not affiliated with or endorsed by Aurora Climbing, Moon Climbing, or any board manufacturer.",
       "printAction": "Print this poster",
       "backToGym": "Back to the gym page"
     },
@@ -164,7 +164,7 @@
     "fallbackTitle": "QR poster",
     "metaDescription": "A print-ready QR code. Climbers scan it to see the climbs here and log their sends.",
     "scanStep": "Scan the code with your camera",
-    "openSource": "Boardsesh is free and open source.",
+    "openSource": "点岩 is free and open source.",
     "printedOn": "Printed {{monthYear}}",
     "layoutLabel": "Poster layout",
     "layouts": {
@@ -174,14 +174,14 @@
     },
     "unlistedNotice": "Anyone who scans this can open the Spraywall.",
     "spray": {
-      "headline": "This Spraywall is on Boardsesh",
+      "headline": "This Spraywall is on 点岩",
       "pickStep": "Pick a climb on the photo",
       "logStep": "Log your send or set your own",
       "justInstalled": "Just installed? Scan again to open this Spraywall.",
       "backAction": "Back to the Spraywall"
     },
     "led": {
-      "headline": "This board is on Boardsesh",
+      "headline": "This board is on 点岩",
       "pickStep": "Pick a climb and light it up",
       "logStep": "Topped it? Log your send",
       "justInstalled": "Just installed? Scan again to open this board.",
@@ -401,7 +401,7 @@
       "scopeInvalidError": "Pick one of the kiosk's boards.",
       "installQrHeading": "App-install QR",
       "installQrSwitch": "Show the app-install QR on each board",
-      "installQrHelper": "Each board shows a code climbers scan to get Boardsesh and log their sends on that wall.",
+      "installQrHelper": "Each board shows a code climbers scan to get 点岩 and log their sends on that wall.",
       "discardTitle": "Discard changes?",
       "discardBody": "Your layout edits aren't saved yet.",
       "keepEditing": "Keep editing",
@@ -470,7 +470,7 @@
     },
     "aiAssistants": {
       "title": "AI assistants",
-      "body": "Manage your gyms with ChatGPT or Claude. Connect your Boardsesh account once.",
+      "body": "Manage your gyms with ChatGPT or Claude. Connect your 点岩 account once.",
       "connect": "Connect an assistant",
       "connections": "Manage connections",
       "checking": "Checking assistant connections…",
@@ -478,7 +478,7 @@
       "paused": "Assistant access is paused",
       "notConnected": "No assistant connected yet",
       "statusUnavailable": "Check your connections in Settings",
-      "pilotBody": "Assistant connections are in an invitation-only pilot. Wait for a Boardsesh invitation before starting sign-in.",
+      "pilotBody": "Assistant connections are in an invitation-only pilot. Wait for a 点岩 invitation before starting sign-in.",
       "pilotDetails": "Read pilot access details"
     }
   },
@@ -515,12 +515,12 @@
     "preview": {
       "heading": "Kiosk preview",
       "sampleChip": "Accent sample",
-      "poweredByNote": "The “Powered by Boardsesh” badge shows on every kiosk and embed and can't be removed."
+      "poweredByNote": "The “Powered by 点岩” badge shows on every kiosk and embed and can't be removed."
     },
     "reset": {
       "button": "Reset branding to defaults",
       "title": "Reset branding?",
-      "body": "Clears your logo and all three colours. Kiosks and embeds go back to the Boardsesh look.",
+      "body": "Clears your logo and all three colours. Kiosks and embeds go back to the 点岩 look.",
       "confirm": "Reset",
       "cancel": "Cancel",
       "done": "Branding reset."
