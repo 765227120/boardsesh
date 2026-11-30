@@ -172,24 +172,6 @@ export function buildGeneralModel(input: GeneralModelInput): MoreFormModel {
           },
         ],
       },
-      {
-        key: 'languageContribute',
-        footer:
-          input.activeLocale === 'zh-CN' && input.chineseTerminologyFormAvailable
-            ? t('chineseTranslation.formDescription')
-            : t('mobile.settings.language.contributeSubtitle', { language: LOCALE_LABELS[input.activeLocale] }),
-        rows: [
-          {
-            kind: 'nav',
-            key: 'helpTranslate',
-            label: t('mobile.settings.language.contributeTitle'),
-            icon: 'translate',
-            // Opens the contribution destination outside the app.
-            external: true,
-            onPress: input.onHelpTranslate,
-          },
-        ],
-      },
       ...buildGeneralOfflineSections(t, input.offline),
       ...(input.supportAsks
         ? [

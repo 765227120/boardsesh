@@ -7,7 +7,6 @@ import { HeaderLeadingButton } from '../src/components/HeaderActionButtons';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import * as Updates from 'expo-updates';
 import { useTranslation } from 'react-i18next';
-import { getChineseTerminologyFormUrl, isChineseTranslationLocale } from '@boardsesh/i18n';
 import { useProfile } from '../src/lib/graphql/hooks';
 import { useAuth } from '../src/providers/auth-provider';
 import { useTheme } from '../src/providers/theme-provider';
@@ -18,12 +17,7 @@ import { Text } from '../src/components/Text';
 import { Icon } from '../src/components/Icon';
 import { ListRow } from '../src/components/ListRow';
 import { useUserDrawer } from '../src/components/user-drawer/UserDrawerProvider';
-import { latestEntryDate } from '../src/lib/changelog';
-import { getLastSeenChangelogDate, hasUnseenChangelog } from '../src/lib/changelog-seen';
-import { hasUnseenOfflineSpotlight } from '../src/lib/offline-nudges/spotlight-unseen';
-import { hasUnseenPreviewFirstSpotlight } from '../src/lib/preview-first-spotlight';
-import { useClimbModerationEnabled, useOfflineDownloadsEnabled } from '../src/providers/feature-flags-provider';
-import { useActiveBoard } from '../src/lib/graphql/use-active-board';
+import { useClimbModerationEnabled } from '../src/providers/feature-flags-provider';
 import { useQaMenu } from '../src/lib/qa/use-qa-menu';
 import { holdUntilLaunchReady } from '../src/components/launch-update/hold-until-launch-ready';
 import { trackSupportLinkTapped } from '../src/lib/analytics-support-link';
@@ -51,7 +45,7 @@ const DRAWER_ANIMATION_MS = 220;
 export function UserDrawerScreen({ presentation = 'drawer' }: { presentation?: 'drawer' | 'account' }) {
   const isAccount = presentation === 'account';
   const navigation = useNavigation<NativeStackNavigationProp<Record<string, undefined>>>();
-  const { t, i18n } = useTranslation('common');
+  const { t } = useTranslation('common');
   const { t: tSettings } = useTranslation('settings');
   const { systemColors, brandColors } = useTheme();
   const { isAuthenticated } = useAuth();
@@ -61,39 +55,8 @@ export function UserDrawerScreen({ presentation = 'drawer' }: { presentation?: '
   const windowDimensions = useWindowDimensions();
   const drawerWidth = Math.min(DRAWER_MAX_WIDTH, windowDimensions.width * DRAWER_SCREEN_FRACTION);
 
-  // Whether the bundled changelog has an entry the user hasn't opened yet — drives
-  // the "New" pill on the What's New row. The drawer is a fresh route push every
-  // time it opens, so a one-shot mount read is enough; opening the changelog clears
-  // the marker and the next drawer open re-reads it.
-  // ...OR'd with the curated offline spotlight pinned inside that screen, which
-  // is otherwise unreachable for anyone whose changelog is already read — but
-  // ONLY when that card can actually render, or the pill would light with no way
-  // to clear it (the card never renders, so its "shown" marker is never
-  // written). The engine gate is the card's own: on the Expo web fork there is
-  // no download to offer. The active board is the same kind of precondition —
-  // the card names a board, so someone who has never picked one would carry the
-  // pill forever.
-  const offlineEngineEnabled = useOfflineDownloadsEnabled();
   // Kill switch for the whole community-moderation surface. Off hides the way in.
   const climbModerationEnabled = useClimbModerationEnabled();
-  const { data: activeBoard } = useActiveBoard();
-  const spotlightReachable = offlineEngineEnabled && !!activeBoard;
-  const [changelogUnseen, setChangelogUnseen] = useState(false);
-  useEffect(() => {
-    let active = true;
-    void Promise.all([
-      getLastSeenChangelogDate(),
-      spotlightReachable ? hasUnseenOfflineSpotlight() : Promise.resolve(false),
-      // The 2.7 preview-first card pinned there, until it has shown once.
-      hasUnseenPreviewFirstSpotlight(),
-    ]).then(([lastSeen, spotlightUnseen, previewFirstUnseen]) => {
-      if (active)
-        setChangelogUnseen(hasUnseenChangelog(latestEntryDate, lastSeen) || spotlightUnseen || previewFirstUnseen);
-    });
-    return () => {
-      active = false;
-    };
-  }, [spotlightReachable]);
 
   const {
     navigateToBoards,
@@ -102,12 +65,8 @@ export function UserDrawerScreen({ presentation = 'drawer' }: { presentation?: '
     navigateToPlaylists,
     navigateToMyGyms,
     navigateToModeration,
-    navigateToChangelog,
     navigateToAbout,
-    openDiscord,
     signOutAction,
-    setFeedbackMode,
-    presentFeedback,
     navigateToQaPick,
     navigateToQaBrief,
     presentQaVerdict,
@@ -122,10 +81,7 @@ export function UserDrawerScreen({ presentation = 'drawer' }: { presentation?: '
   // already signed off.
   const { show: showQaRows, prNumber: qaPrNumber } = useQaMenu();
   const supportAsksAllowed = useSupportAsksAllowed();
-  const terminologyFormUrl = isChineseTranslationLocale(i18n.language)
-    ? getChineseTerminologyFormUrl(process.env.EXPO_PUBLIC_CHINESE_TERMINOLOGY_FORM_URL)
-    : null;
-
+  
   const profileDisplayName = profile?.displayName ?? profile?.email ?? t('header.you');
   const profileEmail = profile?.email ?? null;
 
@@ -237,13 +193,6 @@ export function UserDrawerScreen({ presentation = 'drawer' }: { presentation?: '
     transform: [{ translateX: -drawerWidth + drawerWidth * drawerProgress.value }],
   }));
 
-  const handleRate = () => {
-    // Set the mode now (not in the deferred callback) so the root FeedbackSheet
-    // has re-rendered with it well before the deferred present() fires.
-    setFeedbackMode('rating');
-    close(() => presentFeedback());
-  };
-
   const openAccountLink = (url: string, source: string, onOpen?: () => void) => {
     if (!mountedRef.current || closingRef.current || !navigation.isFocused() || supportBrowserOpenRef.current) return;
     onOpen?.();
@@ -262,15 +211,7 @@ export function UserDrawerScreen({ presentation = 'drawer' }: { presentation?: '
   const handleSupport = () =>
     openAccountLink(supportUrlFor('account'), 'account-support', () => trackSupportLinkTapped('account'));
 
-  const handleHelpTranslate = () => {
-    if (terminologyFormUrl) openAccountLink(terminologyFormUrl, 'account-help-translate');
-  };
-
-  const handleReportBug = () => {
-    setFeedbackMode('bug');
-    close(() => presentFeedback());
-  };
-
+  
   const handleSignOut = () => {
     if (isAccount && Platform.OS === 'ios') {
       // Present from the stable Account sheet. Dismissing it first can race the
@@ -330,27 +271,15 @@ export function UserDrawerScreen({ presentation = 'drawer' }: { presentation?: '
         </View>
       ) : null}
 
-      {/* Translation help follows the active language independently of donation availability. */}
-      {supportAsksAllowed || terminologyFormUrl ? (
+      {supportAsksAllowed ? (
         <View style={[styles.menuGroup, { backgroundColor: systemColors.elevatedSurface }]}>
-          {supportAsksAllowed ? (
-            <DrawerRow
-              icon="favorite.fill"
-              title={t('mobile.supportAsks.accountRow')}
-              tintColor={brandColors.primary}
-              onPress={handleSupport}
-              showSeparator={!!terminologyFormUrl}
-            />
-          ) : null}
-          {terminologyFormUrl ? (
-            <DrawerRow
-              icon="comment"
-              title={t('mobile.settings.language.contributeTitle')}
-              tintColor={brandColors.primary}
-              onPress={handleHelpTranslate}
-              showSeparator={false}
-            />
-          ) : null}
+          <DrawerRow
+            icon="favorite.fill"
+            title={t('mobile.supportAsks.accountRow')}
+            tintColor={brandColors.primary}
+            onPress={handleSupport}
+            showSeparator={false}
+          />
         </View>
       ) : null}
 
@@ -390,23 +319,6 @@ export function UserDrawerScreen({ presentation = 'drawer' }: { presentation?: '
             onPress={() => close(() => navigateToModeration())}
           />
         ) : null}
-        {/* No subtitle: drawer rows are single-line menu entries (Settings,
-                About, …); the "Recent updates and fixes" line lives on the
-                changelog screen itself. The "New" pill carries the unseen cue. */}
-        <DrawerRow
-          icon="changelog"
-          title={t('userDrawer.whatsNew')}
-          onPress={() => close(() => navigateToChangelog())}
-          trailing={
-            changelogUnseen ? (
-              <View style={[styles.newPill, { backgroundColor: brandColors.primaryFill }]}>
-                <Text variant="caption2" color={brandColors.onPrimary} style={styles.newPillLabel}>
-                  {t('userDrawer.newBadge')}
-                </Text>
-              </View>
-            ) : undefined
-          }
-        />
         <DrawerRow
           icon="info"
           title={t('userDrawer.about')}
@@ -448,25 +360,6 @@ export function UserDrawerScreen({ presentation = 'drawer' }: { presentation?: '
           )}
         </View>
       ) : null}
-
-      <View style={[styles.menuGroup, { backgroundColor: systemColors.elevatedSurface }]}>
-        <DrawerRow icon="star" title={t('userDrawer.rateBoardsesh')} onPress={handleRate} />
-        {isAuthenticated ? (
-          <DrawerRow
-            icon="comment"
-            title={t('userDrawer.myBugReports')}
-            onPress={() => close(() => router.push('/bug-reports'))}
-          />
-        ) : null}
-        <DrawerRow icon="flag" title={t('userDrawer.reportBug')} onPress={handleReportBug} />
-        <DrawerRow
-          icon="open.external"
-          title={t('userDrawer.joinDiscord')}
-          tintColor={brandColors.primary}
-          onPress={() => close(() => openDiscord())}
-          showSeparator={false}
-        />
-      </View>
 
       {Platform.OS !== 'web' ? (
         <View style={[styles.menuGroup, { backgroundColor: systemColors.elevatedSurface }]}>
